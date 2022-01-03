@@ -9,6 +9,7 @@
 ```ps1
 Add-GHActionsEnvironmentVariable [-Name] <String> [-Value] <String> [<CommonParameters>]
 ```
+
 ```ps1
 Add-GHActionsEnvironmentVariable [-InputObject] <Object> [<CommonParameters>]
 ```
@@ -37,14 +38,13 @@ Add environment variable to the system environment variables and automatically m
 
 #### `InputObject`
 
-`<hashtable>` Environment variables.
+`<(hashtable | psobject | pscustomobject | string)>` Environment variables.
 
 > - **Parameter Set:** Multiple
 > - **Position:** 0
-> - **Value From Pipeline:** False ❌
+> - **Value From Pipeline:** Standard ✔
 > - **Support Wildcard Characters:** False ❌
 
 ### Output
 
 `<void>`
-

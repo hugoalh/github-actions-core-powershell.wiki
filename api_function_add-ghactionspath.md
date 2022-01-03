@@ -1,22 +1,28 @@
 ## `Add-GHActionsPATH`
 
-SYNOPSIS
-    GitHub Actions - Add PATH
+| **Type** | **In Version** |
+|:--|:--|
+| Function | >= v0.2.0 |
 
+### Description
 
-SYNTAX
-    Add-GHActionsPATH [-Path] <String[]> [<CommonParameters>]
+```ps1
+Add-GHActionsPATH [-Path] <String[]> [<CommonParameters>]
+```
 
+Add directory to the system `PATH` variable and automatically makes it available to all subsequent actions in the current job; The currently running action cannot access the updated path variable.
 
-DESCRIPTION
-    Add directory to the system `PATH` variable and automatically makes it available to all subsequent actions in the current job; The currently running action canno 
-    t access the updated path variable.
+### Parameter
 
+#### `Path`
 
-RELATED LINKS
+`<string[]>` System path.
 
-REMARKS
-    To see the examples, type: "Get-Help Add-GHActionsPATH -Examples"
-    For more information, type: "Get-Help Add-GHActionsPATH -Detailed"
-    For technical information, type: "Get-Help Add-GHActionsPATH -Full"
+> - **Parameter Set:** \*
+> - **Position:** 0
+> - **Value From Pipeline:** True (Standard & Property Name) ✔
+> - **Support Wildcard Characters:** False ❌
 
+### Output
+
+`<void>`

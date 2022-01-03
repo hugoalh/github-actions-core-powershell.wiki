@@ -1,22 +1,21 @@
 ## `Disable-GHActionsCommandEcho`
 
-SYNOPSIS
-    GitHub Actions - Disable Command Echo
+| **Type** | **In Version** |
+|:--|:--|
+| Function | >= v0.2.0 |
 
+### Description
 
-SYNTAX
-    Disable-GHActionsCommandEcho [<CommonParameters>]
+```ps1
+Disable-GHActionsCommandEcho [<CommonParameters>]
+```
 
+Disable echoing of workflow commands, the workflow run's log will not show the command itself; A workflow command is echoed if there are any errors processing the command; Secret `ACTIONS_STEP_DEBUG` will ignore this.
 
-DESCRIPTION
-    Disable echoing of workflow commands, the workflow run's log will not show the command itself; A workflow command is echoed if there are any errors processing th 
-    e command; Secret `ACTIONS_STEP_DEBUG` will ignore this.
+### Parameter
 
+*N/A*
 
-RELATED LINKS
+### Output
 
-REMARKS
-    To see the examples, type: "Get-Help Disable-GHActionsCommandEcho -Examples"
-    For more information, type: "Get-Help Disable-GHActionsCommandEcho -Detailed"
-    For technical information, type: "Get-Help Disable-GHActionsCommandEcho -Full"
-
+`<void>`

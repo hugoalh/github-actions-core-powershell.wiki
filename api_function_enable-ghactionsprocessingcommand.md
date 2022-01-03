@@ -1,21 +1,28 @@
 ## `Enable-GHActionsProcessingCommand`
 
-SYNOPSIS
-    GitHub Actions - Enable Processing Command
+| **Type** | **In Version** |
+|:--|:--|
+| Function | >= v0.2.0 |
 
+### Description
 
-SYNTAX
-    Enable-GHActionsProcessingCommand [-EndToken] <String> [<CommonParameters>]
+```ps1
+Enable-GHActionsProcessingCommand [-EndToken] <String> [<CommonParameters>]
+```
 
+Resume processing any workflow commands to allow running workflow commands.
 
-DESCRIPTION
-    Resume processing any workflow commands to allow running workflow commands.
+### Parameter
 
+#### `EndToken`
 
-RELATED LINKS
+`<string>` A GUID token from function [`Disable-GHActionsProcessingCommand`](./api_function_disable-ghactionsprocessingcommand#Disable-GHActionsProcessingCommand).
 
-REMARKS
-    To see the examples, type: "Get-Help Enable-GHActionsProcessingCommand -Examples"
-    For more information, type: "Get-Help Enable-GHActionsProcessingCommand -Detailed"
-    For technical information, type: "Get-Help Enable-GHActionsProcessingCommand -Full"
+> - **Parameter Set:** \*
+> - **Position:** 0
+> - **Value From Pipeline:** False ❌
+> - **Support Wildcard Characters:** False ❌
 
+### Output
+
+`<void>`

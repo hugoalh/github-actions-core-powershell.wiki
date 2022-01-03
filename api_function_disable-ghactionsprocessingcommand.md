@@ -1,21 +1,21 @@
 ## `Disable-GHActionsProcessingCommand`
 
-SYNOPSIS
-    GitHub Actions - Disable Processing Command
+| **Type** | **In Version** |
+|:--|:--|
+| Function | >= v0.2.0 |
 
-    
-SYNTAX
-    Disable-GHActionsProcessingCommand [<CommonParameters>]
+### Description
 
+```ps1
+Disable-GHActionsProcessingCommand [<CommonParameters>]
+```
 
-DESCRIPTION
-    Stop processing any workflow commands to allow log anything without accidentally running workflow commands.
+Stop processing any workflow commands to allow log anything without accidentally running workflow commands.
 
+### Parameter
 
-RELATED LINKS
+*N/A*
 
-REMARKS
-    To see the examples, type: "Get-Help Disable-GHActionsProcessingCommand -Examples"
-    For more information, type: "Get-Help Disable-GHActionsProcessingCommand -Detailed"
-    For technical information, type: "Get-Help Disable-GHActionsProcessingCommand -Full"
+### Output
 
+`<string>` A GUID token to use in function [`Enable-GHActionsProcessingCommand`](./api_function_enable-ghactionsprocessingcommand#Enable-GHActionsProcessingCommand).

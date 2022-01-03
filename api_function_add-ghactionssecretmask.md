@@ -1,21 +1,28 @@
 ## `Add-GHActionsSecretMask`
 
-SYNOPSIS
-    GitHub Actions - Add Secret Mask
+| **Type** | **In Version** |
+|:--|:--|
+| Function | >= v0.2.0 |
 
+### Description
 
-SYNTAX
-    Add-GHActionsSecretMask [-Value] <String> [<CommonParameters>]
+```ps1
+Add-GHActionsSecretMask [-Value] <String> [<CommonParameters>]
+```
 
+Make a secret will get masked from the log.
 
-DESCRIPTION
-    Make a secret will get masked from the log.
+### Parameter
 
+#### `Value`
 
-RELATED LINKS
+`<string>` The secret.
 
-REMARKS
-    To see the examples, type: "Get-Help Add-GHActionsSecretMask -Examples"
-    For more information, type: "Get-Help Add-GHActionsSecretMask -Detailed"
-    For technical information, type: "Get-Help Add-GHActionsSecretMask -Full"
+> - **Parameter Set:** \*
+> - **Position:** 0
+> - **Value From Pipeline:** Standard ✔
+> - **Support Wildcard Characters:** False ❌
 
+### Output
+
+`<void>`

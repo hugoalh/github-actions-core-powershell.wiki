@@ -1,21 +1,21 @@
 ## `Exit-GHActionsLogGroup`
 
-SYNOPSIS
-    GitHub Actions - Exit Log Group
+| **Type** | **In Version** |
+|:--|:--|
+| Function | >= v0.2.0 |
 
+### Description
 
-SYNTAX
-    Exit-GHActionsLogGroup [<CommonParameters>]
+```ps1
+Exit-GHActionsLogGroup [<CommonParameters>]
+```
 
-    
-DESCRIPTION
-    End an expandable group in the log.
+End an expandable group in the log.
 
+### Parameter
 
-RELATED LINKS
+*N/A*
 
-REMARKS
-    To see the examples, type: "Get-Help Exit-GHActionsLogGroup -Examples"
-    For more information, type: "Get-Help Exit-GHActionsLogGroup -Detailed"
-    For technical information, type: "Get-Help Exit-GHActionsLogGroup -Full"
+### Output
 
+`<void>`

@@ -1,22 +1,28 @@
 ## `Enter-GHActionsLogGroup`
 
-SYNOPSIS
-    GitHub Actions - Enter Log Group
+| **Type** | **In Version** |
+|:--|:--|
+| Function | >= v0.2.0 |
 
+### Description
 
-SYNTAX
-    Enter-GHActionsLogGroup [-Title] <String> [<CommonParameters>]
+```ps1
+Enter-GHActionsLogGroup [-Title] <String> [<CommonParameters>]
+```
 
+Create an expandable group in the log; Anything write to the log between `Enter-GHActionsLogGroup` and `Exit-GHActionsLogGroup` commands are inside an expandable group in the log.
 
-DESCRIPTION
-    Create an expandable group in the log; Anything write to the log between `Enter-GHActionsLogGroup` and `Exit-GHActionsLogGroup` commands are inside an expandable 
-     group in the log.
+### Parameter
 
+#### `Title`
 
-RELATED LINKS
+`<string>` Title of the log group.
 
-REMARKS
-    To see the examples, type: "Get-Help Enter-GHActionsLogGroup -Examples"
-    For more information, type: "Get-Help Enter-GHActionsLogGroup -Detailed"
-    For technical information, type: "Get-Help Enter-GHActionsLogGroup -Full"
+> - **Parameter Set:** \*
+> - **Position:** 0
+> - **Value From Pipeline:** False ❌
+> - **Support Wildcard Characters:** False ❌
 
+### Output
+
+`<void>`
