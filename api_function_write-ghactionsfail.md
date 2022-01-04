@@ -7,7 +7,7 @@
 ### Description
 
 ```ps1
-Write-GHActionsFail [[-Message] <String>] [<CommonParameters>]
+Write-GHActionsFail [-Message] <String> [<CommonParameters>]
 ```
 
 Prints an error message to the log and end the process.
@@ -16,11 +16,11 @@ Prints an error message to the log and end the process.
 
 #### `Message`
 
-**\[Optional\]** `<string>` Message that need to log at error level.
+`<string>` Message that need to log at error level.
 
 > - **Parameter Set:** \*
 > - **Position:** 0
-> - **Value From Pipeline:** False ❌
+> - **Value From Pipeline:** Standard ✔
 > - **Support Wildcard Characters:** False ❌
 
 ### Output
