@@ -1,21 +1,21 @@
 ## `Get-GHActionsWebhookEventPayload`
 
-SYNOPSIS
-    GitHub Actions - Get Webhook Event Payload
+| **Type** | **In Version** |
+|:--|:--|
+| Function | >= v0.2.0 |
 
+### Description
 
-SYNTAX
-    Get-GHActionsWebhookEventPayload [<CommonParameters>]
+```ps1
+Get-GHActionsWebhookEventPayload [<CommonParameters>]
+```
 
+Get the complete webhook event payload.
 
-DESCRIPTION
-    Get the complete webhook event payload.
+### Parameter
 
+*N/A*
 
-RELATED LINKS
+### Output
 
-REMARKS
-    To see the examples, type: "Get-Help Get-GHActionsWebhookEventPayload -Examples"
-    For more information, type: "Get-Help Get-GHActionsWebhookEventPayload -Detailed"
-    For technical information, type: "Get-Help Get-GHActionsWebhookEventPayload -Full"
-
+`<hashtable>`

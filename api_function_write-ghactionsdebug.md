@@ -1,21 +1,28 @@
 ## `Write-GHActionsDebug`
 
-SYNOPSIS
-    GitHub Actions - Write Debug
+| **Type** | **In Version** |
+|:--|:--|
+| Function | >= v0.2.0 |
 
+### Description
 
-SYNTAX
-    Write-GHActionsDebug [-Message] <String> [<CommonParameters>]
+```ps1
+Write-GHActionsDebug [-Message] <String> [<CommonParameters>]
+```
 
+Prints a debug message to the log.
 
-DESCRIPTION
-    Prints a debug message to the log.
+### Parameter
 
+#### `Message`
 
-RELATED LINKS
+`<string>` Message that need to log at debug level.
 
-REMARKS
-    To see the examples, type: "Get-Help Write-GHActionsDebug -Examples"
-    For more information, type: "Get-Help Write-GHActionsDebug -Detailed"
-    For technical information, type: "Get-Help Write-GHActionsDebug -Full"
+> - **Parameter Set:** \*
+> - **Position:** 0
+> - **Value From Pipeline:** Standard ✔
+> - **Support Wildcard Characters:** False ❌
 
+### Output
+
+`<void>`

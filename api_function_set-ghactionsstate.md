@@ -1,21 +1,37 @@
 ## `Set-GHActionsState`
 
-SYNOPSIS
-    GitHub Actions - Set State
+| **Type** | **In Version** |
+|:--|:--|
+| Function | >= v0.2.0 |
 
+### Description
 
-SYNTAX
-    Set-GHActionsState [-Name] <String> [-Value] <String> [<CommonParameters>]
+```ps1
+Set-GHActionsState [-Name] <String> [-Value] <String> [<CommonParameters>]
+```
 
+Set state.
 
-DESCRIPTION
-    Set state.
+### Parameter
 
+#### `Name`
 
-RELATED LINKS
+`<string>` Name of the state.
 
-REMARKS
-    To see the examples, type: "Get-Help Set-GHActionsState -Examples"
-    For more information, type: "Get-Help Set-GHActionsState -Detailed"
-    For technical information, type: "Get-Help Set-GHActionsState -Full"
+> - **Parameter Set:** \*
+> - **Position:** 0
+> - **Value From Pipeline:** False ❌
+> - **Support Wildcard Characters:** False ❌
 
+#### `Value`
+
+`<string>` Value of the state.
+
+> - **Parameter Set:** \*
+> - **Position:** 1
+> - **Value From Pipeline:** False ❌
+> - **Support Wildcard Characters:** False ❌
+
+### Output
+
+`<void>`

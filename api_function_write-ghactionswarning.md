@@ -1,21 +1,88 @@
 ## `Write-GHActionsWarning`
 
-SYNOPSIS
-    GitHub Actions - Write Warning
+| **Type** | **In Version** |
+|:--|:--|
+| Function | >= v0.2.0 |
 
+### Description
 
-SYNTAX
-    Write-GHActionsWarning [-Message] <String> [-File <String>] [-Line <UInt32>] [-Col <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>] [<Common 
-    Parameters>]
+```ps1
+Write-GHActionsWarning [-Message] <String> [-File <String>] [-Line <UInt32>] [-Col <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>] [<CommonParameters>]
+```
 
+Prints an warning message to the log.
 
-DESCRIPTION
-    Prints a warning message to the log.
+This is the alias of function [`Write-GHActionsAnnotation`](./api_function_write-ghactionsannotation#Write-GHActionsAnnotation):
 
+```ps1
+Write-GHActionsAnnotation [-Type] Warning [-Message] <String> [-File <String>] [-Line <UInt32>] [-Col <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>] [<CommonParameters>]
+```
 
-RELATED LINKS
+### Parameter
 
-REMARKS
-    To see the examples, type: "Get-Help Write-GHActionsWarning -Examples"
-    For more information, type: "Get-Help Write-GHActionsWarning -Detailed"
-    For technical information, type: "Get-Help Write-GHActionsWarning -Full"
+#### `Message`
+
+`<string>` Message that need to log at warning level.
+
+> - **Parameter Set:** \*
+> - **Position:** 0
+> - **Value From Pipeline:** False ❌
+> - **Support Wildcard Characters:** False ❌
+
+#### `File`
+
+**\[Optional\]** `<string>` Issue file path.
+
+> - **Parameter Set:** \*
+> - **Position:** Named
+> - **Value From Pipeline:** False ❌
+> - **Support Wildcard Characters:** False ❌
+
+#### `Line`
+
+**\[Optional\]** `<uint32>` Issue file line start.
+
+> - **Parameter Set:** \*
+> - **Position:** Named
+> - **Value From Pipeline:** False ❌
+> - **Support Wildcard Characters:** False ❌
+
+#### `Col`
+
+**\[Optional\]** `<uint32>` Issue file column start.
+
+> - **Parameter Set:** \*
+> - **Position:** Named
+> - **Value From Pipeline:** False ❌
+> - **Support Wildcard Characters:** False ❌
+
+#### `EndLine`
+
+**\[Optional\]** `<uint32>` Issue file line end.
+
+> - **Parameter Set:** \*
+> - **Position:** Named
+> - **Value From Pipeline:** False ❌
+> - **Support Wildcard Characters:** False ❌
+
+#### `EndColumn`
+
+**\[Optional\]** `<uint32>` Issue file column end.
+
+> - **Parameter Set:** \*
+> - **Position:** Named
+> - **Value From Pipeline:** False ❌
+> - **Support Wildcard Characters:** False ❌
+
+#### `Title`
+
+**\[Optional\]** `<string>` Issue title.
+
+> - **Parameter Set:** \*
+> - **Position:** Named
+> - **Value From Pipeline:** False ❌
+> - **Support Wildcard Characters:** False ❌
+
+### Output
+
+`<void>`

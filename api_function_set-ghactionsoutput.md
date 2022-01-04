@@ -1,21 +1,37 @@
 ## `Set-GHActionsOutput`
 
-SYNOPSIS
-    GitHub Actions - Set Output
+| **Type** | **In Version** |
+|:--|:--|
+| Function | >= v0.2.0 |
 
+### Description
 
-SYNTAX
-    Set-GHActionsOutput [-Name] <String> [-Value] <String> [<CommonParameters>]
+```ps1
+Set-GHActionsOutput [-Name] <String> [-Value] <String> [<CommonParameters>]
+```
 
+Set output.
 
-DESCRIPTION
-    Set output.
+### Parameter
 
+#### `Name`
 
-RELATED LINKS
+`<string>` Name of the output.
 
-REMARKS
-    To see the examples, type: "Get-Help Set-GHActionsOutput -Examples"
-    For more information, type: "Get-Help Set-GHActionsOutput -Detailed"
-    For technical information, type: "Get-Help Set-GHActionsOutput -Full"
+> - **Parameter Set:** \*
+> - **Position:** 0
+> - **Value From Pipeline:** False ❌
+> - **Support Wildcard Characters:** False ❌
 
+#### `Value`
+
+`<string>` Value of the output.
+
+> - **Parameter Set:** \*
+> - **Position:** 1
+> - **Value From Pipeline:** False ❌
+> - **Support Wildcard Characters:** False ❌
+
+### Output
+
+`<void>`

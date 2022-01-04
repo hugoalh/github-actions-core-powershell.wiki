@@ -1,21 +1,21 @@
 ## `Get-GHActionsIsDebug`
 
-SYNOPSIS
-    GitHub Actions - Get Debug Status
+| **Type** | **In Version** |
+|:--|:--|
+| Function | >= v0.2.0 |
 
+### Description
 
-SYNTAX
-    Get-GHActionsIsDebug [<CommonParameters>]
+```ps1
+Get-GHActionsIsDebug [<CommonParameters>]
+```
 
-    
-DESCRIPTION
-    Get debug status.
+Get debug status.
 
+### Parameter
 
-RELATED LINKS
+*N/A*
 
-REMARKS
-    To see the examples, type: "Get-Help Get-GHActionsIsDebug -Examples"
-    For more information, type: "Get-Help Get-GHActionsIsDebug -Detailed"
-    For technical information, type: "Get-Help Get-GHActionsIsDebug -Full"
+### Output
 
+`<boolean>`

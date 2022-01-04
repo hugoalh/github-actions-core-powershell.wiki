@@ -1,21 +1,28 @@
 ## `Write-GHActionsFail`
 
-SYNOPSIS
-    GitHub Actions - Write Fail
+| **Type** | **In Version** |
+|:--|:--|
+| Function | >= v0.2.0 |
 
+### Description
 
-SYNTAX
-    Write-GHActionsFail [[-Message] <String>] [<CommonParameters>]
+```ps1
+Write-GHActionsFail [[-Message] <String>] [<CommonParameters>]
+```
 
+Prints an error message to the log and end the process.
 
-DESCRIPTION
-    Prints an error message to the log and end the process.
+### Parameter
 
+#### `Message`
 
-RELATED LINKS
+**\[Optional\]** `<string>` Message that need to log at error level.
 
-REMARKS
-    To see the examples, type: "Get-Help Write-GHActionsFail -Examples"
-    For more information, type: "Get-Help Write-GHActionsFail -Detailed"
-    For technical information, type: "Get-Help Write-GHActionsFail -Full"
+> - **Parameter Set:** \*
+> - **Position:** 0
+> - **Value From Pipeline:** False ❌
+> - **Support Wildcard Characters:** False ❌
 
+### Output
+
+`<void>`

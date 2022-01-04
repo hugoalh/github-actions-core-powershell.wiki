@@ -7,10 +7,10 @@
 ### Description
 
 ```ps1
+# Single
 Add-GHActionsEnvironmentVariable [-Name] <String> [-Value] <String> [<CommonParameters>]
-```
 
-```ps1
+# Multiple
 Add-GHActionsEnvironmentVariable [-InputObject] <Object> [<CommonParameters>]
 ```
 
