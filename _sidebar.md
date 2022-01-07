@@ -10,7 +10,7 @@
 
 - [`Add-GHActionsEnvironmentVariable`](./api_function_add-ghactionsenvironmentvariable#Add-GHActionsEnvironmentVariable)
 - [`Add-GHActionsPATH`](./api_function_add-ghactionspath#Add-GHActionsPATH)
-- `Add-GHActionsProblemMatcher`
+- [`Add-GHActionsProblemMatcher`](./api_function_add-ghactionsproblemmatcher#Add-GHActionsProblemMatcher)
 - [`Add-GHActionsSecretMask`](./api_function_add-ghactionssecretmask#Add-GHActionsSecretMask)
 - [`Disable-GHActionsEchoCommand`](./api_function_disable-ghactionsechocommand#Disable-GHActionsEchoCommand)
 - [`Disable-GHActionsProcessingCommand`](./api_function_disable-ghactionsprocessingcommand#Disable-GHActionsProcessingCommand)
@@ -22,7 +22,7 @@
 - [`Get-GHActionsIsDebug`](./api_function_get-ghactionsisdebug#Get-GHActionsIsDebug)
 - [`Get-GHActionsState`](./api_function_get-ghactionsstate#Get-GHActionsState)
 - [`Get-GHActionsWebhookEventPayload`](./api_function_get-ghactionswebhookeventpayload#Get-GHActionsWebhookEventPayload)
-- `Remove-GHActionsProblemMatcher`
+- [`Remove-GHActionsProblemMatcher`](./api_function_remove-ghactionsproblemmatcher#Remove-GHActionsProblemMatcher)
 - [`Set-GHActionsOutput`](./api_function_set-ghactionsoutput#Set-GHActionsOutput)
 - [`Set-GHActionsState`](./api_function_set-ghactionsstate#Set-GHActionsState)
 - [`Write-GHActionsAnnotation`](./api_function_write-ghactionsannotation#Write-GHActionsAnnotation)
