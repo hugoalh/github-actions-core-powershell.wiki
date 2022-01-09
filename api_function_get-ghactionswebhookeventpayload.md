@@ -7,15 +7,18 @@
 ### Description
 
 ```ps1
-Get-GHActionsWebhookEventPayload [<CommonParameters>]
+Get-GHActionsWebhookEventPayload [-AsHashTable] [<CommonParameters>]
 ```
 
 Get the complete webhook event payload.
 
 ### Parameter
 
-*N/A*
+#### `AsHashTable`
+
+**\[Optional\]** `<switch>` Output as hashtable instead of object.
 
 ### Output
 
-`<hashtable>`
+- `<hashtable>`
+- `<pscustomobject>`

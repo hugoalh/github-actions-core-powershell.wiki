@@ -20,7 +20,7 @@ Prints an error message to the log and end the process.
 
 > - **Parameter Set:** \*
 > - **Position:** 0
-> - **Value From Pipeline:** Standard ✔
+> - **Value From Pipeline:** False ❌
 > - **Support Wildcard Characters:** False ❌
 
 ### Output

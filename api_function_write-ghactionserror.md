@@ -7,7 +7,7 @@
 ### Description
 
 ```ps1
-Write-GHActionsError [-Message] <String> [-File <String>] [-Line <UInt32>] [-Col <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>] [<CommonParameters>]
+Write-GHActionsError [-Message] <String> [-File <String>] [-Line <UInt32>] [-Column <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>] [<CommonParameters>]
 ```
 
 Prints an error message to the log.
@@ -15,7 +15,7 @@ Prints an error message to the log.
 This is the alias of function [`Write-GHActionsAnnotation`](./api_function_write-ghactionsannotation#Write-GHActionsAnnotation):
 
 ```ps1
-Write-GHActionsAnnotation [-Type] Error [-Message] <String> [-File <String>] [-Line <UInt32>] [-Col <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>] [<CommonParameters>]
+Write-GHActionsAnnotation [-Type] Error [-Message] <String> [-File <String>] [-Line <UInt32>] [-Column <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>] [<CommonParameters>]
 ```
 
 ### Parameter
@@ -47,7 +47,7 @@ Write-GHActionsAnnotation [-Type] Error [-Message] <String> [-File <String>] [-L
 > - **Value From Pipeline:** False ❌
 > - **Support Wildcard Characters:** False ❌
 
-#### `Col`
+#### `Column`
 
 **\[Optional\]** `<uint32>` Issue file column start.
 

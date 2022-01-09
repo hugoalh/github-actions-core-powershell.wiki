@@ -7,7 +7,7 @@
 ### Description
 
 ```ps1
-Write-GHActionsAnnotation [-Type] {Notice | Warning | Warn | Error} [-Message] <String> [-File <String>] [-Line <UInt32>] [-Col <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>] [<CommonParameters>]
+Write-GHActionsAnnotation [-Type] {Notice | Warning | Warn | Error} [-Message] <String> [-File <String>] [-Line <UInt32>] [-Column <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>] [<CommonParameters>]
 ```
 
 Prints an annotation message to the log.
@@ -56,7 +56,7 @@ Prints an annotation message to the log.
 > - **Value From Pipeline:** False ❌
 > - **Support Wildcard Characters:** False ❌
 
-#### `Col`
+#### `Column`
 
 **\[Optional\]** `<uint32>` Issue file column start.
 
