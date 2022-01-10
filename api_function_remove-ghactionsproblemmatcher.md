@@ -10,13 +10,13 @@
 Remove-GHActionsProblemMatcher [-Owner] <String[]> [<CommonParameters>]
 ```
 
-Remove problem matcher.
+Remove problem matcher that previously added from function [`Add-GHActionsProblemMatcher`](./api_function_add-ghactionsproblemmatcher#Add-GHActionsProblemMatcher).
 
 ### Parameter
 
 #### `Owner`
 
-`<string[]>` Owner of the problem matcher.
+`<string[]>` Owner of the problem matcher that previously added from function [`Add-GHActionsProblemMatcher`](./api_function_add-ghactionsproblemmatcher#Add-GHActionsProblemMatcher).
 
 > - **Parameter Set:** \*
 > - **Position:** 0
