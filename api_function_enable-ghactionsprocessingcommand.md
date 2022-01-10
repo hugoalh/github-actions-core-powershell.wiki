@@ -16,7 +16,7 @@ Resume processing any workflow commands to allow running workflow commands.
 
 #### `EndToken`
 
-`<string>` A GUID token from function [`Disable-GHActionsProcessingCommand`](./api_function_disable-ghactionsprocessingcommand#Disable-GHActionsProcessingCommand).
+`<string>` An end token from function [`Disable-GHActionsProcessingCommand`](./api_function_disable-ghactionsprocessingcommand#Disable-GHActionsProcessingCommand).
 
 > - **Parameter Set:** \*
 > - **Position:** 0

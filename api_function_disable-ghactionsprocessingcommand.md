@@ -7,15 +7,23 @@
 ### Description
 
 ```ps1
-Disable-GHActionsProcessingCommand [<CommonParameters>]
+Disable-GHActionsProcessingCommand [[-EndToken] <String>] [<CommonParameters>]
 ```
 
 Stop processing any workflow commands to allow log anything without accidentally running workflow commands.
 
 ### Parameter
 
-*N/A*
+#### `EndToken`
+
+**\[Optional\]** `<string = (New-Guid).Guid>` An end token (default to GUID) to use in function [`Enable-GHActionsProcessingCommand`](./api_function_enable-ghactionsprocessingcommand#Enable-GHActionsProcessingCommand).
+
+> - **Parameter Set:** \*
+> - **Position:** 0
+> - **Value From Pipeline:** False ❌
+> - **Support Wildcard Characters:** False ❌
+
 
 ### Output
 
-`<string>` A GUID token to use in function [`Enable-GHActionsProcessingCommand`](./api_function_enable-ghactionsprocessingcommand#Enable-GHActionsProcessingCommand).
+`<string>` An end token (default to GUID) to use in function [`Enable-GHActionsProcessingCommand`](./api_function_enable-ghactionsprocessingcommand#Enable-GHActionsProcessingCommand).
