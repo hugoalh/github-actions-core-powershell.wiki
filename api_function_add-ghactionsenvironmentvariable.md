@@ -8,7 +8,7 @@
 
 ```ps1
 # 1
-Add-GHActionsEnvironmentVariable [-InputObject] <Object> [<CommonParameters>]
+Add-GHActionsEnvironmentVariable [-InputObject] <Hashtable> [<CommonParameters>]
 
 # 2
 Add-GHActionsEnvironmentVariable [-Name] <String> [-Value] <String> [<CommonParameters>]
@@ -20,7 +20,7 @@ Add environment variable to the system environment variables and automatically m
 
 #### `InputObject`
 
-`<(hashtable | string)>` Environment variables.
+`<hashtable>` Environment variable.
 
 > - **Parameter Set:** 1
 > - **Position:** 0

@@ -7,7 +7,7 @@
 ### Description
 
 ```ps1
-Add-GHActionsSecretMask [-Value] <String> [<CommonParameters>]
+Add-GHActionsSecretMask [-Value] <String> [-Smart] [<CommonParameters>]
 ```
 
 Make a secret will get masked from the log.
@@ -22,6 +22,10 @@ Make a secret will get masked from the log.
 > - **Position:** 0
 > - **Value From Pipeline:** Standard ✔
 > - **Support Wildcard Characters:** False ❌
+
+#### `Smart`
+
+**\[Optional\]** `<switch>` Use improved method to well make a secret will get masked from the log.
 
 ### Output
 

@@ -7,7 +7,7 @@
 ### Description
 
 ```ps1
-Write-GHActionsAnnotation [-Type] {Notice | Warning | Warn | Error} [-Message] <String> [-File <String>] [-Line <UInt32>] [-Column <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>] [<CommonParameters>]
+Write-GHActionsAnnotation [-Type] {Notice | Warning | Error} [-Message] <String> [-File <String>] [-Line <UInt32>] [-Column <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>] [<CommonParameters>]
 ```
 
 Prints an annotation message to the log.
@@ -18,11 +18,9 @@ Prints an annotation message to the log.
 
 `<enum.standard>` Annotation type.
 
-| **String** | **UInt32** |
-|:-:|:-:|
-| `Notice` | `0` |
-| `Warning` / `Warn` | `1` |
-| `Error` | `2` |
+- `Notice`
+- `Warning`
+- `Error`
 
 > - **Parameter Set:** \*
 > - **Position:** 0
