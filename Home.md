@@ -15,9 +15,7 @@ GitHub Actions Toolkit (PowerShell) is a PowerShell module to provide a better a
 | ✍ | **Draft:** This is in draft, maybe have not covered all the things. |
 | 🚧 | **Constructing:** This is in constructing, maybe available in the future version. |
 | 🧪 | **Experimental:** This is in testing, maybe available in the latest version and/or future version. |
-| ⏲{👎} | **Planned Deprecate:** This is planned to deprecate. |
 | 👎 | **Deprecated:** This is officially deprecated, maybe remove in the future version, also maybe throw warning in the latest version. |
-| ⏲{❌} | **Planned Remove:** This is officially deprecated and planned to remove, maybe throw warning in the latest version. |
 | ❌ | **Removed:** This is officially removed, will throw error in the latest version. |
 
 ### Contribute

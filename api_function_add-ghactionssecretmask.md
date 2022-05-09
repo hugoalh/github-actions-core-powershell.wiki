@@ -2,7 +2,7 @@
 
 | **Type** | **In Version** |
 |:--|:--|
-| Function | >= v0.2.0 |
+| Function | v0.2.X |
 
 ### Description
 
