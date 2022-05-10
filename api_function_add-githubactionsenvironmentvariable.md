@@ -25,7 +25,7 @@ Add environment variable to the system environment variables and automatically m
 
 #### `InputObject`
 
-`<Hashtable>` Environment variable.
+`<Hashtable>` Environment variables.
 
 - **Parameter Set:** Multiple
 - **Position:** 0
