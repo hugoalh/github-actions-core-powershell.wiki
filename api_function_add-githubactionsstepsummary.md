@@ -1,5 +1,7 @@
 ## `Add-GitHubActionsStepSummary`
 
+> **⚠ Important:** Do not confused with function [`Set-GitHubActionsStepSummary`](./api_function_set-githubactionsstepsummary#Set-GitHubActionsStepSummary)!
+
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**

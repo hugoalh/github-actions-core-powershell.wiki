@@ -12,7 +12,7 @@
 ### Description
 
 ```ps1
-# Parameter Set: Multiple
+# Parameter Set: Multiple (Default)
 Add-GitHubActionsEnvironmentVariable [-InputObject] <Hashtable>
 
 # Parameter Set: Single
