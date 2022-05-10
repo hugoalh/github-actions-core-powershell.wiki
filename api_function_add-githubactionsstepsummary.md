@@ -10,7 +10,7 @@
 ### Description
 
 ```ps1
-Add-GitHubActionsStepSummary [-Value] <String[]>
+Add-GitHubActionsStepSummary [[-Value] <String[]>]
 ```
 
 Add some GitHub flavored Markdown for step so that it will be displayed on the summary page of a run; Can use to display and group unique content, such as test result summaries, so that viewing the result of a run does not need to go into the logs to see important information related to the run, such as failures. When a run's job finishes, the summaries for all steps in a job are grouped together into a single job summary and are shown on the run summary page. If multiple jobs generate summaries, the job summaries are ordered by job completion time.
@@ -19,7 +19,7 @@ Add some GitHub flavored Markdown for step so that it will be displayed on the s
 
 #### `Value`
 
-`<String[]>` Content.
+**\[Optional\]** `<String[] = @('')>` Content.
 
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
