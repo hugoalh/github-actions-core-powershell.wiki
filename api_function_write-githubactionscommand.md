@@ -11,9 +11,9 @@
 Write-GitHubActionsCommand [-Command] <String> [[-Message] <String>] [[-Property] <Hashtable>]
 ```
 
-Write command.
+Write command to communicate with the runner machine.
 
-This function will be useful when GitHub Actions has new commands but this module has not included yet; This is also a major function that service remaining functions.
+This is a major function that service most of the functions; This function also will be useful when GitHub Actions has new commands but this module has not included yet.
 
 ### Parameter
 

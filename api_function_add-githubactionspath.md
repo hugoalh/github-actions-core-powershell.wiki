@@ -11,7 +11,7 @@
 Add-GitHubActionsPATH [-Path] <String[]> [-NoValidator]
 ```
 
-Add directory to the system `PATH` variable and automatically makes it available to all subsequent actions in the current job; The currently running action cannot access the updated path variable.
+Add directory to the system `PATH` variable and automatically makes it available to all subsequent actions in the current job; The currently running action cannot access the updated path variables.
 
 ### Parameter
 
