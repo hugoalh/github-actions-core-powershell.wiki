@@ -15,16 +15,41 @@ Prints an error message to the log and end the process.
 
 ### Parameter
 
-#### `Message`
+#### `Column`
 
-`<String>` Message that need to log at error level.
+**\[Optional\]** `<UInt>` Issue file column start.
 
-- **Position:** 0
+- **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
-- **Accept Wildcard Characters:** False ❌
 - **Alias:**
-  - `Content`
+  - `Col`
+  - `ColStart`
+  - `ColumnStart`
+  - `StartCol`
+  - `StartColumn`
+
+#### `EndColumn`
+
+**\[Optional\]** `<UInt>` Issue file column end.
+
+- **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** False ❌
+- **Alias:**
+  - `ColEnd`
+  - `ColumnEnd`
+  - `EndCol`
+
+#### `EndLine`
+
+**\[Optional\]** `<UInt>` Issue file line end.
+
+- **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** False ❌
+- **Alias:**
+  - `LineEnd`
 
 #### `File`
 
@@ -48,41 +73,16 @@ Prints an error message to the log and end the process.
   - `LineStart`
   - `StartLine`
 
-#### `Column`
+#### `Message`
 
-**\[Optional\]** `<UInt>` Issue file column start.
+`<String>` Message that need to log at error level.
 
-- **Position:** Named
+- **Position:** 0
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Wildcard Characters:** False ❌
 - **Alias:**
-  - `Col`
-  - `ColStart`
-  - `ColumnStart`
-  - `StartCol`
-  - `StartColumn`
-
-#### `EndLine`
-
-**\[Optional\]** `<UInt>` Issue file line end.
-
-- **Position:** Named
-- **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** False ❌
-- **Alias:**
-  - `LineEnd`
-
-#### `EndColumn`
-
-**\[Optional\]** `<UInt>` Issue file column end.
-
-- **Position:** Named
-- **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** False ❌
-- **Alias:**
-  - `ColEnd`
-  - `ColumnEnd`
-  - `EndCol`
+  - `Content`
 
 #### `Title`
 

@@ -15,29 +15,41 @@ Prints an annotation message to the log.
 
 ### Parameter
 
-#### `Type`
+#### `Column`
 
-`<Enum:GitHubActionsAnnotationType>` Annotation type.
+**\[Optional\]** `<UInt>` Issue file column start.
 
-- **Enum:**
-  - `Notice`
-  - `Warning`
-  - `Error`
-- **Position:** 0
+- **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
-- **Accept Wildcard Characters:** False ❌
-
-#### `Message`
-
-`<String>` Message that need to log at annotation.
-
-- **Position:** 1
-- **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
-- **Accept Wildcard Characters:** False ❌
 - **Alias:**
-  - `Content`
+  - `Col`
+  - `ColStart`
+  - `ColumnStart`
+  - `StartCol`
+  - `StartColumn`
+
+#### `EndColumn`
+
+**\[Optional\]** `<UInt>` Issue file column end.
+
+- **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
+- **Alias:**
+  - `ColEnd`
+  - `ColumnEnd`
+  - `EndCol`
+
+#### `EndLine`
+
+**\[Optional\]** `<UInt>` Issue file line end.
+
+- **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
+- **Alias:**
+  - `LineEnd`
 
 #### `File`
 
@@ -61,41 +73,16 @@ Prints an annotation message to the log.
   - `LineStart`
   - `StartLine`
 
-#### `Column`
+#### `Message`
 
-**\[Optional\]** `<UInt>` Issue file column start.
+`<String>` Message that need to log at annotation.
 
-- **Position:** Named
+- **Position:** 1
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Wildcard Characters:** False ❌
 - **Alias:**
-  - `Col`
-  - `ColStart`
-  - `ColumnStart`
-  - `StartCol`
-  - `StartColumn`
-
-#### `EndLine`
-
-**\[Optional\]** `<UInt>` Issue file line end.
-
-- **Position:** Named
-- **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
-- **Alias:**
-  - `LineEnd`
-
-#### `EndColumn`
-
-**\[Optional\]** `<UInt>` Issue file column end.
-
-- **Position:** Named
-- **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
-- **Alias:**
-  - `ColEnd`
-  - `ColumnEnd`
-  - `EndCol`
+  - `Content`
 
 #### `Title`
 
@@ -107,6 +94,19 @@ Prints an annotation message to the log.
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Header`
+
+#### `Type`
+
+`<Enum:GitHubActionsAnnotationType>` Annotation type.
+
+- **Enum:**
+  - `Notice`
+  - `Warning`
+  - `Error`
+- **Position:** 0
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Wildcard Characters:** False ❌
 
 ### Output
 

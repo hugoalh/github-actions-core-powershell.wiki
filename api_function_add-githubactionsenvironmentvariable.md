@@ -12,10 +12,10 @@
 ### Description
 
 ```ps1
-# Parameter Set: Multiple (Default)
+# Parameter Set: multiple (Default)
 Add-GitHubActionsEnvironmentVariable [-InputObject] <Hashtable>
 
-# Parameter Set: Single
+# Parameter Set: single
 Add-GitHubActionsEnvironmentVariable [-Name] <String> [-Value] <String>
 ```
 
@@ -27,7 +27,7 @@ Add environment variable to the system environment variables and automatically m
 
 `<Hashtable>` Environment variables.
 
-- **Parameter Set:** Multiple
+- **Parameter Set:** multiple
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -39,7 +39,7 @@ Add environment variable to the system environment variables and automatically m
 
 `<String>` Environment variable name.
 
-- **Parameter Set:** Single
+- **Parameter Set:** single
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
@@ -51,7 +51,7 @@ Add environment variable to the system environment variables and automatically m
 
 `<String>` Environment variable value.
 
-- **Parameter Set:** Single
+- **Parameter Set:** single
 - **Position:** 1
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔

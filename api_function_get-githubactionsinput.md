@@ -8,16 +8,16 @@
 ### Description
 
 ```ps1
-# Parameter Set: One (Default)
-Get-GitHubActionsInput [-Name] <String> [-Require] [-Trim]
-
-# Parameter Set: All
+# Parameter Set: all
 Get-GitHubActionsInput -All [-Trim]
 
-# Parameter Set: Prefix
+# Parameter Set: one (Default)
+Get-GitHubActionsInput [-Name] <String> [-Require] [-Trim]
+
+# Parameter Set: prefix
 Get-GitHubActionsInput -NamePrefix <String> [-Trim]
 
-# Parameter Set: Suffix
+# Parameter Set: suffix
 Get-GitHubActionsInput -NameSuffix <String> [-Trim]
 ```
 
@@ -25,13 +25,20 @@ Get input.
 
 ### Parameter
 
+#### `All`
+
+`<Switch>` Get all of the inputs.
+
+- **Parameter Set:** all
+- **Position:** Named
+
 #### `Name`
 
 `<String>` Name of the input.
 
 > **⚠ Important:** When this value contains wildcard characters, will throw an error!
 
-- **Parameter Set:** One
+- **Parameter Set:** one
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -39,24 +46,13 @@ Get input.
 - **Alias:**
   - `Key`
 
-#### `Require`
-
-**\[Optional\]** `<Switch>` Whether the input is require; If required and not present, will throw an error.
-
-- **Parameter Set:** One
-- **Position:** Named
-- **Alias:**
-  - `Force`
-  - `Forced`
-  - `Required`
-
 #### `NamePrefix`
 
 `<String>` Name of the inputs start with.
 
 > **⚠ Important:** When this value contains wildcard characters, will throw an error!
 
-- **Parameter Set:** Prefix
+- **Parameter Set:** prefix
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -78,7 +74,7 @@ Get input.
 
 > **⚠ Important:** When this value contains wildcard characters, will throw an error!
 
-- **Parameter Set:** Suffix
+- **Parameter Set:** suffix
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -94,23 +90,27 @@ Get input.
   - `SuffixKey`
   - `SuffixName`
 
-#### `All`
+#### `Require`
 
-`<Switch>` Get all of the inputs.
+**\[Optional\]** `<Switch>` Whether the input is require; If required and not present, will throw an error.
 
-- **Parameter Set:** All
+- **Parameter Set:** one
 - **Position:** Named
+- **Alias:**
+  - `Force`
+  - `Forced`
+  - `Required`
 
 #### `Trim`
 
 **\[Optional\]** `<Switch>` Trim the input's value.
 
-- **Parameter Set:** One / All / Prefix / Suffix
+- **Parameter Set:** one / all / prefix / suffix
 - **Position:** Named
 
 ### Output
 
-- **One:** `<String>`
-- **All:** `<Hashtable>`
-- **Prefix:** `<Hashtable>`
-- **Suffix:** `<Hashtable>`
+- **all:** `<Hashtable>`
+- **one:** `<String>`
+- **prefix:** `<Hashtable>`
+- **suffix:** `<Hashtable>`

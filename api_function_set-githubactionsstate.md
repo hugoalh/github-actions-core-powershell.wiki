@@ -10,10 +10,10 @@
 ### Description
 
 ```ps1
-# Parameter Set: Multiple (Default)
+# Parameter Set: multiple (Default)
 Set-GitHubActionsState [-InputObject] <Hashtable>
 
-# Parameter Set: Single
+# Parameter Set: single
 Set-GitHubActionsState [-Name] <String> [[-Value] <String>]
 ```
 
@@ -25,7 +25,7 @@ Set state.
 
 `<Hashtable>` States.
 
-- **Parameter Set:** Multiple
+- **Parameter Set:** multiple
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -37,7 +37,7 @@ Set state.
 
 `<String>` Name of the state.
 
-- **Parameter Set:** Single
+- **Parameter Set:** single
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
@@ -49,7 +49,7 @@ Set state.
 
 **\[Optional\]** `<String = ''>` Value of the state.
 
-- **Parameter Set:** Single
+- **Parameter Set:** single
 - **Position:** 1
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔

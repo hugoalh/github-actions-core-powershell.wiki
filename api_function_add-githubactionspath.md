@@ -15,6 +15,16 @@ Add directory to the system `PATH` variable and automatically makes it available
 
 ### Parameter
 
+#### `NoValidator`
+
+**\[Optional\]** `<Switch>` Disable validator to not check the path is valid or not.
+
+- **Position:** Named
+- **Alias:**
+  - `NoValidate`
+  - `SkipValidate`
+  - `SkipValidator`
+
 #### `Path`
 
 `<String[]>` System path.
@@ -25,16 +35,6 @@ Add directory to the system `PATH` variable and automatically makes it available
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Paths`
-
-#### `NoValidator`
-
-**\[Optional\]** `<Switch>` Disable validator to not check the path is valid or not.
-
-- **Position:** Named
-- **Alias:**
-  - `NoValidate`
-  - `SkipValidate`
-  - `SkipValidator`
 
 ### Output
 

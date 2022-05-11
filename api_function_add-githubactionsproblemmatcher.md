@@ -8,6 +8,10 @@
 ### Description
 
 ```ps1
+# Parameter Set: literal-path (>= v0.3.1)
+Add-GitHubActionsProblemMatcher -LiteralPath <String[]>
+
+# Parameter Set: path (Default)
 Add-GitHubActionsProblemMatcher [-Path] <String[]>
 ```
 
@@ -59,10 +63,28 @@ Problem matcher has specified schema:
 
 ### Parameter
 
+#### `LiteralPath`
+
+**(>= v0.3.1)** `<String[]>` Relative literal path to the JSON file problem matcher.
+
+- **Parameter Set:** literal-path
+- **Position:** Named
+- **Accept Pipeline Input:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Wildcard Characters:** False ❌
+- **Alias:**
+  - `LiteralFile`
+  - `LiteralFiles`
+  - `LiteralPaths`
+  - `LP`
+  - `PSPath`
+  - `PSPaths`
+
 #### `Path`
 
 `<String[]>` Relative path to the JSON file problem matcher.
 
+- **Parameter Set:** path
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
 - **Accept Pipeline Input By Property Name:** True ✔
@@ -71,8 +93,8 @@ Problem matcher has specified schema:
   - `File`
   - `Files`
   - `Paths`
-  - `PSPath`
-  - `PSPaths`
+  - `PSPath` **(v0.3.0)**
+  - `PSPaths` **(v0.3.0)**
 
 ### Output
 

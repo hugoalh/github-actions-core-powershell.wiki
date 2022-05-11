@@ -10,16 +10,16 @@
 ### Description
 
 ```ps1
-# Parameter Set: One (Default)
-Get-GitHubActionsState [-Name] <String> [-Trim]
-
-# Parameter Set: All
+# Parameter Set: all
 Get-GitHubActionsState -All [-Trim]
 
-# Parameter Set: Prefix
+# Parameter Set: one (Default)
+Get-GitHubActionsState [-Name] <String> [-Trim]
+
+# Parameter Set: prefix
 Get-GitHubActionsState -NamePrefix <String> [-Trim]
 
-# Parameter Set: Suffix
+# Parameter Set: suffix
 Get-GitHubActionsState -NameSuffix <String> [-Trim]
 ```
 
@@ -27,13 +27,20 @@ Get state.
 
 ### Parameter
 
+#### `All`
+
+`<Switch>` Get all of the states.
+
+- **Parameter Set:** all
+- **Position:** Named
+
 #### `Name`
 
 `<String>` Name of the state.
 
 > **⚠ Important:** When this value contains wildcard characters, will throw an error!
 
-- **Parameter Set:** One
+- **Parameter Set:** one
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -47,7 +54,7 @@ Get state.
 
 > **⚠ Important:** When this value contains wildcard characters, will throw an error!
 
-- **Parameter Set:** Prefix
+- **Parameter Set:** prefix
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -69,7 +76,7 @@ Get state.
 
 > **⚠ Important:** When this value contains wildcard characters, will throw an error!
 
-- **Parameter Set:** Suffix
+- **Parameter Set:** suffix
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -85,23 +92,16 @@ Get state.
   - `SuffixKey`
   - `SuffixName`
 
-#### `All`
-
-`<Switch>` Get all of the states.
-
-- **Parameter Set:** All
-- **Position:** Named
-
 #### `Trim`
 
 **\[Optional\]** `<Switch>` Trim the state's value.
 
-- **Parameter Set:** One / All / Prefix / Suffix
+- **Parameter Set:** one / all / prefix / suffix
 - **Position:** Named
 
 ### Output
 
-- **One:** `<String>`
-- **All:** `<Hashtable>`
-- **Prefix:** `<Hashtable>`
-- **Suffix:** `<Hashtable>`
+- **all:** `<Hashtable>`
+- **one:** `<String>`
+- **prefix:** `<Hashtable>`
+- **suffix:** `<Hashtable>`
