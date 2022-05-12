@@ -45,5 +45,5 @@ Get the complete webhook event payload.
 
 ### Output
 
-- `<Hashtable>` When with switch `AsHashtable`.
-- `<PSCustomObject>` Default.
+- `<Hashtable>` When with parameter `AsHashtable`.
+- `<PSCustomObject>` When without parameter `AsHashtable`.
