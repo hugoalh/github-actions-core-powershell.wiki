@@ -15,7 +15,7 @@ Get-GitHubActionsStepSummary [-Raw]
 Get-GitHubActionsStepSummary -Sizes
 ```
 
-Get step summary that added/setted from functions [`Add-GitHubActionsStepSummary`](./api_function_add-githubactionsstepsummary#Add-GitHubActionsStepSummary) and [`Set-GitHubActionsStepSummary`](./api_function_set-githubactionsstepsummary#Set-GitHubActionsStepSummary).
+Get step summary that added and/or setted from functions [`Add-GitHubActionsStepSummary`](./api_function_add-githubactionsstepsummary#Add-GitHubActionsStepSummary) and [`Set-GitHubActionsStepSummary`](./api_function_set-githubactionsstepsummary#Set-GitHubActionsStepSummary).
 
 ### Parameter
 
