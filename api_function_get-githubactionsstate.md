@@ -38,8 +38,6 @@ Get state.
 
 `<String>` Name of the state.
 
-> **⚠ Important:** When this value contains wildcard characters, will throw an error!
-
 - **Parameter Set:** one
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
@@ -51,8 +49,6 @@ Get state.
 #### `NamePrefix`
 
 `<String>` Name of the states start with.
-
-> **⚠ Important:** When this value contains wildcard characters, will throw an error!
 
 - **Parameter Set:** prefix
 - **Position:** Named
@@ -73,8 +69,6 @@ Get state.
 #### `NameSuffix`
 
 `<String>` Name of the states end with.
-
-> **⚠ Important:** When this value contains wildcard characters, will throw an error!
 
 - **Parameter Set:** suffix
 - **Position:** Named

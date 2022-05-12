@@ -36,8 +36,6 @@ Get input.
 
 `<String>` Name of the input.
 
-> **⚠ Important:** When this value contains wildcard characters, will throw an error!
-
 - **Parameter Set:** one
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
@@ -49,8 +47,6 @@ Get input.
 #### `NamePrefix`
 
 `<String>` Name of the inputs start with.
-
-> **⚠ Important:** When this value contains wildcard characters, will throw an error!
 
 - **Parameter Set:** prefix
 - **Position:** Named
@@ -71,8 +67,6 @@ Get input.
 #### `NameSuffix`
 
 `<String>` Name of the inputs end with.
-
-> **⚠ Important:** When this value contains wildcard characters, will throw an error!
 
 - **Parameter Set:** suffix
 - **Position:** Named
