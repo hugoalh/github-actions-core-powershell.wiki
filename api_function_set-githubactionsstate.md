@@ -14,7 +14,7 @@
 Set-GitHubActionsState [-InputObject] <Hashtable>
 
 # Parameter Set: single
-Set-GitHubActionsState [-Name] <String> [[-Value] <String>]
+Set-GitHubActionsState [-Name] <String> [-Value] <String>
 ```
 
 Set state.
@@ -47,7 +47,7 @@ Set state.
 
 #### `Value`
 
-**\[Optional\]** `<String = ''>` Value of the state.
+`<String>` Value of the state.
 
 - **Parameter Set:** single
 - **Position:** 1

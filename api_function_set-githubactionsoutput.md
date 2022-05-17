@@ -12,7 +12,7 @@
 Set-GitHubActionsOutput [-InputObject] <Hashtable>
 
 # Parameter Set: single
-Set-GitHubActionsOutput [-Name] <String> [[-Value] <String>]
+Set-GitHubActionsOutput [-Name] <String> [-Value] <String>
 ```
 
 Set output.
@@ -45,7 +45,7 @@ Set output.
 
 #### `Value`
 
-**\[Optional\]** `<String = ''>` Value of the output.
+`<String>` Value of the output.
 
 - **Parameter Set:** single
 - **Position:** 1

@@ -11,7 +11,7 @@
 ### Description
 
 ```ps1
-Add-GitHubActionsSecretMask [[-Value] <String>] [-WithChunks]
+Add-GitHubActionsSecretMask [-Value] <String> [-WithChunks]
 ```
 
 Make a secret will get masked from the log.
@@ -20,7 +20,7 @@ Make a secret will get masked from the log.
 
 #### `Value`
 
-**\[Optional\]** `<String = ''>` The secret.
+`<String>` The secret.
 
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
