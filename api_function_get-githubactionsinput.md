@@ -12,7 +12,7 @@
 Get-GitHubActionsInput -All [-Trim]
 
 # Parameter Set: one (Default)
-Get-GitHubActionsInput [-Name] <String> [-Require] [-Trim]
+Get-GitHubActionsInput [-Name] <String> [-Require] [-RequireFailMessage <String>] [-Trim]
 
 # Parameter Set: prefix
 Get-GitHubActionsInput -NamePrefix <String> [-Trim]
@@ -94,6 +94,25 @@ Get input.
   - `Force`
   - `Forced`
   - `Required`
+
+#### `RequireFailMessage`
+
+**(>= v0.4.1) \[Optional\]** `<String>` The error message when the input is required and not present; Placeholder `{0}` will represent current input name; Default message:
+
+```ps1
+'Input `{0}` is not defined!'
+#=> Input `foo_bar` is not defined!
+```
+
+- **Parameter Set:** one
+- **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Wildcard Characters:** False ❌
+- **Alias:**
+  - `ErrorMessage`
+  - `FailMessage`
+  - `RequireErrorMessage`
 
 #### `Trim`
 
