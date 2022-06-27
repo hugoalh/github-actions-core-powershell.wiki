@@ -4,7 +4,8 @@
 
 - [Getting Started](./guide_getting-started#Getting-Started)
 
-### API (>= v0.5.0)
+<details open>
+<summary><h3>API (>= v0.5.0)</h3></summary>
 
 #### Function
 
@@ -146,6 +147,7 @@
 - [`Write-GitHubActionsNote`](./api_function_write-githubactionsnotice#Write-GitHubActionsNotice)
 - [`Write-GitHubActionsWarn`](./api_function_write-githubactionswarning#Write-GitHubActionsWarning)
 
+</details>
 <details>
 <summary><h3>API (v0.3.X \~ v0.4.X)</h3></summary>
 
@@ -363,7 +365,6 @@
 - [`Write-GitHubActionsWarn`](./api_function_write-githubactionswarning#Write-GitHubActionsWarning)
 
 </details>
-
 <details>
 <summary><h3>API (v0.2.X)</h3></summary>
 
