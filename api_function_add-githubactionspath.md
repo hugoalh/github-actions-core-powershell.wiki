@@ -3,21 +3,22 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - `Add-GHActionsPATH`
+  - **(v0.3.X \~ v0.4.X)** `Add-GHActionsPATH`
 
 ### Description
 
 ```ps1
-Add-GitHubActionsPATH [-Path] <String[]> [-NoValidator]
+Add-GitHubActionsPATH [-Path] <String[]> [-NoValidator] [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
 ```
 
-Add directory to the system `PATH` variable and automatically makes it available to all subsequent actions in the current job; The currently running action cannot access the updated path variables.
+- **(>= v0.5.0)** Add PATH to current step and all subsequent steps in the current job.
+- **(v0.3.X \~ v0.4.X)** Add directory to the system `PATH` variable and automatically makes it available to all subsequent actions in the current job; The currently running action cannot access the updated path variables.
 
 ### Parameter
 
 #### `NoValidator`
 
-**\[Optional\]** `<Switch>` Disable validator to not check the path is valid or not.
+**\[Optional\]** `<Switch>` Do not check the PATH whether is valid.
 
 - **Position:** Named
 - **Alias:**
@@ -27,7 +28,7 @@ Add directory to the system `PATH` variable and automatically makes it available
 
 #### `Path`
 
-`<String[]>` System path.
+`<String[]>` Path.
 
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
@@ -35,6 +36,26 @@ Add directory to the system `PATH` variable and automatically makes it available
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Paths`
+
+#### `Scope`
+
+**(>= v0.5.0) \[Optional\]** `<EnumFlag:GitHubActionsEnvironmentVariableScopes>` Scope of PATH.
+
+- **Default Value:**
+  ```ps1
+  <# Either (Equal) #>
+  3
+  Current, Subsequent
+  ```
+- **Enum Flag:**
+  | **Name** | **Number** |
+  |:-:|:-:|
+  | `Current` | `1` |
+  | `Subsequent` | `2` |
+- **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Wildcard Characters:** False ❌
 
 ### Output
 

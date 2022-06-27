@@ -3,19 +3,19 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - `Add-GHActionsProblemMatcher`
+  - **(v0.3.X \~ v0.4.X)** `Add-GHActionsProblemMatcher`
 
 ### Description
 
 ```ps1
-# Parameter Set: literal-path (>= v0.3.1)
+# Parameter Set: LiteralPath (>= v0.3.1)
 Add-GitHubActionsProblemMatcher -LiteralPath <String[]>
 
-# Parameter Set: path (Default)
+# Parameter Set: Path (Default)
 Add-GitHubActionsProblemMatcher [-Path] <String[]>
 ```
 
-Problem matchers are a way to scan the output of actions for a specified regular expression pattern and automatically surface that information prominently in the user interface, both annotations and log file decorations are created when a match is detected. For more information, please visit https://github.com/actions/toolkit/blob/main/docs/problem-matchers.md.
+Add problem matcher, a way to scan the output of actions for a specified regular expression pattern and automatically surface that information prominently in the user interface, both annotation and log decoration are created when a match is detected. For more information, please visit https://github.com/actions/toolkit/blob/main/docs/problem-matchers.md.
 
 Problem matcher has specified schema:
 
@@ -67,7 +67,7 @@ Problem matcher has specified schema:
 
 **(>= v0.3.1)** `<String[]>` Relative literal path to the JSON file problem matcher.
 
-- **Parameter Set:** literal-path
+- **Parameter Set:** LiteralPath
 - **Position:** Named
 - **Accept Pipeline Input:** True ✔
 - **Accept Pipeline Input By Property Name:** True ✔
@@ -84,7 +84,7 @@ Problem matcher has specified schema:
 
 `<String[]>` Relative path to the JSON file problem matcher.
 
-- **Parameter Set:** path
+- **Parameter Set:** Path
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
 - **Accept Pipeline Input By Property Name:** True ✔
@@ -93,8 +93,8 @@ Problem matcher has specified schema:
   - `File`
   - `Files`
   - `Paths`
-  - `PSPath` **(v0.3.0)**
-  - `PSPaths` **(v0.3.0)**
+  - **(v0.3.0)** `PSPath`
+  - **(v0.3.0)** `PSPaths`
 
 ### Output
 

@@ -28,7 +28,7 @@ This is a major function that service most of the functions; This function also 
 
 #### `Message`
 
-**\[Optional\]** `<String = ''>` Message.
+**\[Optional\]** `<String>` Message.
 
 - **Position:** 1
 - **Accept Pipeline Input:** False ❌
@@ -39,7 +39,7 @@ This is a major function that service most of the functions; This function also 
 
 #### `Property`
 
-**\[Optional\]** `<Hashtable = @{}>` Command property.
+**\[Optional\]** `<Hashtable>` Command property.
 
 - **Position:** 2
 - **Accept Pipeline Input:** False ❌

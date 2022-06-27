@@ -3,14 +3,14 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - `Disable-GHActionsCommandProcess`
-  - `Disable-GHActionsCommandProcessing`
-  - `Disable-GHActionsCommandsProcess`
-  - `Disable-GHActionsCommandsProcessing`
-  - `Disable-GHActionsProcessCommand`
-  - `Disable-GHActionsProcessCommands`
-  - `Disable-GHActionsProcessingCommand`
-  - `Disable-GHActionsProcessingCommands`
+  - **(v0.3.X \~ v0.4.X)** `Disable-GHActionsCommandProcess`
+  - **(v0.3.X \~ v0.4.X)** `Disable-GHActionsCommandProcessing`
+  - **(v0.3.X \~ v0.4.X)** `Disable-GHActionsCommandsProcess`
+  - **(v0.3.X \~ v0.4.X)** `Disable-GHActionsCommandsProcessing`
+  - **(v0.3.X \~ v0.4.X)** `Disable-GHActionsProcessCommand`
+  - **(v0.3.X \~ v0.4.X)** `Disable-GHActionsProcessCommands`
+  - **(v0.3.X \~ v0.4.X)** `Disable-GHActionsProcessingCommand`
+  - **(v0.3.X \~ v0.4.X)** `Disable-GHActionsProcessingCommands`
   - `Disable-GitHubActionsCommandProcess`
   - `Disable-GitHubActionsCommandProcessing`
   - `Disable-GitHubActionsCommandsProcess`
@@ -18,14 +18,14 @@
   - `Disable-GitHubActionsProcessCommand`
   - `Disable-GitHubActionsProcessCommands`
   - `Disable-GitHubActionsProcessingCommand`
-  - `Stop-GHActionsCommandProcess`
-  - `Stop-GHActionsCommandProcessing`
-  - `Stop-GHActionsCommandsProcess`
-  - `Stop-GHActionsCommandsProcessing`
-  - `Stop-GHActionsProcessCommand`
-  - `Stop-GHActionsProcessCommands`
-  - `Stop-GHActionsProcessingCommand`
-  - `Stop-GHActionsProcessingCommands`
+  - **(v0.3.X \~ v0.4.X)** `Stop-GHActionsCommandProcess`
+  - **(v0.3.X \~ v0.4.X)** `Stop-GHActionsCommandProcessing`
+  - **(v0.3.X \~ v0.4.X)** `Stop-GHActionsCommandsProcess`
+  - **(v0.3.X \~ v0.4.X)** `Stop-GHActionsCommandsProcessing`
+  - **(v0.3.X \~ v0.4.X)** `Stop-GHActionsProcessCommand`
+  - **(v0.3.X \~ v0.4.X)** `Stop-GHActionsProcessCommands`
+  - **(v0.3.X \~ v0.4.X)** `Stop-GHActionsProcessingCommand`
+  - **(v0.3.X \~ v0.4.X)** `Stop-GHActionsProcessingCommands`
   - `Stop-GitHubActionsCommandProcess`
   - `Stop-GitHubActionsCommandProcessing`
   - `Stop-GitHubActionsCommandsProcess`
@@ -41,14 +41,18 @@
 Disable-GitHubActionsProcessingCommands [[-EndToken] <String>]
 ```
 
-Stop processing any commands to allow log anything without accidentally running commands.
+Disable processing any commands, to allow log anything without accidentally execute any commands.
 
 ### Parameter
 
 #### `EndToken`
 
-**\[Optional\]** `<String = ((New-Guid).Guid -replace '-', '')>` An end token for function [`Enable-GitHubActionsProcessingCommands`](./api_function_enable-githubactionsprocessingcommands#Enable-GitHubActionsProcessingCommands), this should be as unique as possible, must not match commands, and must be at least 4 characters.
+**\[Optional\]** `<String>` An end token for function [`Enable-GitHubActionsProcessingCommands`](./api_function_enable-githubactionsprocessingcommands#Enable-GitHubActionsProcessingCommands), must be in single line string, more than or equal to 4 characters, not match any GitHub Actions commands, and unique.
 
+- **Default Value:**
+  ```ps1
+  (New-Guid).Guid -replace '-', ''
+  ```
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌

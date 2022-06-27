@@ -33,8 +33,12 @@ Get the complete webhook event payload.
 
 #### `Depth`
 
-**\[Optional\]** `<Int = 1024>` Set the maximum depth the JSON input is allowed to have.
+**\[Optional\]** `<Int>` Set the maximum depth the JSON input is allowed to have.
 
+- **Default Value:**
+  ```ps1
+  1024
+  ```
 - **Position:** Named
 
 #### `NoEnumerate`

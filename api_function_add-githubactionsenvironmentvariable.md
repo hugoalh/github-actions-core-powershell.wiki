@@ -1,13 +1,16 @@
 ## `Add-GitHubActionsEnvironmentVariable`
 
+> **❌ Removed:** This is officially removed, will throw error in the latest version.
+
 - **Type:** Function
-- **In Version:** >= v0.3.0
+- **In Version:** v0.3.X \~ v0.4.X
 - **Alias:**
   - `Add-GHActionsEnv`
   - `Add-GHActionsEnvironment`
   - `Add-GHActionsEnvironmentVariable`
   - `Add-GitHubActionsEnv`
   - `Add-GitHubActionsEnvironment`
+- **Replaced By:** [`Set-GitHubActionsEnvironmentVariable`](./api_function_set-githubactionsenvironmentvariable#Set-GitHubActionsEnvironmentVariable)
 
 ### Description
 
