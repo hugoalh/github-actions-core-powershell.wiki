@@ -3,8 +3,8 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - `Enter-GHActionsGroup`
-  - `Enter-GHActionsLogGroup`
+  - **(v0.3.X \~ v0.4.X)** `Enter-GHActionsGroup`
+  - **(v0.3.X \~ v0.4.X)** `Enter-GHActionsLogGroup`
   - `Enter-GitHubActionsGroup`
 
 ### Description
@@ -19,7 +19,7 @@ Create an expandable group in the log; Anything write to the log between functio
 
 #### `Title`
 
-`<String[]>` System path.
+`<String>` Title of the log group.
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌

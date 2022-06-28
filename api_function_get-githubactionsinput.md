@@ -3,22 +3,22 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - `Get-GHActionsInput`
+  - **(v0.3.X \~ v0.4.X)** `Get-GHActionsInput`
 
 ### Description
 
 ```ps1
-# Parameter Set: all
-Get-GitHubActionsInput -All [-Trim]
+# Parameter Set: All
+Get-GitHubActionsInput -All [-EmptyStringAsNull] [-Trim]
 
-# Parameter Set: one (Default)
-Get-GitHubActionsInput [-Name] <String> [-Require] [-RequireFailMessage <String>] [-Trim]
+# Parameter Set: One (Default)
+Get-GitHubActionsInput [-Name] <String> [-Mandatory] [-MandatoryMessage <String>] [-EmptyStringAsNull] [-Trim]
 
-# Parameter Set: prefix
-Get-GitHubActionsInput -NamePrefix <String> [-Trim]
+# Parameter Set: Prefix
+Get-GitHubActionsInput -NamePrefix <String> [-EmptyStringAsNull] [-Trim]
 
-# Parameter Set: suffix
-Get-GitHubActionsInput -NameSuffix <String> [-Trim]
+# Parameter Set: Suffix
+Get-GitHubActionsInput -NameSuffix <String> [-EmptyStringAsNull] [-Trim]
 ```
 
 Get input.
@@ -29,14 +29,53 @@ Get input.
 
 `<Switch>` Get all of the inputs.
 
-- **Parameter Set:** all
+- **Parameter Set:** All
 - **Position:** Named
+
+#### `EmptyStringAsNull`
+
+**(>= v0.5.0) \[Optional\]** `<Switch>` Assume empty string of input's value as `$Null`.
+
+- **Parameter Set:**
+  - All
+  - One
+  - Prefix
+  - Suffix
+- **Position:** Named
+
+#### `Mandatory`
+
+**(>= v0.5.0) \[Optional\]** `<Switch>` The input whether is mandatory; If mandatory but not exist, will throw an error.
+
+- **Parameter Set:** One
+- **Position:** Named
+- **Alias:**
+  - `Require`
+  - `Required`
+
+#### `MandatoryMessage`
+
+**(>= v0.5.0) \[Optional\]** `<String>` Message when the input is mandatory but not exist; Placeholder `{0}` will represent current input name.
+
+- **Default Value:**
+  ```ps1
+  'Input `{0}` is not defined!'
+  #=> Input `foo_bar` is not defined!
+  ```
+- **Parameter Set:** One
+- **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Wildcard Characters:** False ❌
+- **Alias:**
+  - `RequiredMessage`
+  - `RequireMessage`
 
 #### `Name`
 
 `<String>` Name of the input.
 
-- **Parameter Set:** one
+- **Parameter Set:** One
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -48,7 +87,7 @@ Get input.
 
 `<String>` Name of the inputs start with.
 
-- **Parameter Set:** prefix
+- **Parameter Set:** Prefix
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -68,7 +107,7 @@ Get input.
 
 `<String>` Name of the inputs end with.
 
-- **Parameter Set:** suffix
+- **Parameter Set:** Suffix
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -84,11 +123,24 @@ Get input.
   - `SuffixKey`
   - `SuffixName`
 
+#### `Trim`
+
+**\[Optional\]** `<Switch>` Trim the input's value.
+
+- **Parameter Set:**
+  - All
+  - One
+  - Prefix
+  - Suffix
+- **Position:** Named
+
 #### `Require`
 
-**\[Optional\]** `<Switch>` Whether the input is require; If required and not present, will throw an error.
+> **❌ Removed:** This is officially removed, will throw error in the latest version.
 
-- **Parameter Set:** one
+**(v0.3.X \~ v0.4.X) \[Optional\]** `<Switch>` Whether the input is require; If required and not present, will throw an error.
+
+- **Parameter Set:** One
 - **Position:** Named
 - **Alias:**
   - `Force`
@@ -97,14 +149,16 @@ Get input.
 
 #### `RequireFailMessage`
 
-**(>= v0.4.1) \[Optional\]** `<String>` The error message when the input is required and not present; Placeholder `{0}` will represent current input name; Default message:
+> **❌ Removed:** This is officially removed, will throw error in the latest version.
+
+**(v0.4.1) \[Optional\]** `<String>` The error message when the input is required and not present; Placeholder `{0}` will represent current input name; Default message:
 
 ```ps1
 'Input `{0}` is not defined!'
 #=> Input `foo_bar` is not defined!
 ```
 
-- **Parameter Set:** one
+- **Parameter Set:** One
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -114,16 +168,9 @@ Get input.
   - `FailMessage`
   - `RequireErrorMessage`
 
-#### `Trim`
-
-**\[Optional\]** `<Switch>` Trim the input's value.
-
-- **Parameter Set:** one / all / prefix / suffix
-- **Position:** Named
-
 ### Output
 
-- **all:** `<Hashtable>`
-- **one:** `<String>`
-- **prefix:** `<Hashtable>`
-- **suffix:** `<Hashtable>`
+- **All:** `<Hashtable>` Inputs.
+- **One:** `<String>` Input value.
+- **Prefix:** `<Hashtable>` Inputs.
+- **Suffix:** `<Hashtable>` Inputs.

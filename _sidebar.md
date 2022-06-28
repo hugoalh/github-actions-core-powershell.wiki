@@ -149,7 +149,7 @@
 
 </details>
 <details>
-<summary><h3>API (v0.3.X \~ v0.4.X)</h3></summary>
+<summary><h3>API (v0.3.X ~ v0.4.X)</h3></summary>
 
 #### Function
 

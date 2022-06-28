@@ -3,14 +3,14 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - `Enable-GHActionsCommandEcho`
-  - `Enable-GHActionsCommandEchoing`
-  - `Enable-GHActionsCommandsEcho`
-  - `Enable-GHActionsCommandsEchoing`
-  - `Enable-GHActionsEchoCommand`
-  - `Enable-GHActionsEchoCommands`
-  - `Enable-GHActionsEchoingCommand`
-  - `Enable-GHActionsEchoingCommands`
+  - **(v0.3.X \~ v0.4.X)** `Enable-GHActionsCommandEcho`
+  - **(v0.3.X \~ v0.4.X)** `Enable-GHActionsCommandEchoing`
+  - **(v0.3.X \~ v0.4.X)** `Enable-GHActionsCommandsEcho`
+  - **(v0.3.X \~ v0.4.X)** `Enable-GHActionsCommandsEchoing`
+  - **(v0.3.X \~ v0.4.X)** `Enable-GHActionsEchoCommand`
+  - **(v0.3.X \~ v0.4.X)** `Enable-GHActionsEchoCommands`
+  - **(v0.3.X \~ v0.4.X)** `Enable-GHActionsEchoingCommand`
+  - **(v0.3.X \~ v0.4.X)** `Enable-GHActionsEchoingCommands`
   - `Enable-GitHubActionsCommandEcho`
   - `Enable-GitHubActionsCommandEchoing`
   - `Enable-GitHubActionsCommandsEcho`
@@ -18,14 +18,14 @@
   - `Enable-GitHubActionsEchoCommand`
   - `Enable-GitHubActionsEchoCommands`
   - `Enable-GitHubActionsEchoingCommand`
-  - `Start-GHActionsCommandEcho`
-  - `Start-GHActionsCommandEchoing`
-  - `Start-GHActionsCommandsEcho`
-  - `Start-GHActionsCommandsEchoing`
-  - `Start-GHActionsEchoCommand`
-  - `Start-GHActionsEchoCommands`
-  - `Start-GHActionsEchoingCommand`
-  - `Start-GHActionsEchoingCommands`
+  - **(v0.3.X \~ v0.4.X)** `Start-GHActionsCommandEcho`
+  - **(v0.3.X \~ v0.4.X)** `Start-GHActionsCommandEchoing`
+  - **(v0.3.X \~ v0.4.X)** `Start-GHActionsCommandsEcho`
+  - **(v0.3.X \~ v0.4.X)** `Start-GHActionsCommandsEchoing`
+  - **(v0.3.X \~ v0.4.X)** `Start-GHActionsEchoCommand`
+  - **(v0.3.X \~ v0.4.X)** `Start-GHActionsEchoCommands`
+  - **(v0.3.X \~ v0.4.X)** `Start-GHActionsEchoingCommand`
+  - **(v0.3.X \~ v0.4.X)** `Start-GHActionsEchoingCommands`
   - `Start-GitHubActionsCommandEcho`
   - `Start-GitHubActionsCommandEchoing`
   - `Start-GitHubActionsCommandsEcho`
@@ -41,7 +41,7 @@
 Enable-GitHubActionsEchoingCommands
 ```
 
-Enable echoing of commands, the run's log will show the command itself; Commands `add-mask`, `debug`, `warning`, and `error` do not support echoing because their outputs are already echoed to the log; Secret `ACTIONS_STEP_DEBUG` will ignore this.
+Enable echoing most of the commands, the log will show the command itself; Secret `ACTIONS_STEP_DEBUG` will ignore this setting.
 
 ### Parameter
 

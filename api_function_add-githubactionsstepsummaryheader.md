@@ -1,0 +1,45 @@
+## `Add-GitHubActionsStepSummaryHeader`
+
+> **⚠ Important:** Do not confused with functions:
+>
+> - [`Add-GitHubActionsStepSummary`](./api_function_add-githubactionsstepsummary#Add-GitHubActionsStepSummary)
+> - [`Add-GitHubActionsStepSummaryImage`](./api_function_add-githubactionsstepsummaryimage#Add-GitHubActionsStepSummaryImage)
+> - [`Add-GitHubActionsStepSummaryLink`](./api_function_add-githubactionsstepsummarylink#Add-GitHubActionsStepSummaryLink)
+> - [`Add-GitHubActionsStepSummarySubscriptText`](./api_function_add-githubactionsstepsummarysubscripttext#Add-GitHubActionsStepSummarySubscriptText)
+> - [`Add-GitHubActionsStepSummarySuperscriptText`](./api_function_add-githubactionsstepsummarysuperscripttext#Add-GitHubActionsStepSummarySuperscriptText)
+> - [`Set-GitHubActionsStepSummary`](./api_function_set-githubactionsstepsummary#Set-GitHubActionsStepSummary)
+
+- **Type:** Function
+- **In Version:** >= v0.5.0
+
+### Description
+
+```ps1
+Add-GitHubActionsStepSummaryHeader [-Level] <Byte> [-Header] <String>
+```
+
+Add header for step so that it will display on the summary page of a run.
+
+### Parameter
+
+#### `Header`
+
+`<String>` Header title.
+
+- **Position:** 1
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Wildcard Characters:** False ❌
+- **Alias:**
+  - `Title`
+  - `Value`
+
+#### `Level`
+
+`<Byte>` Header level, from 1 to 6.
+
+- **Position:** 0
+
+### Output
+
+`<Void>`

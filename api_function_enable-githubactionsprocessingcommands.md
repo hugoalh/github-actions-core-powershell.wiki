@@ -3,14 +3,14 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - `Enable-GHActionsCommandProcess`
-  - `Enable-GHActionsCommandProcessing`
-  - `Enable-GHActionsCommandsProcess`
-  - `Enable-GHActionsCommandsProcessing`
-  - `Enable-GHActionsProcessCommand`
-  - `Enable-GHActionsProcessCommands`
-  - `Enable-GHActionsProcessingCommand`
-  - `Enable-GHActionsProcessingCommands`
+  - **(v0.3.X \~ v0.4.X)** `Enable-GHActionsCommandProcess`
+  - **(v0.3.X \~ v0.4.X)** `Enable-GHActionsCommandProcessing`
+  - **(v0.3.X \~ v0.4.X)** `Enable-GHActionsCommandsProcess`
+  - **(v0.3.X \~ v0.4.X)** `Enable-GHActionsCommandsProcessing`
+  - **(v0.3.X \~ v0.4.X)** `Enable-GHActionsProcessCommand`
+  - **(v0.3.X \~ v0.4.X)** `Enable-GHActionsProcessCommands`
+  - **(v0.3.X \~ v0.4.X)** `Enable-GHActionsProcessingCommand`
+  - **(v0.3.X \~ v0.4.X)** `Enable-GHActionsProcessingCommands`
   - `Enable-GitHubActionsCommandProcess`
   - `Enable-GitHubActionsCommandProcessing`
   - `Enable-GitHubActionsCommandsProcess`
@@ -18,14 +18,14 @@
   - `Enable-GitHubActionsProcessCommand`
   - `Enable-GitHubActionsProcessCommands`
   - `Enable-GitHubActionsProcessingCommand`
-  - `Start-GHActionsCommandProcess`
-  - `Start-GHActionsCommandProcessing`
-  - `Start-GHActionsCommandsProcess`
-  - `Start-GHActionsCommandsProcessing`
-  - `Start-GHActionsProcessCommand`
-  - `Start-GHActionsProcessCommands`
-  - `Start-GHActionsProcessingCommand`
-  - `Start-GHActionsProcessingCommands`
+  - **(v0.3.X \~ v0.4.X)** `Start-GHActionsCommandProcess`
+  - **(v0.3.X \~ v0.4.X)** `Start-GHActionsCommandProcessing`
+  - **(v0.3.X \~ v0.4.X)** `Start-GHActionsCommandsProcess`
+  - **(v0.3.X \~ v0.4.X)** `Start-GHActionsCommandsProcessing`
+  - **(v0.3.X \~ v0.4.X)** `Start-GHActionsProcessCommand`
+  - **(v0.3.X \~ v0.4.X)** `Start-GHActionsProcessCommands`
+  - **(v0.3.X \~ v0.4.X)** `Start-GHActionsProcessingCommand`
+  - **(v0.3.X \~ v0.4.X)** `Start-GHActionsProcessingCommands`
   - `Start-GitHubActionsCommandProcess`
   - `Start-GitHubActionsCommandProcessing`
   - `Start-GitHubActionsCommandsProcess`
@@ -41,7 +41,7 @@
 Enable-GitHubActionsProcessingCommands [-EndToken] <String>
 ```
 
-Resume processing any commands to allow running commands.
+Enable processing any commands, to allow execute any commands.
 
 ### Parameter
 
