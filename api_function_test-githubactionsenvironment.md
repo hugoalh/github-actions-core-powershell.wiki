@@ -29,12 +29,16 @@ Test the current process whether is executing inside the GitHub Actions environm
 
 #### `Mandatory`
 
-**(>= v0.5.0) \[Optional\]** `<Switch>` The requirement whether is mandatory; If mandatory but not fulfill, will throw an error.
+**\[Optional\]** `<Switch>` The requirement whether is mandatory; If mandatory but not fulfill, will throw an error.
 
 - **Position:** Named
 - **Alias:**
+  - **(v0.3.X \~ v0.4.X)** `Force`
+  - **(v0.3.X \~ v0.4.X)** `Forced`
   - `Require`
   - `Required`
+
+> **⚠ Important:** Word "Mandatory" is added since v0.5.0, previously word "Require" is used.
 
 #### `MandatoryMessage`
 
@@ -71,18 +75,6 @@ Test the current process whether is executing inside the GitHub Actions environm
 **(>= v0.5.0) \[Optional\]** `<Switch>` Also test the current process whether has GitHub Actions tool cache resources.
 
 - **Position:** Named
-
-#### `Require`
-
-> **❌ Removed:** This is officially removed, will throw error in the latest version.
-
-**(v0.3.X \~ v0.4.X) \[Optional\]** `<Switch>` Whether the requirement is require; If required and not fulfill, will throw an error.
-
-- **Position:** Named
-- **Alias:**
-  - `Force`
-  - `Forced`
-  - `Required`
 
 ### Output
 

@@ -45,13 +45,17 @@ Get input.
 
 #### `Mandatory`
 
-**(>= v0.5.0) \[Optional\]** `<Switch>` The input whether is mandatory; If mandatory but not exist, will throw an error.
+**\[Optional\]** `<Switch>` The input whether is mandatory; If mandatory but not exist, will throw an error.
 
 - **Parameter Set:** One
 - **Position:** Named
 - **Alias:**
+  - **(v0.3.X \~ v0.4.X)** `Force`
+  - **(v0.3.X \~ v0.4.X)** `Forced`
   - `Require`
   - `Required`
+
+> **⚠ Important:** Word "Mandatory" is added since v0.5.0, previously word "Require" is used.
 
 #### `MandatoryMessage`
 
@@ -133,19 +137,6 @@ Get input.
   - Prefix
   - Suffix
 - **Position:** Named
-
-#### `Require`
-
-> **❌ Removed:** This is officially removed, will throw error in the latest version.
-
-**(v0.3.X \~ v0.4.X) \[Optional\]** `<Switch>` Whether the input is require; If required and not present, will throw an error.
-
-- **Parameter Set:** One
-- **Position:** Named
-- **Alias:**
-  - `Force`
-  - `Forced`
-  - `Required`
 
 #### `RequireFailMessage`
 
