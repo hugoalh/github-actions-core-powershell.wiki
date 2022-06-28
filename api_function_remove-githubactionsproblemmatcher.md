@@ -3,7 +3,7 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - `Remove-GHActionsProblemMatcher`
+  - **(v0.3.X \~ v0.4.X)** `Remove-GHActionsProblemMatcher`
 
 ### Description
 

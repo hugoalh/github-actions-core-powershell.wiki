@@ -3,7 +3,7 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - `Get-GHActionsIsDebug`
+  - **(v0.3.X \~ v0.4.X)** `Get-GHActionsIsDebug`
 
 ### Description
 
@@ -19,4 +19,4 @@ Get debug status.
 
 ### Output
 
-`<Boolean>`
+`<Boolean>` Debug status.

@@ -3,7 +3,7 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - `Write-GHActionsDebug`
+  - **(v0.3.X \~ v0.4.X)** `Write-GHActionsDebug`
 
 ### Description
 

@@ -3,11 +3,11 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - `Get-GHActionsEvent`
-  - `Get-GHActionsPayload`
-  - `Get-GHActionsWebhookEvent`
-  - `Get-GHActionsWebhookEventPayload`
-  - `Get-GHActionsWebhookPayload`
+  - **(v0.3.X \~ v0.4.X)** `Get-GHActionsEvent`
+  - **(v0.3.X \~ v0.4.X)** `Get-GHActionsPayload`
+  - **(v0.3.X \~ v0.4.X)** `Get-GHActionsWebhookEvent`
+  - **(v0.3.X \~ v0.4.X)** `Get-GHActionsWebhookEventPayload`
+  - **(v0.3.X \~ v0.4.X)** `Get-GHActionsWebhookPayload`
   - `Get-GitHubActionsEvent`
   - `Get-GitHubActionsPayload`
   - `Get-GitHubActionsWebhookEvent`
@@ -16,7 +16,7 @@
 ### Description
 
 ```ps1
-Get-GitHubActionsWebhookEventPayload [-AsHashtable] [-Depth <Int>] [-NoEnumerate]
+Get-GitHubActionsWebhookEventPayload [-AsHashtable] [-Depth <UInt16>] [-NoEnumerate]
 ```
 
 Get the complete webhook event payload.
@@ -33,7 +33,7 @@ Get the complete webhook event payload.
 
 #### `Depth`
 
-**\[Optional\]** `<Int>` Set the maximum depth the JSON input is allowed to have.
+**\[Optional\]** `<UInt16>` Set the maximum depth the JSON input is allowed to have.
 
 - **Default Value:**
   ```ps1
@@ -49,5 +49,5 @@ Get the complete webhook event payload.
 
 ### Output
 
-- `<Hashtable>` When with parameter `AsHashtable`.
-- `<PSCustomObject>` When without parameter `AsHashtable`.
+- `<Hashtable>` Webhook event payload as hashtable.
+- `<PSCustomObject>` Webhook event payload as custom object.

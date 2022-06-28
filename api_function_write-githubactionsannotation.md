@@ -3,12 +3,12 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - `Write-GHActionsAnnotation`
+  - **(v0.3.X \~ v0.4.X)** `Write-GHActionsAnnotation`
 
 ### Description
 
 ```ps1
-Write-GitHubActionsAnnotation [-Type] <Enum:GitHubActionsAnnotationType> [-Message] <String> [-File <String>] [-Line <UInt>] [-Column <UInt>] [-EndLine <UInt>] [-EndColumn <UInt>] [-Title <String>]
+Write-GitHubActionsAnnotation [-Type] <Enum:GitHubActionsAnnotationType> [-Message] <String> [-File <String>] [-Line <UInt32>] [-Column <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>]
 ```
 
 Prints an annotation message to the log.
@@ -17,7 +17,7 @@ Prints an annotation message to the log.
 
 #### `Column`
 
-**\[Optional\]** `<UInt>` Issue file column start.
+**\[Optional\]** `<UInt32>` Issue file column start.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -31,7 +31,7 @@ Prints an annotation message to the log.
 
 #### `EndColumn`
 
-**\[Optional\]** `<UInt>` Issue file column end.
+**\[Optional\]** `<UInt32>` Issue file column end.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -43,7 +43,7 @@ Prints an annotation message to the log.
 
 #### `EndLine`
 
-**\[Optional\]** `<UInt>` Issue file line end.
+**\[Optional\]** `<UInt32>` Issue file line end.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -64,7 +64,7 @@ Prints an annotation message to the log.
 
 #### `Line`
 
-**\[Optional\]** `<UInt>` Issue file line start.
+**\[Optional\]** `<UInt32>` Issue file line start.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -100,9 +100,11 @@ Prints an annotation message to the log.
 `<Enum:GitHubActionsAnnotationType>` Annotation type.
 
 - **Enum:**
-  - `Notice`
-  - `Warning`
   - `Error`
+  - `Note`
+  - `Notice`
+  - `Warn`
+  - `Warning`
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔

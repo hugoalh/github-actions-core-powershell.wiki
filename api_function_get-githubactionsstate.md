@@ -3,24 +3,24 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - `Get-GHActionsState`
-  - `Restore-GHActionsState`
+  - **(v0.3.X \~ v0.4.X)** `Get-GHActionsState`
+  - **(v0.3.X \~ v0.4.X)** `Restore-GHActionsState`
   - `Restore-GitHubActionsState`
 
 ### Description
 
 ```ps1
-# Parameter Set: all
-Get-GitHubActionsState -All [-Trim]
+# Parameter Set: All
+Get-GitHubActionsState -All [-EmptyStringAsNull] [-Trim]
 
-# Parameter Set: one (Default)
-Get-GitHubActionsState [-Name] <String> [-Trim]
+# Parameter Set: One (Default)
+Get-GitHubActionsState [-Name] <String> [-EmptyStringAsNull] [-Trim]
 
-# Parameter Set: prefix
-Get-GitHubActionsState -NamePrefix <String> [-Trim]
+# Parameter Set: Prefix
+Get-GitHubActionsState -NamePrefix <String> [-EmptyStringAsNull] [-Trim]
 
-# Parameter Set: suffix
-Get-GitHubActionsState -NameSuffix <String> [-Trim]
+# Parameter Set: Suffix
+Get-GitHubActionsState -NameSuffix <String> [-EmptyStringAsNull] [-Trim]
 ```
 
 Get state.
@@ -31,14 +31,25 @@ Get state.
 
 `<Switch>` Get all of the states.
 
-- **Parameter Set:** all
+- **Parameter Set:** All
+- **Position:** Named
+
+#### `EmptyStringAsNull`
+
+**(>= v0.5.0) \[Optional\]** `<Switch>` Assume empty string of state's value as `$Null`.
+
+- **Parameter Set:**
+  - All
+  - One
+  - Prefix
+  - Suffix
 - **Position:** Named
 
 #### `Name`
 
 `<String>` Name of the state.
 
-- **Parameter Set:** one
+- **Parameter Set:** One
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -50,7 +61,7 @@ Get state.
 
 `<String>` Name of the states start with.
 
-- **Parameter Set:** prefix
+- **Parameter Set:** Prefix
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -70,7 +81,7 @@ Get state.
 
 `<String>` Name of the states end with.
 
-- **Parameter Set:** suffix
+- **Parameter Set:** Suffix
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -90,12 +101,16 @@ Get state.
 
 **\[Optional\]** `<Switch>` Trim the state's value.
 
-- **Parameter Set:** one / all / prefix / suffix
+- **Parameter Set:**
+  - All
+  - One
+  - Prefix
+  - Suffix
 - **Position:** Named
 
 ### Output
 
-- **all:** `<Hashtable>`
-- **one:** `<String>`
-- **prefix:** `<Hashtable>`
-- **suffix:** `<Hashtable>`
+- **All:** `<Hashtable>` States.
+- **One:** `<String>` State value.
+- **Prefix:** `<Hashtable>` States.
+- **Suffix:** `<Hashtable>` States.

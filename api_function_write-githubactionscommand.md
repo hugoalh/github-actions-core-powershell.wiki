@@ -3,17 +3,17 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - `Write-GHActionsCommand`
+  - **(v0.3.X \~ v0.4.X)** `Write-GHActionsCommand`
 
 ### Description
 
 ```ps1
-Write-GitHubActionsCommand [-Command] <String> [[-Message] <String>] [[-Property] <Hashtable>]
+Write-GitHubActionsCommand [-Command] <String> [[-Value] <String>] [[-Parameter] <Hashtable>]
 ```
 
 Write command to communicate with the runner machine.
 
-This is a major function that service most of the functions; This function also will be useful when GitHub Actions has new commands but this module has not included yet.
+This is a major function that services most of the functions; This function also will be useful when GitHub Actions has new commands but this module has not include yet.
 
 ### Parameter
 
@@ -26,9 +26,9 @@ This is a major function that service most of the functions; This function also 
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 
-#### `Message`
+#### `Value`
 
-**\[Optional\]** `<String>` Message.
+**\[Optional\]** `<String>` Command value.
 
 - **Position:** 1
 - **Accept Pipeline Input:** False ❌
@@ -36,16 +36,19 @@ This is a major function that service most of the functions; This function also 
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Content`
+  - `Message`
 
-#### `Property`
+#### `Parameter`
 
-**\[Optional\]** `<Hashtable>` Command property.
+**\[Optional\]** `<Hashtable>` Command parameters.
 
 - **Position:** 2
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Alias:**
+  - `Parameters`
   - `Properties`
+  - `Property`
 
 ### Output
 

@@ -3,15 +3,15 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - `Set-GHActionsOutput`
+  - **(v0.3.X \~ v0.4.X)** `Set-GHActionsOutput`
 
 ### Description
 
 ```ps1
-# Parameter Set: multiple (Default)
+# Parameter Set: Multiple (Default)
 Set-GitHubActionsOutput [-InputObject] <Hashtable>
 
-# Parameter Set: single
+# Parameter Set: Single
 Set-GitHubActionsOutput [-Name] <String> [-Value] <String>
 ```
 
@@ -23,7 +23,7 @@ Set output.
 
 `<Hashtable>` Outputs.
 
-- **Parameter Set:** multiple
+- **Parameter Set:** Multiple
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -35,7 +35,7 @@ Set output.
 
 `<String>` Name of the output.
 
-- **Parameter Set:** single
+- **Parameter Set:** Single
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
@@ -47,7 +47,7 @@ Set output.
 
 `<String>` Value of the output.
 
-- **Parameter Set:** single
+- **Parameter Set:** Single
 - **Position:** 1
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔

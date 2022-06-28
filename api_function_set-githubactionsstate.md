@@ -3,17 +3,17 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - `Save-GHActionsState`
+  - **(v0.3.X \~ v0.4.X)** `Save-GHActionsState`
   - `Save-GitHubActionsState`
-  - `Set-GHActionsState`
+  - **(v0.3.X \~ v0.4.X)** `Set-GHActionsState`
 
 ### Description
 
 ```ps1
-# Parameter Set: multiple (Default)
+# Parameter Set: Multiple (Default)
 Set-GitHubActionsState [-InputObject] <Hashtable>
 
-# Parameter Set: single
+# Parameter Set: Single
 Set-GitHubActionsState [-Name] <String> [-Value] <String>
 ```
 

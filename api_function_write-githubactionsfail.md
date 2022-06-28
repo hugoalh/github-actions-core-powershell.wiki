@@ -3,12 +3,12 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - `Write-GHActionsFail`
+  - **(v0.3.X \~ v0.4.X)** `Write-GHActionsFail`
 
 ### Description
 
 ```ps1
-Write-GitHubActionsFail [-Message] <String> [-File <String>] [-Line <UInt>] [-Column <UInt>] [-EndLine <UInt>] [-EndColumn <UInt>] [-Title <String>]
+Write-GitHubActionsFail [-Message] <String> [-File <String>] [-Line <UInt32>] [-Column <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>]
 ```
 
 Prints an error message to the log and end the process.
@@ -17,7 +17,7 @@ Prints an error message to the log and end the process.
 
 #### `Column`
 
-**\[Optional\]** `<UInt>` Issue file column start.
+**\[Optional\]** `<UInt32>` Issue file column start.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -31,7 +31,7 @@ Prints an error message to the log and end the process.
 
 #### `EndColumn`
 
-**\[Optional\]** `<UInt>` Issue file column end.
+**\[Optional\]** `<UInt32>` Issue file column end.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -43,7 +43,7 @@ Prints an error message to the log and end the process.
 
 #### `EndLine`
 
-**\[Optional\]** `<UInt>` Issue file line end.
+**\[Optional\]** `<UInt32>` Issue file line end.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -64,7 +64,7 @@ Prints an error message to the log and end the process.
 
 #### `Line`
 
-**\[Optional\]** `<UInt>` Issue file line start.
+**\[Optional\]** `<UInt32>` Issue file line start.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌

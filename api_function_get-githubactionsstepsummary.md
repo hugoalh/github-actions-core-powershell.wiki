@@ -3,40 +3,42 @@
 - **Type:** Function
 - **In Version:** >= v0.3.1
 - **Alias:**
-  - `Get-GHActionsStepSummary`
+  - **(v0.3.X \~ v0.4.X)** `Get-GHActionsStepSummary`
 
 ### Description
 
 ```ps1
-# Parameter Set: content (Default)
+# Parameter Set: Content (Default)
 Get-GitHubActionsStepSummary [-Raw]
 
-# Parameter Set: sizes
+# Parameter Set: Sizes
 Get-GitHubActionsStepSummary -Sizes
 ```
 
-Get step summary that added and/or setted from functions [`Add-GitHubActionsStepSummary`](./api_function_add-githubactionsstepsummary#Add-GitHubActionsStepSummary) and [`Set-GitHubActionsStepSummary`](./api_function_set-githubactionsstepsummary#Set-GitHubActionsStepSummary).
+Get step summary that previously added/setted from functions [`Add-GitHubActionsStepSummary`](./api_function_add-githubactionsstepsummary#Add-GitHubActionsStepSummary) and [`Set-GitHubActionsStepSummary`](./api_function_set-githubactionsstepsummary#Set-GitHubActionsStepSummary).
 
 ### Parameter
 
 #### `Raw`
 
-**\[Optional\]** `<Switch>` Ignore newline characters and return the entire contents of a file in one string with the newlines preserved. By default, newline characters in a file are used as delimiters to separate the input into an array of strings.
+**\[Optional\]** `<Switch>` Ignore newline characters and return the entire contents of a file in one string with the newlines preserved; By default, newline characters in a file are used as delimiters to separate the input into an array of strings.
 
-- **Parameter Set:** content
+- **Parameter Set:** Content
 - **Position:** Named
+- **Alias:**
+  - **(>= v0.5.0)** `Content`
 
 #### `Sizes`
 
 `<Switch>` Get step summary sizes instead of the content.
 
-- **Parameter Set:** sizes
+- **Parameter Set:** Sizes
 - **Position:** Named
 - **Alias:**
   - `Size`
 
 ### Output
 
-- **content:** `<String>` When with parameter `Raw`.
-- **content:** `<String[]>` When without parameter `Raw`.
-- **sizes:** `<UInt>`
+- **Content:** `<String>` Step summary with the entire contents in one string.
+- **Content:** `<String[]>` Step summary with separate contents in multiple string by newline characters.
+- **Sizes:** `<UInt32>` Step summary sizes.
