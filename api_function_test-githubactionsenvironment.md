@@ -33,8 +33,6 @@ Test the current process whether is executing inside the GitHub Actions environm
 
 - **Position:** Named
 - **Alias:**
-  - `Force`
-  - `Forced`
   - `Require`
   - `Required`
 
