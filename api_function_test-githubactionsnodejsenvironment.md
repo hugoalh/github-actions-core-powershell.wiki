@@ -13,9 +13,7 @@ Test-GitHubActionsNodeJsEnvironment [-ReinstallDependencies] [-Retest]
 
 Test the current machine whether has compatible NodeJS and NPM environment, and has dependencies ready; Test result always cache for reuse.
 
-> **ℹ Notice:**
->
-> - This function services most of the NodeJS wrapper functions.
+> **ℹ Notice:** This function services most of the NodeJS wrapper functions.
 
 ### Parameter
 
