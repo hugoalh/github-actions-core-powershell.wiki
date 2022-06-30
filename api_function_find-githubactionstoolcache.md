@@ -10,7 +10,7 @@
 ### Description
 
 ```ps1
-Find-GitHubActionsToolCache [-Name] <String> [-Version <String>] [-Architecture <String>]
+Find-GitHubActionsToolCache [-Name] <String> [-Version] <String> [-Architecture] <String>
 ```
 
 Find the path of a tool in the local installed tool cache.
@@ -21,7 +21,7 @@ Find the path of a tool in the local installed tool cache.
 
 **\[Optional\]** `<String>` Tool architecture; Default to current machine architecture.
 
-- **Position:** Named
+- **Position:** 2
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
 - **Accept Wildcard Characters:** False ❌
@@ -47,7 +47,7 @@ Find the path of a tool in the local installed tool cache.
   ```ps1
   '*'# All Versions
   ```
-- **Position:** Named
+- **Position:** 1
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
 - **Accept Wildcard Characters:** False ❌
