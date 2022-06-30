@@ -1,0 +1,60 @@
+## `Find-GitHubActionsToolCache`
+
+> **🧪 Experimental:** This is in testing, maybe available in the latest version and/or future version.
+
+> **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to execute.
+
+- **Type:** Function
+- **In Version:** >= v0.5.0
+
+### Description
+
+```ps1
+Find-GitHubActionsToolCache [-Name] <String> [-Version <String>] [-Architecture <String>]
+```
+
+Find the path of a tool in the local installed tool cache.
+
+### Parameter
+
+#### `Architecture`
+
+**\[Optional\]** `<String>` Tool architecture; Default to current machine architecture.
+
+- **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Wildcard Characters:** False ❌
+- **Alias:**
+  - `Arch`
+
+#### `Name`
+
+`<String>` Tool name.
+
+- **Position:** 0
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Wildcard Characters:** False ❌
+- **Alias:**
+  - `ToolName`
+
+#### `Version`
+
+**\[Optional\]** `<String>` Tool version, by Semantic Versioning (SemVer). Default to all versions.
+
+- **Default Value:**
+  ```ps1
+  '*'# All Versions
+  ```
+- **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Wildcard Characters:** False ❌
+- **Alias:**
+  - `Ver`
+
+### Output
+
+`<String>` Paths of a version of a tool.
+`<String[]>` Paths of all versions of a tool.

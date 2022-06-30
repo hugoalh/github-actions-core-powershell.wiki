@@ -13,10 +13,10 @@
 
 ```ps1
 # Parameter Set: LiteralPath
-Export-GitHubActionsArtifact [-Name] <String> -LiteralPath <String[]> [-BaseRoot <String>] [-IgnoreIssuePaths] [-RetentionTime <Byte>]
+Export-GitHubActionsArtifact [-Name] <String> -LiteralPath <String[]> [-BaseRoot <String>] [-ContinueOnIssue] [-RetentionTime <Byte>]
 
 # Parameter Set: Path (Default)
-Export-GitHubActionsArtifact [-Name] <String> [-Path] <String[]> [-BaseRoot <String>] [-IgnoreIssuePaths] [-RetentionTime <Byte>]
+Export-GitHubActionsArtifact [-Name] <String> [-Path] <String[]> [-BaseRoot <String>] [-ContinueOnIssue] [-RetentionTime <Byte>]
 ```
 
 Export artifact to persist data and/or share with another job in the same workflow.
@@ -30,6 +30,10 @@ Export artifact to persist data and/or share with another job in the same workfl
 - **Parameter Set:**
   - LiteralPath
   - Path
+- **Default Value:**
+  ```ps1
+  $Env:GITHUB_WORKSPACE
+  ```
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -37,14 +41,16 @@ Export artifact to persist data and/or share with another job in the same workfl
 - **Alias:**
   - `Root`
 
-#### `IgnoreIssuePaths`
+#### `ContinueOnIssue`
 
-**\[Optional\]** `<Switch>` Whether the export should continue in the event of files fail to export; If set to `$False` and issue is encountered, export will stop and queued files will not export; The partial artifact availables which include files up until the issue; If set to `$True` and issue is encountered, the issue file will ignore and skip, and queued files will still export; The partial artifact availables which include everything but exclude issue files.
+**\[Optional\]** `<Switch>` Whether the export should continue in the event of files fail to export; If not set and issue is encountered, export will stop and queued files will not export; The partial artifact availables which include files up until the issue; If set and issue is encountered, the issue file will ignore and skip, and queued files will still export; The partial artifact availables which include everything but exclude issue files.
 
 - **Parameter Set:**
   - LiteralPath
   - Path
 - **Position:** Named
+- **Alias:**
+  - `ContinueOnError`
 
 #### `LiteralPath`
 

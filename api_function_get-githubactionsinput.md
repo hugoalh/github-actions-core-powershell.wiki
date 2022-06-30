@@ -61,12 +61,12 @@ Get input.
 
 **(>= v0.5.0) \[Optional\]** `<String>` Message when the input is mandatory but not exist; Placeholder `{0}` will represent current input name.
 
+- **Parameter Set:** One
 - **Default Value:**
   ```ps1
   'Input `{0}` is not defined!'
   #=> Input `foo_bar` is not defined!
   ```
-- **Parameter Set:** One
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
