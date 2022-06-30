@@ -23,7 +23,7 @@ Expand a compressed archive/file.
 
 #### `7zrPath`
 
-**\[Optional\]** `<String>` `7zr` path, for long path support (only for expand method is `7z`); Most `.7z` archives do not have this problem, if `.7z` archive contains very long path, pass the path to `7zr` which will gracefully handle long paths, by default `7zdec` is used because it is a very small program and is bundled with the GitHub Actions NodeJS toolkit, however it does not support long paths, `7zr` is the reduced command line interface, it is smaller than the full command line interface, and it does support long paths, at the time of this writing, it is freely available from the LZMA SDK that is available on the 7-Zip website, be sure to check the current license agreement, if `7zr` is bundled with your action, then the path to `7zr` can be pass to this function.
+**\[Optional\]** `<String>` `7zr` path, for long path support (only when parameter `Method` is `7z`); Most `.7z` archives do not have this problem, if `.7z` archive contains very long path, pass the path to `7zr` which will gracefully handle long paths, by default `7zdec` is used because it is a very small program and is bundled with the GitHub Actions NodeJS toolkit, however it does not support long paths, `7zr` is the reduced command line interface, it is smaller than the full command line interface, and it does support long paths, at the time of this writing, it is freely available from the LZMA SDK that is available on the 7-Zip website, be sure to check the current license agreement, if `7zr` is bundled with your action, then the path to `7zr` can be pass to this function.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -54,7 +54,7 @@ Expand a compressed archive/file.
 
 #### `Flag`
 
-**\[Optional\]** `<String>` Flag for expand method is `Tar` or `Xar`, to use for extraction.
+**\[Optional\]** `<String>` Flag to use for extraction (only when parameter `Method` is `Tar` or `Xar`).
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
