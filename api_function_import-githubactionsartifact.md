@@ -69,3 +69,6 @@ Import artifact that shared data from previous job in the same workflow.
 ### Output
 
 `<PSCustomObject[]>` Imported artifacts' metadata.
+
+- **`Name`:** Artifact name.
+- **`Path`:** Artifact destination path.
