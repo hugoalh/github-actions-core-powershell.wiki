@@ -93,6 +93,10 @@ Export artifact to persist data and/or share with another job in the same workfl
 
 **\[Optional\]** `<Byte>` Duration of artifact expire by days, in range 1\~90.
 
+- **Position:** Named
+- **Alias:**
+  - `RetentionDay`
+
 ### Output
 
 `<PSCustomObject>` Exported artifact's metadata.
