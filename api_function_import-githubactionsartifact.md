@@ -15,7 +15,7 @@
 # Parameter Set: All
 Import-GitHubActionsArtifact -All [-Destination <String>]
 
-# Parameter Set: Select (Default)
+# Parameter Set: Single (Default)
 Import-GitHubActionsArtifact [-Name] <String[]> [-CreateSubfolder] [-Destination <String>]
 ```
 
@@ -29,13 +29,15 @@ Import artifact that shared data from previous job in the same workflow.
 
 - **Parameter Set:** All
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 
 #### `CreateSubfolder`
 
 **\[Optional\]** `<Switch>` Create a subfolder with artifact name and put data into here; When parameter `Name` has multiple values, this parameter will ignore.
 
-- **Parameter Set:** Select
+- **Parameter Set:** Single
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** True ✔
 
 #### `Destination`
 
@@ -43,14 +45,14 @@ Import artifact that shared data from previous job in the same workflow.
 
 - **Parameter Set:**
   - All
-  - Select
+  - Single
 - **Default Value:**
   ```ps1
   $Env:GITHUB_WORKSPACE
   ```
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Dest`
@@ -60,15 +62,17 @@ Import artifact that shared data from previous job in the same workflow.
 
 `<String[]>` Artifact name.
 
-- **Parameter Set:** Select
+- **Parameter Set:** Single
 - **Position:** 0
-- **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 
 ### Output
 
-`<PSCustomObject[]>` Imported artifacts' metadata.
-
-- **`Name`:** Artifact name.
-- **`Path`:** Artifact destination path.
+- **All:** `<PSCustomObject[]>` Imported artifacts' metadata.
+  - **`Name`:** Artifact name.
+  - **`Path`:** Artifact destination path.
+- **Single:** `<PSCustomObject>` Imported artifact's metadata.
+  - **`Name`:** Artifact name.
+  - **`Path`:** Artifact destination path.

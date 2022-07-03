@@ -39,6 +39,8 @@ Add header for step so that it will display on the summary page of a run.
 `<Byte>` Header level, from 1 to 6.
 
 - **Position:** 0
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** False ❌
 
 ### Output
 

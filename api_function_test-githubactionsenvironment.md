@@ -22,18 +22,21 @@ Test the current process whether is executing inside the GitHub Actions environm
 **(>= v0.5.0) \[Optional\]** `<Switch>` Also test the current process whether has GitHub Actions artifact resources.
 
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 
 #### `Cache`
 
 **(>= v0.5.0) \[Optional\]** `<Switch>` Also test the current process whether has GitHub Actions cache resources.
 
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 
 #### `Mandatory`
 
 **\[Optional\]** `<Switch>` The requirement whether is mandatory; If mandatory but not fulfill, will throw an error.
 
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 - **Alias:**
   - **(v0.3.X \~ v0.4.X)** `Force`
   - **(v0.3.X \~ v0.4.X)** `Forced`
@@ -63,6 +66,7 @@ Test the current process whether is executing inside the GitHub Actions environm
 **(>= v0.5.0) \[Optional\]** `<Switch>` Also test the current process whether has GitHub Actions OpenID Connect (OIDC) resources.
 
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 - **Alias:**
   - `Oidc`
 
@@ -71,12 +75,14 @@ Test the current process whether is executing inside the GitHub Actions environm
 **(>= v0.5.0) \[Optional\]** `<Switch>` Also test the current process whether has GitHub Actions step summary resources.
 
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 
 #### `ToolCache`
 
 **(>= v0.5.0) \[Optional\]** `<Switch>` Also test the current process whether has GitHub Actions tool cache resources.
 
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 
 ### Output
 

@@ -33,6 +33,7 @@ Get state.
 
 - **Parameter Set:** All
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 
 #### `EmptyStringAsNull`
 
@@ -44,6 +45,7 @@ Get state.
   - Prefix
   - Suffix
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 
 #### `Name`
 
@@ -51,7 +53,9 @@ Get state.
 
 - **Parameter Set:** One
 - **Position:** 0
-- **Accept Pipeline Input:** True ✔
+- **Accept Pipeline Input:**
+  - **(>= v0.5.0)** False ❌
+  - **(v0.3.X \~ v0.4.X)** True ✔
 - **Accept Pipeline Input By Property Name:** False ❌
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
@@ -107,6 +111,7 @@ Get state.
   - Prefix
   - Suffix
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 
 ### Output
 

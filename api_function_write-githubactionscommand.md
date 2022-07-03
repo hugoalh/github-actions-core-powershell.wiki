@@ -33,7 +33,9 @@ Write command to communicate with the runner machine.
 
 **\[Optional\]** `<String>` Command value.
 
-- **Position:** 1
+- **Position:**
+  - **(>= v0.5.0)** Named
+  - **(v0.3.X \~ v0.4.X)** 1
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
@@ -45,7 +47,9 @@ Write command to communicate with the runner machine.
 
 **\[Optional\]** `<Hashtable>` Command parameters.
 
-- **Position:** 2
+- **Position:**
+  - **(>= v0.5.0)** Named
+  - **(v0.3.X \~ v0.4.X)** 2
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Alias:**

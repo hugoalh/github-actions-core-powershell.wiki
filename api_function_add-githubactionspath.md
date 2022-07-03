@@ -21,6 +21,7 @@ Add-GitHubActionsPATH [-Path] <String[]> [-NoValidator] [-Scope <EnumFlag:GitHub
 **\[Optional\]** `<Switch>` Do not check the PATH whether is valid.
 
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 - **Alias:**
   - `NoValidate`
   - `SkipValidate`
@@ -39,18 +40,11 @@ Add-GitHubActionsPATH [-Path] <String[]> [-NoValidator] [-Scope <EnumFlag:GitHub
 
 #### `Scope`
 
-**(>= v0.5.0) \[Optional\]** `<EnumFlag:GitHubActionsEnvironmentVariableScopes>` Scope of PATH.
+**(>= v0.5.0) \[Optional\]** [`<EnumFlag:GitHubActionsEnvironmentVariableScopes>`](./api_enumflag_githubactionsenvironmentvariablescopes#GitHubActionsEnvironmentVariableScopes) Scope of PATH.
 
-- **Enum Flag:**
-  | **Name** | **Number** |
-  |:-:|:-:|
-  | `Current` | `1` |
-  | `Subsequent` | `2` |
 - **Default Value:**
   ```ps1
-  <# Either (Equal) #>
-  3
-  Current, Subsequent
+  [GitHubActionsEnvironmentVariableScopes]3
   ```
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌

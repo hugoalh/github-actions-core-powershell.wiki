@@ -7,6 +7,14 @@
 <details open>
 <summary><h3>API (>= v0.5.0)</h3></summary>
 
+#### Enum
+
+- [`GitHubActionsAnnotationType`](./api_enum_githubactionsannotationtype#GitHubActionsAnnotationType)
+
+#### Enum Flag
+
+- [`GitHubActionsEnvironmentVariableScopes`](./api_enumflag_githubactionsenvironmentvariablescopes#GitHubActionsEnvironmentVariableScopes)
+
 #### Function
 
 - [`Add-GitHubActionsPATH`](./api_function_add-githubactionspath#Add-GitHubActionsPATH)
@@ -54,6 +62,7 @@
 - [`Write-GitHubActionsError`](./api_function_write-githubactionserror#Write-GitHubActionsError)
 - [`Write-GitHubActionsFail`](./api_function_write-githubactionsfail#Write-GitHubActionsFail)
 - [`Write-GitHubActionsNotice`](./api_function_write-githubactionsnotice#Write-GitHubActionsNotice)
+- [`Write-GitHubActionsRaw`](./api_function_write-githubactionsraw#Write-GitHubActionsRaw)
 - [`Write-GitHubActionsWarning`](./api_function_write-githubactionswarning#Write-GitHubActionsWarning)
 
 #### Function Alias

@@ -49,23 +49,17 @@ Set environment variable to current step and all subsequent steps in the current
 **\[Optional\]** `<Switch>` Do not format environment variable name to uppercase.
 
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 - **Alias:**
   - `NoToUppercase`
 
 #### `Scope`
 
-**\[Optional\]** `<EnumFlag:GitHubActionsEnvironmentVariableScopes>` Scope of environment variable.
+**\[Optional\]** [`<EnumFlag:GitHubActionsEnvironmentVariableScopes>`](./api_enumflag_githubactionsenvironmentvariablescopes#GitHubActionsEnvironmentVariableScopes) Scope of environment variable.
 
-- **Enum Flag:**
-  | **Name** | **Number** |
-  |:-:|:-:|
-  | `Current` | `1` |
-  | `Subsequent` | `2` |
 - **Default Value:**
   ```ps1
-  <# Either (Equal) #>
-  3
-  Current, Subsequent
+  [GitHubActionsEnvironmentVariableScopes]3
   ```
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌

@@ -22,12 +22,14 @@ Test the current machine whether has compatible NodeJS and NPM environment, and 
 **\[Optional\]** `<Switch>` Force to reinstall dependencies even though available.
 
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 
 #### `Retest`
 
 **\[Optional\]** `<Switch>` Redo this test, ignore the cached test result.
 
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 
 ### Output
 

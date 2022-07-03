@@ -42,16 +42,19 @@ Add image for step so that it will display on the summary page of a run.
 **\[Optional\]** `<Int32>` Image height.
 
 - **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** False ❌
 
 #### `NoNewLine`
 
 **\[Optional\]** `<Switch>` Do not add a new line or carriage return to the content, the string representations of the input objects are concatenated to form the output, no spaces or newlines are inserted between the output strings, no newline is added after the last output string.
 
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 
 #### `Title`
 
-**\[Optional\]** `<String>` Image title.
+**\[Optional\]** `<String>` Image title, by pixels.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -71,9 +74,11 @@ Add image for step so that it will display on the summary page of a run.
 
 #### `Width`
 
-**\[Optional\]** `<Int32>` Image width.
+**\[Optional\]** `<Int32>` Image width, by pixels.
 
 - **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** False ❌
 
 ### Output
 

@@ -31,6 +31,7 @@ Get input.
 
 - **Parameter Set:** All
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 
 #### `EmptyStringAsNull`
 
@@ -42,6 +43,7 @@ Get input.
   - Prefix
   - Suffix
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 
 #### `Mandatory`
 
@@ -49,6 +51,7 @@ Get input.
 
 - **Parameter Set:** One
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 - **Alias:**
   - **(v0.3.X \~ v0.4.X)** `Force`
   - **(v0.3.X \~ v0.4.X)** `Forced`
@@ -81,7 +84,9 @@ Get input.
 
 - **Parameter Set:** One
 - **Position:** 0
-- **Accept Pipeline Input:** True ✔
+- **Accept Pipeline Input:**
+  - **(>= v0.5.0)** False ❌
+  - **(v0.3.X \~ v0.4.X)** True ✔
 - **Accept Pipeline Input By Property Name:** False ❌
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
@@ -137,6 +142,7 @@ Get input.
   - Prefix
   - Suffix
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 
 #### `RequireFailMessage`
 

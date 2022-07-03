@@ -38,7 +38,7 @@ Most `.7z` archives do not have this problem, if `.7z` archive contains very lon
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Target`
@@ -48,8 +48,8 @@ Most `.7z` archives do not have this problem, if `.7z` archive contains very lon
 `<String>` Compressed archive/file path.
 
 - **Position:** 0
-- **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Source`
@@ -60,7 +60,7 @@ Most `.7z` archives do not have this problem, if `.7z` archive contains very lon
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Flags`
@@ -83,10 +83,8 @@ Most `.7z` archives do not have this problem, if `.7z` archive contains very lon
   ```
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
-- **Alias:**
-  - `Source`
 
 ### Output
 

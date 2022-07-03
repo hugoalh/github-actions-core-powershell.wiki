@@ -21,9 +21,9 @@ Find the path of a tool in the local installed tool cache.
 
 **\[Optional\]** `<String>` Tool architecture; Default to current machine architecture.
 
-- **Position:** 2
+- **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Arch`
@@ -33,8 +33,8 @@ Find the path of a tool in the local installed tool cache.
 `<String>` Tool name.
 
 - **Position:** 0
-- **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `ToolName`
@@ -47,9 +47,9 @@ Find the path of a tool in the local installed tool cache.
   ```ps1
   '*'# All Versions
   ```
-- **Position:** 1
+- **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Ver`

@@ -27,7 +27,8 @@ Create an expandable group in the log; Anything write to the log between functio
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Header`
-  - `Message`
+  - **(v0.3.X \~ v0.4.X)** `Message`
+  - **(>= v0.5.0)** `Summary`
 
 ### Output
 

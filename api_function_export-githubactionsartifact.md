@@ -36,7 +36,7 @@ Export artifact to persist data and/or share with another job in the same workfl
   ```
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Root`
@@ -49,6 +49,7 @@ Export artifact to persist data and/or share with another job in the same workfl
   - LiteralPath
   - Path
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Alias:**
   - `ContinueOnError`
 
@@ -78,7 +79,7 @@ Export artifact to persist data and/or share with another job in the same workfl
   - Path
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 
 #### `Path`
@@ -100,6 +101,8 @@ Export artifact to persist data and/or share with another job in the same workfl
 **\[Optional\]** `<Byte>` Duration of artifact expire by days, in range 1\~90.
 
 - **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Alias:**
   - `RetentionDay`
 

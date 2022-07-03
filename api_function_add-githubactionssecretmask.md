@@ -36,6 +36,7 @@ Make a secret will get masked from the log.
 **\[Optional\]** `<Switch>` Split the secret to chunks to well make a secret will get masked from the log.
 
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 - **Alias:**
   - **(>= v0.5.0)** `Chunk`
   - **(>= v0.5.0)** `Chunks`

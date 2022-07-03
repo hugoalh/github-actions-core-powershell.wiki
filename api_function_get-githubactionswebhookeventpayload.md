@@ -28,6 +28,7 @@ Get the complete webhook event payload.
 **\[Optional\]** `<Switch>` Output as hashtable instead of object.
 
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 - **Alias:**
   - `ToHashtable`
 
@@ -40,12 +41,15 @@ Get the complete webhook event payload.
   1024
   ```
 - **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** False ❌
 
 #### `NoEnumerate`
 
 **\[Optional\]** `<Switch>` Specify that output is not enumerated; Setting this parameter causes arrays to be sent as a single object instead of sending every element separately, this guarantees that JSON can be round-tripped via Cmdlet `ConvertTo-Json`.
 
 - **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
 
 ### Output
 
