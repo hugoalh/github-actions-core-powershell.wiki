@@ -10,7 +10,7 @@
 ### Description
 
 ```ps1
-Find-GitHubActionsToolCache [-Name] <String> [-Version] <String> [-Architecture] <String>
+Find-GitHubActionsToolCache [-Name] <String> [-Version <String>] [-Architecture <String>]
 ```
 
 Find the path of a tool in the local installed tool cache.
@@ -41,7 +41,7 @@ Find the path of a tool in the local installed tool cache.
 
 #### `Version`
 
-**\[Optional\]** `<String>` Tool version, by Semantic Versioning (SemVer). Default to all versions.
+**\[Optional\]** `<String>` Tool version, by Semantic Versioning (SemVer); Default to all versions.
 
 - **Default Value:**
   ```ps1
@@ -56,5 +56,5 @@ Find the path of a tool in the local installed tool cache.
 
 ### Output
 
-`<String>` Paths of a version of a tool.
-`<String[]>` Paths of all versions of a tool.
+- `<String>` Paths of a version of a tool.
+- `<String[]>` Paths of all versions of a tool.

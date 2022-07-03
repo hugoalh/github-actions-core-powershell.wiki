@@ -36,7 +36,7 @@ Add header for step so that it will display on the summary page of a run.
 
 #### `Level`
 
-`<Byte>` Header level, from 1 to 6.
+`<Byte>` Header level, in range 1\~6.
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌

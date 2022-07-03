@@ -5,7 +5,7 @@
 - **Type:** Function
 - **In Version:** >= v0.4.0
 - **Alias:**
-  - **(v0.3.X \~ v0.4.X)** `Get-GHActionsOidcToken`
+  - **(v0.4.X)** `Get-GHActionsOidcToken`
   - **(>= v0.5.0)** `Get-GitHubActionsOidcToken`
 
 ### Description

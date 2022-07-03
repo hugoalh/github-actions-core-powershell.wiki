@@ -26,8 +26,6 @@ Get step summary that previously added/setted from functions [`Add-GitHubActions
 - **Parameter Set:** Content
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
-- **Alias:**
-  - **(>= v0.5.0)** `Content`
 
 #### `Sizes`
 

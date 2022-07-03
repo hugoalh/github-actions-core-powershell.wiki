@@ -54,7 +54,7 @@ Add image for step so that it will display on the summary page of a run.
 
 #### `Title`
 
-**\[Optional\]** `<String>` Image title, by pixels.
+**\[Optional\]** `<String>` Image title, by pixels (px).
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -74,7 +74,7 @@ Add image for step so that it will display on the summary page of a run.
 
 #### `Width`
 
-**\[Optional\]** `<Int32>` Image width, by pixels.
+**\[Optional\]** `<Int32>` Image width, by pixels (px).
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌

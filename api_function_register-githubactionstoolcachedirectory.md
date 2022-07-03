@@ -1,0 +1,66 @@
+## `Register-GitHubActionsToolCacheDirectory`
+
+> **🧪 Experimental:** This is in testing, maybe available in the latest version and/or future version.
+
+> **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to execute.
+
+- **Type:** Function
+- **In Version:** >= v0.5.0
+
+### Description
+
+```ps1
+Register-GitHubActionsToolCacheDirectory [-Source] <String> [-Name] <String> [-Version] <String> [-Architecture <String>]
+```
+
+Register a tool directory to cache and install in the tool cache.
+
+### Parameter
+
+#### `Architecture`
+
+**\[Optional\]** `<String>` Tool architecture; Default to current machine architecture.
+
+- **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Wildcard Characters:** False ❌
+- **Alias:**
+  - `Arch`
+
+#### `Name`
+
+`<String>` Tool name.
+
+- **Position:** 1
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Wildcard Characters:** False ❌
+- **Alias:**
+  - `ToolName`
+
+#### `Source`
+
+`<String>` Tool directory.
+
+- **Position:** 0
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Wildcard Characters:** False ❌
+- **Alias:**
+  - `SourceDirectory`
+
+#### `Version`
+
+`<String>` Tool version, by Semantic Versioning (SemVer)
+
+- **Position:** 2
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Wildcard Characters:** False ❌
+- **Alias:**
+  - `Ver`
+
+### Output
+
+`<String>` Tool cached path.
