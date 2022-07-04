@@ -13,7 +13,7 @@
 Enter-GitHubActionsLogGroup [-Title] <String>
 ```
 
-Create an expandable group in the log; Anything write to the log between functions `Enter-GitHubActionsLogGroup` and [`Exit-GitHubActionsLogGroup`](./api_function_exit-githubactionsloggroup#Exit-GitHubActionsLogGroup) are inside an expandable group in the log.
+Create an expandable group in the log; Anything write to the log between functions `Enter-GitHubActionsLogGroup` and [`Exit-GitHubActionsLogGroup`](./api_function_exit-githubactionsloggroup#Exit-GitHubActionsLogGroup) are inside this expandable group in the log.
 
 ### Parameter
 

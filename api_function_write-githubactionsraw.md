@@ -15,7 +15,7 @@ Print anything to the log without accidentally execute any commands.
 
 #### `GroupTitle`
 
-**\[Optional\]** `<String>` Title of the log group; This creates an expandable group in the log, and anything are inside an expandable group in the log.
+**\[Optional\]** `<String>` Title of the log group; This creates an expandable group in the log, and anything are inside this expandable group in the log.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
