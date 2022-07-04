@@ -5,14 +5,12 @@
 
 ### Description
 
-```ps1
-[Flags()] Enum GitHubActionsEnvironmentVariableScopes {
-  Current = 1
-  Subsequent = 2
-}
-```
-
 GitHub Actions environment variable scopes.
+
+| **Name** | **Hashcode** |
+|:-:|:-:|
+| `Current` | 1 |
+| `Subsequent` | 2 |
 
 ### Example
 
