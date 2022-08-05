@@ -51,7 +51,8 @@ Disable processing any commands, to allow log anything without accidentally exec
 
 - **Default Value:**
   ```ps1
-  (New-Guid).Guid -replace '-', ''
+  '012..xyz'# >= v0.5.4, random 64 characters with pool 0~9 and a~z
+  (New-Guid).Guid -replace '-', ''# <= v0.5.3
   ```
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
