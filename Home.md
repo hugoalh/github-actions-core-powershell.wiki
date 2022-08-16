@@ -20,4 +20,4 @@ GitHub Actions Toolkit (PowerShell) is a PowerShell module to provide a better a
 
 ### Contribute
 
-To report documentation issues, please [open an issue in here](https://github.com/hugoalh-studio/ghactions-toolkit-powershell/issues?q=label%3A%22Type%2FDocumentation+%F0%9F%93%9A%22).
+To report documentation issues, please [create an issue in here](https://github.com/hugoalh-studio/ghactions-toolkit-powershell/issues?q=label%3A%22Type%2FDocumentation+%F0%9F%93%9A%22).
