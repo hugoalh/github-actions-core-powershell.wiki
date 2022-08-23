@@ -5,8 +5,7 @@
 - **Type:** Function
 - **In Version:** >= v0.4.0
 - **Alias:**
-  - **(v0.4.X)** `Get-GHActionsOidcToken`
-  - **(>= v0.5.0)** `Get-GitHubActionsOidcToken`
+  - `Get-GitHubActionsOidcToken`
 
 ### Description
 
@@ -23,17 +22,13 @@ Interact with the GitHub OpenID Connect (OIDC) provider and get a JSON Web Token
 **\[Optional\]** `<String>` Audience.
 
 - **Position:** 0
-- **Accept Pipeline Input:**
-  - **(>= v0.5.0)** True ✔
-  - **(v0.4.X)** False ❌
-- **Accept Pipeline Input By Property Name:**
-  - **(>= v0.5.0)** True ✔
-  - **(v0.4.X)** False ❌
+- **Accept Pipeline Input:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 
 #### `UseNodeJsWrapper`
 
-**(>= v0.5.0) \[Optional\]** `<Switch>` Use NodeJS wrapper edition instead of PowerShell edition.
+**\[Optional\]** `<Switch>` Use NodeJS wrapper edition instead of PowerShell edition.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** True ✔

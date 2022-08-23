@@ -3,8 +3,6 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - **(v0.3.X \~ v0.4.X)** `Write-GHActionsNote`
-  - **(v0.3.X \~ v0.4.X)** `Write-GHActionsNotice`
   - `Write-GitHubActionsNote`
 
 ### Description

@@ -3,14 +3,6 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - **(v0.3.X \~ v0.4.X)** `Disable-GHActionsCommandProcess`
-  - **(v0.3.X \~ v0.4.X)** `Disable-GHActionsCommandProcessing`
-  - **(v0.3.X \~ v0.4.X)** `Disable-GHActionsCommandsProcess`
-  - **(v0.3.X \~ v0.4.X)** `Disable-GHActionsCommandsProcessing`
-  - **(v0.3.X \~ v0.4.X)** `Disable-GHActionsProcessCommand`
-  - **(v0.3.X \~ v0.4.X)** `Disable-GHActionsProcessCommands`
-  - **(v0.3.X \~ v0.4.X)** `Disable-GHActionsProcessingCommand`
-  - **(v0.3.X \~ v0.4.X)** `Disable-GHActionsProcessingCommands`
   - `Disable-GitHubActionsCommandProcess`
   - `Disable-GitHubActionsCommandProcessing`
   - `Disable-GitHubActionsCommandsProcess`
@@ -18,14 +10,6 @@
   - `Disable-GitHubActionsProcessCommand`
   - `Disable-GitHubActionsProcessCommands`
   - `Disable-GitHubActionsProcessingCommand`
-  - **(v0.3.X \~ v0.4.X)** `Stop-GHActionsCommandProcess`
-  - **(v0.3.X \~ v0.4.X)** `Stop-GHActionsCommandProcessing`
-  - **(v0.3.X \~ v0.4.X)** `Stop-GHActionsCommandsProcess`
-  - **(v0.3.X \~ v0.4.X)** `Stop-GHActionsCommandsProcessing`
-  - **(v0.3.X \~ v0.4.X)** `Stop-GHActionsProcessCommand`
-  - **(v0.3.X \~ v0.4.X)** `Stop-GHActionsProcessCommands`
-  - **(v0.3.X \~ v0.4.X)** `Stop-GHActionsProcessingCommand`
-  - **(v0.3.X \~ v0.4.X)** `Stop-GHActionsProcessingCommands`
   - `Stop-GitHubActionsCommandProcess`
   - `Stop-GitHubActionsCommandProcessing`
   - `Stop-GitHubActionsCommandsProcess`
@@ -51,8 +35,7 @@ Disable processing any commands, to allow log anything without accidentally exec
 
 - **Default Value:**
   ```ps1
-  '012..xyz'# >= v0.5.4, random 64 characters with pool 0~9 and a~z
-  (New-Guid).Guid -replace '-', ''# <= v0.5.3
+  '012..xyz'# Random 64 characters with pool 0~9 and a~z
   ```
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌

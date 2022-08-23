@@ -2,13 +2,11 @@
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
-- **Alias:**
-  - **(v0.3.X \~ v0.4.X)** `Add-GHActionsProblemMatcher`
 
 ### Description
 
 ```ps1
-# Parameter Set: LiteralPath (>= v0.3.1)
+# Parameter Set: LiteralPath
 Add-GitHubActionsProblemMatcher -LiteralPath <String[]>
 
 # Parameter Set: Path (Default)
@@ -65,7 +63,7 @@ Problem matcher has specified schema:
 
 #### `LiteralPath`
 
-**(>= v0.3.1)** `<String[]>` Relative literal path to the JSON file problem matcher.
+`<String[]>` Relative literal path to the JSON file problem matcher.
 
 - **Parameter Set:** LiteralPath
 - **Position:** Named
@@ -93,8 +91,6 @@ Problem matcher has specified schema:
   - `File`
   - `Files`
   - `Paths`
-  - **(v0.3.0)** `PSPath`
-  - **(v0.3.0)** `PSPaths`
 
 ### Output
 

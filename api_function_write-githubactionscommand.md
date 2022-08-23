@@ -2,8 +2,6 @@
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
-- **Alias:**
-  - **(v0.3.X \~ v0.4.X)** `Write-GHActionsCommand`
 
 ### Description
 
@@ -33,9 +31,7 @@ Write command to communicate with the runner machine.
 
 **\[Optional\]** `<String>` Command value.
 
-- **Position:**
-  - **(>= v0.5.0)** Named
-  - **(v0.3.X \~ v0.4.X)** 1
+- **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
@@ -47,9 +43,7 @@ Write command to communicate with the runner machine.
 
 **\[Optional\]** `<Hashtable>` Command parameters.
 
-- **Position:**
-  - **(>= v0.5.0)** Named
-  - **(v0.3.X \~ v0.4.X)** 2
+- **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Alias:**

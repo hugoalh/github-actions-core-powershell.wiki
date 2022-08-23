@@ -3,8 +3,6 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - **(v0.3.X \~ v0.4.X)** `Add-GHActionsMask`
-  - **(v0.3.X \~ v0.4.X)** `Add-GHActionsSecret`
   - `Add-GitHubActionsMask`
   - `Add-GitHubActionsSecret`
 
@@ -38,8 +36,8 @@ Make a secret will get masked from the log.
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 - **Alias:**
-  - **(>= v0.5.0)** `Chunk`
-  - **(>= v0.5.0)** `Chunks`
+  - `Chunk`
+  - `Chunks`
   - `WithChunk`
 
 ### Output

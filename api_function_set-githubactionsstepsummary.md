@@ -11,8 +11,6 @@
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
-- **Alias:**
-  - **(v0.3.X \~ v0.4.X)** `Set-GHActionsStepSummary`
 
 ### Description
 
@@ -28,7 +26,7 @@ When a run's job finishes, the summaries for all steps in a job are grouped toge
 
 #### `NoNewLine`
 
-**(>=v0.3.1) \[Optional\]** `<Switch>` Do not add a new line or carriage return to the content, the string representations of the input objects are concatenated to form the output, no spaces or newlines are inserted between the output strings, no newline is added after the last output string.
+**\[Optional\]** `<Switch>` Do not add a new line or carriage return to the content, the string representations of the input objects are concatenated to form the output, no spaces or newlines are inserted between the output strings, no newline is added after the last output string.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌

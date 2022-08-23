@@ -2,8 +2,6 @@
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
-- **Alias:**
-  - **(v0.3.X \~ v0.4.X)** `Add-GHActionsPATH`
 
 ### Description
 
@@ -11,8 +9,7 @@
 Add-GitHubActionsPATH [-Path] <String[]> [-NoValidator] [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
 ```
 
-- **(>= v0.5.0)** Add PATH to current step and all subsequent steps in the current job.
-- **(v0.3.X \~ v0.4.X)** Add directory to the system `PATH` variable and automatically makes it available to all subsequent actions in the current job; The currently running action cannot access the updated path variables.
+Add PATH to current step and all subsequent steps in the current job.
 
 ### Parameter
 
@@ -40,7 +37,7 @@ Add-GitHubActionsPATH [-Path] <String[]> [-NoValidator] [-Scope <EnumFlag:GitHub
 
 #### `Scope`
 
-**(>= v0.5.0) \[Optional\]** [`<EnumFlag:GitHubActionsEnvironmentVariableScopes>`](./api_enumflag_githubactionsenvironmentvariablescopes#GitHubActionsEnvironmentVariableScopes) Scope of PATH.
+**\[Optional\]** [`<EnumFlag:GitHubActionsEnvironmentVariableScopes>`](./api_enumflag_githubactionsenvironmentvariablescopes#GitHubActionsEnvironmentVariableScopes) Scope of PATH.
 
 - **Default Value:**
   ```ps1

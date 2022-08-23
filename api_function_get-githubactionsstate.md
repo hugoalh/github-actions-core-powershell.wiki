@@ -3,8 +3,6 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
-  - **(v0.3.X \~ v0.4.X)** `Get-GHActionsState`
-  - **(v0.3.X \~ v0.4.X)** `Restore-GHActionsState`
   - `Restore-GitHubActionsState`
 
 ### Description
@@ -37,7 +35,7 @@ Get state.
 
 #### `EmptyStringAsNull`
 
-**(>= v0.5.0) \[Optional\]** `<Switch>` Assume empty string of state's value as `$Null`.
+**\[Optional\]** `<Switch>` Assume empty string of state's value as `$Null`.
 
 - **Parameter Set:**
   - All
@@ -53,9 +51,7 @@ Get state.
 
 - **Parameter Set:** One
 - **Position:** 0
-- **Accept Pipeline Input:**
-  - **(>= v0.5.0)** False ❌
-  - **(v0.3.X \~ v0.4.X)** True ✔
+- **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
