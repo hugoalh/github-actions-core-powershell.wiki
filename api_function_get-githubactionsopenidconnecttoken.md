@@ -1,7 +1,5 @@
 ## `Get-GitHubActionsOpenIdConnectToken`
 
-> **🧪 Experimental:** This is in testing, maybe available in the latest version and/or future version.
-
 - **Type:** Function
 - **In Version:** >= v0.4.0
 - **Alias:**

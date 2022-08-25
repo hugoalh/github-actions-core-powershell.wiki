@@ -1,7 +1,5 @@
 ## `Invoke-GitHubActionsToolCacheToolDownloader`
 
-> **🧪 Experimental:** This is in testing, maybe available in the latest version and/or future version.
-
 > **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
 
 - **Type:** Function
