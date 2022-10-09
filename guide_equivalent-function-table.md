@@ -1,7 +1,7 @@
 ## Equivalent Function Table
 
 |  | **NodeJS Toolkit ([`actions/toolkit`](https://github.com/actions/toolkit))** | **Command (Echo)** | **Environment File / Variable** |
-|:-:|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|
 | **`Add-PATH`** | `core.addPath` | ~~`add-path`~~ | `GITHUB_PATH` |
 | **`Add-ProblemMatcher`** |  | `add-matcher` |  |
 | **`Add-SecretMask`** | `core.setSecret` | `add-mask` |  |
