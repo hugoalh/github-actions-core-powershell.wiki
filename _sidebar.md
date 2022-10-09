@@ -3,7 +3,7 @@
 ### Guide
 
 - [Getting Started](./guide_getting-started#Getting-Started)
-- [Equivalent Function Table 🚧](./guide_equivalent-function-table#Equivalent-Function-Table)
+- [Equivalent Function Table](./guide_equivalent-function-table#Equivalent-Function-Table)
 
 ### API
 
