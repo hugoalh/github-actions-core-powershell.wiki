@@ -11,19 +11,19 @@
 
 ```ps1
 # Parameter Set: LiteralPath
-Restore-GitHubActionsCache [-Key] <String[]> -LiteralPath <String[]> [-NotUseAzureSdk] [-DownloadConcurrency <Byte>] [-Timeout <UInt16>]
+Restore-GitHubActionsCache [-Key] <String[]> -LiteralPath <String[]> [-NotUseAzureSdk] [-DownloadConcurrency <Byte>] [-Timeout <UInt16>] [-SegmentTimeout <UInt16>]
 
 # Parameter Set: Path (Default)
-Restore-GitHubActionsCache [-Key] <String[]> [-Path] <String[]> [-NotUseAzureSdk] [-DownloadConcurrency <Byte>] [-Timeout <UInt16>]
+Restore-GitHubActionsCache [-Key] <String[]> [-Path] <String[]> [-NotUseAzureSdk] [-DownloadConcurrency <Byte>] [-Timeout <UInt16>] [-SegmentTimeout <UInt16>]
 ```
 
-Restore cache that shared data from previous job in the same workflow.
+Restore cache that shared the data from the past jobs in the same workflow.
 
 ### Parameter
 
 #### `DownloadConcurrency`
 
-**\[Optional\]** `<Byte>` Number of parallel downloads (only for Azure SDK), in range 1\~16.
+**\[Optional\]** `<Byte>` Number of parallel downloads of the cache (only for Azure SDK), in range 1\~16.
 
 - **Parameter Set:**
   - LiteralPath
@@ -37,7 +37,7 @@ Restore cache that shared data from previous job in the same workflow.
 
 #### `Key`
 
-`<String[]>` Cache key.
+`<String[]>` Keys of the cache.
 
 - **Parameter Set:**
   - LiteralPath
@@ -53,11 +53,11 @@ Restore cache that shared data from previous job in the same workflow.
 
 #### `LiteralPath`
 
-`<String[]>` Cache destination literal path.
+`<String[]>` Literal paths of the cache.
 
 - **Parameter Set:** LiteralPath
 - **Position:** Named
-- **Accept Pipeline Input:** True ✔
+- **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
@@ -68,9 +68,11 @@ Restore cache that shared data from previous job in the same workflow.
   - `PSPath`
   - `PSPaths`
 
+> **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
+
 #### `NotUseAzureSdk`
 
-**\[Optional\]** `<Switch>` Do not use Azure Blob SDK to download caches that are stored on Azure Blob Storage, this maybe affect reliability and performance.
+**\[Optional\]** `<Switch>` Whether to not use Azure Blob SDK to download the cache that stored on the Azure Blob Storage, this maybe affect the reliability and performance.
 
 - **Parameter Set:**
   - LiteralPath
@@ -82,11 +84,11 @@ Restore cache that shared data from previous job in the same workflow.
 
 #### `Path`
 
-`<String[]>` Cache destination path.
+`<String[]>` Paths of the cache.
 
 - **Parameter Set:** Path
 - **Position:** 1
-- **Accept Pipeline Input:** True ✔
+- **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** True ✔
 - **Alias:**
@@ -94,9 +96,21 @@ Restore cache that shared data from previous job in the same workflow.
   - `Files`
   - `Paths`
 
+> **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
+
+#### `SegmentTimeout`
+
+**\[Optional\]** `<UInt16>` Maximum time for each segment download request of the cache, by minutes, in range 1\~360; This allows the segment download to get aborted and hence allow the job to proceed with a cache miss.
+
+- **Parameter Set:**
+  - LiteralPath
+  - Path
+- **Position:** Named
+- **Accept Pipeline Input By Property Name:** True ✔
+
 #### `Timeout`
 
-**\[Optional\]** `<UInt16>` Maximum time for each download request, by seconds (only for Azure SDK), in range 5\~900.
+**\[Optional\]** `<UInt16>` Maximum time for each download request of the cache, by seconds (only for Azure SDK), in range 5\~900.
 
 - **Parameter Set:**
   - LiteralPath

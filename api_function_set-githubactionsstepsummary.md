@@ -26,7 +26,7 @@ When a run's job finishes, the summaries for all steps in a job are grouped toge
 
 #### `NoNewLine`
 
-**\[Optional\]** `<Switch>` Do not add a new line or carriage return to the content, the string representations of the input objects are concatenated to form the output, no spaces or newlines are inserted between the output strings, no newline is added after the last output string.
+**\[Optional\]** `<Switch>` Whether to not add a new line or carriage return to the content; The string representations of the input objects are concatenated to form the output, no spaces or newlines are inserted between the output strings, no newline is added after the last output string.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌

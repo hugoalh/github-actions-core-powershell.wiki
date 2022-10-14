@@ -12,13 +12,13 @@
 Add-GitHubActionsSecretMask [-Value] <String> [-WithChunks]
 ```
 
-Make a secret will get masked from the log.
+Make a secret get masked from the log.
 
 ### Parameter
 
 #### `Value`
 
-`<String>` The secret.
+`<String>` A secret that need to get masked from the log.
 
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
@@ -31,10 +31,12 @@ Make a secret will get masked from the log.
 
 #### `WithChunks`
 
-**\[Optional\]** `<Switch>` Split the secret to chunks to well make a secret will get masked from the log.
+**\[Optional\]** `<Switch>` Whether to split a secret into chunks to well make a secret get masked from the log.
 
 - **Position:** Named
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input By Property Name:**
+  - **(>= v1.1.0)** True ✔
+  - **(< v1.1.0)** False ❌
 - **Alias:**
   - `Chunk`
   - `Chunks`

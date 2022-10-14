@@ -20,7 +20,7 @@
 Add-GitHubActionsStepSummaryLink [-Text] <String> [-Uri] <String> [-Title <String>] [-NoNewLine]
 ```
 
-Add link for step so that it will display on the summary page of a run.
+Add link for the step to display on the summary page of a run.
 
 > **⚠ Important:** Not support reference link!
 
@@ -28,14 +28,14 @@ Add link for step so that it will display on the summary page of a run.
 
 #### `NoNewLine`
 
-**\[Optional\]** `<Switch>` Do not add a new line or carriage return to the content, the string representations of the input objects are concatenated to form the output, no spaces or newlines are inserted between the output strings, no newline is added after the last output string.
+**\[Optional\]** `<Switch>` Whether to not add a new line or carriage return to the content; The string representations of the input objects are concatenated to form the output, no spaces or newlines are inserted between the output strings, no newline is added after the last output string.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
 #### `Text`
 
-`<String>` Link text.
+`<String>` Text of the link.
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
@@ -44,7 +44,7 @@ Add link for step so that it will display on the summary page of a run.
 
 #### `Title`
 
-**\[Optional\]** `<String>` Link title.
+**\[Optional\]** `<String>` Title of the link.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -53,7 +53,7 @@ Add link for step so that it will display on the summary page of a run.
 
 #### `Uri`
 
-`<String>` Link URI.
+`<String>` URI of the link.
 
 - **Position:** 1
 - **Accept Pipeline Input:** False ❌

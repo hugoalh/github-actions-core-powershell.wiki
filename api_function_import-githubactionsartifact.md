@@ -14,16 +14,16 @@
 Import-GitHubActionsArtifact -All [-Destination <String>]
 
 # Parameter Set: Single (Default)
-Import-GitHubActionsArtifact [-Name] <String[]> [-CreateSubfolder] [-Destination <String>]
+Import-GitHubActionsArtifact [-Name] <String> [-CreateSubfolder] [-Destination <String>]
 ```
 
-Import artifact that shared data from previous job in the same workflow.
+Import artifact that shared the data from the past jobs in the same workflow.
 
 ### Parameter
 
 #### `All`
 
-`<Switch>` Import all artifacts that shared data from previous job in the same workflow; Always create subfolder.
+`<Switch>` Import all of the artifacts that shared the data from the past jobs in the same workflow; Always create subfolders.
 
 - **Parameter Set:** All
 - **Position:** Named
@@ -31,7 +31,7 @@ Import artifact that shared data from previous job in the same workflow.
 
 #### `CreateSubfolder`
 
-**\[Optional\]** `<Switch>` Create a subfolder with artifact name and put data into here; When parameter `Name` has multiple values, this parameter will ignore.
+**\[Optional\]** `<Switch>` Whether to create a subfolder with artifact name and put the data into there.
 
 - **Parameter Set:** Single
 - **Position:** Named
@@ -39,7 +39,7 @@ Import artifact that shared data from previous job in the same workflow.
 
 #### `Destination`
 
-**\[Optional\]** `<String>` Artifact destination.
+**\[Optional\]** `<String>` Absolute literal path of the destination of the artifact(s).
 
 - **Parameter Set:**
   - All
@@ -58,7 +58,7 @@ Import artifact that shared data from previous job in the same workflow.
 
 #### `Name`
 
-`<String[]>` Artifact name.
+`<String>` Name of the artifact.
 
 - **Parameter Set:** Single
 - **Position:** 0
@@ -68,9 +68,9 @@ Import artifact that shared data from previous job in the same workflow.
 
 ### Output
 
-- **All:** `<PSCustomObject[]>` Imported artifacts' metadata.
-  - **`Name`:** Artifact name.
-  - **`Path`:** Artifact destination path.
-- **Single:** `<PSCustomObject>` Imported artifact's metadata.
-  - **`Name`:** Artifact name.
-  - **`Path`:** Artifact destination path.
+- **All:** `<PSCustomObject[]>` Metadata of the imported artifacts.
+  - **`[*].Name`:** Name of the artifact.
+  - **`[*].Path`:** Absolute literal path of the destination of the artifact.
+- **Single:** `<PSCustomObject>` Metadata of the imported artifact.
+  - **`Name`:** Name of the artifact.
+  - **`Path`:** Absolute literal path of the destination of the artifact.

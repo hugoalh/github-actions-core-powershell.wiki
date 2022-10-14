@@ -13,7 +13,7 @@ Add-GitHubActionsProblemMatcher -LiteralPath <String[]>
 Add-GitHubActionsProblemMatcher [-Path] <String[]>
 ```
 
-Add problem matcher, a way to scan the output of actions for a specified regular expression pattern and automatically surface that information prominently in the user interface, both annotation and log decoration are created when a match is detected. For more information, please visit https://github.com/actions/toolkit/blob/main/docs/problem-matchers.md.
+Add problem matcher to scan the logs by specified regular expression patterns and automatically surface that information prominently in the user interface, both annotation and log decoration will create when a match is detected. For more information, please visit https://github.com/actions/toolkit/blob/main/docs/problem-matchers.md.
 
 Problem matcher has specified schema:
 
@@ -63,7 +63,7 @@ Problem matcher has specified schema:
 
 #### `LiteralPath`
 
-`<String[]>` Relative literal path to the JSON file problem matcher.
+`<String[]>` Literal paths of the JSON problem matcher files.
 
 - **Parameter Set:** LiteralPath
 - **Position:** Named
@@ -80,7 +80,7 @@ Problem matcher has specified schema:
 
 #### `Path`
 
-`<String[]>` Relative path to the JSON file problem matcher.
+`<String[]>` Paths of the JSON problem matcher files.
 
 - **Parameter Set:** Path
 - **Position:** 0

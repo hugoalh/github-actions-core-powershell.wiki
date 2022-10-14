@@ -17,13 +17,13 @@ Export-GitHubActionsArtifact [-Name] <String> -LiteralPath <String[]> [-BaseRoot
 Export-GitHubActionsArtifact [-Name] <String> [-Path] <String[]> [-BaseRoot <String>] [-ContinueOnIssue] [-RetentionTime <Byte>]
 ```
 
-Export artifact to persist data and/or share with another job in the same workflow.
+Export artifact to persist the data and/or share with the future jobs in the same workflow.
 
 ### Parameter
 
 #### `BaseRoot`
 
-**\[Optional\]** `<String>` A (literal) path that denote the base root directory of the files for control files structure.
+**\[Optional\]** `<String>` Absolute literal path of the base root directory of the files for control files structure.
 
 - **Parameter Set:**
   - LiteralPath
@@ -41,7 +41,7 @@ Export artifact to persist data and/or share with another job in the same workfl
 
 #### `ContinueOnIssue`
 
-**\[Optional\]** `<Switch>` Whether the export should continue in the event of files fail to export; If not set and issue is encountered, export will stop and queued files will not export; The partial artifact availables which include files up until the issue; If set and issue is encountered, the issue file will ignore and skip, and queued files will still export; The partial artifact availables which include everything but exclude issue files.
+**\[Optional\]** `<Switch>` Whether the export should continue in the event of files fail to export; If not set and issue is encountered, export will stop and queued files will not export, the partial artifact availables which include files up until the issue; If set and issue is encountered, the issue file will ignore and skip, and queued files will still export, the partial artifact availables which include everything but exclude issue files.
 
 - **Parameter Set:**
   - LiteralPath
@@ -53,11 +53,11 @@ Export artifact to persist data and/or share with another job in the same workfl
 
 #### `LiteralPath`
 
-`<String[]>` Absolute and/or relative literal path to the file that need to export as artifact.
+`<String[]>` Literal paths of the files that need to export as artifact.
 
 - **Parameter Set:** LiteralPath
 - **Position:** Named
-- **Accept Pipeline Input:** True ✔
+- **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
@@ -68,9 +68,11 @@ Export artifact to persist data and/or share with another job in the same workfl
   - `PSPath`
   - `PSPaths`
 
+> **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
+
 #### `Name`
 
-`<String>` Artifact name.
+`<String>` Name of the artifact.
 
 - **Parameter Set:**
   - LiteralPath
@@ -82,11 +84,11 @@ Export artifact to persist data and/or share with another job in the same workfl
 
 #### `Path`
 
-`<String[]>` Absolute and/or relative path to the file that need to export as artifact.
+`<String[]>` Paths of the files that need to export as artifact.
 
 - **Parameter Set:** Path
 - **Position:** 1
-- **Accept Pipeline Input:** True ✔
+- **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** True ✔
 - **Alias:**
@@ -94,9 +96,11 @@ Export artifact to persist data and/or share with another job in the same workfl
   - `Files`
   - `Paths`
 
+> **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
+
 #### `RetentionTime`
 
-**\[Optional\]** `<Byte>` Duration of artifact expire by days, in range 1\~90.
+**\[Optional\]** `<Byte>` Retention time of the artifact, by days in range 1\~90.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -106,9 +110,9 @@ Export artifact to persist data and/or share with another job in the same workfl
 
 ### Output
 
-`<PSCustomObject>` Exported artifact's metadata.
+`<PSCustomObject>` Metadata of the exported artifact.
 
-- **`Name`:** Artifact name.
-- **`Item` / `Items`:** Artifact items.
-- **`Size` / `Sizes`:** Artifact sizes.
-- **`FailedItem` / `FailedItems`:** Artifact failed items.
+- **`Name`:** `<String>` Name of the exported artifact.
+- **`Item` / `Items`:** `<String[]>` Items of the exported artifact.
+- **`Size` / `Sizes`:** `<UInt>` Sizes of the exported artifact.
+- **`FailedItem` / `FailedItems`:** `<String[]>` Failed items of the exported artifact.

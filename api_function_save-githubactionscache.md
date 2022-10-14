@@ -11,19 +11,19 @@
 
 ```ps1
 # Parameter Set: LiteralPath
-Restore-GitHubActionsCache [-Key] <String> -LiteralPath <String[]> [-UploadChunkSizes <UInt32>] [-UploadConcurrency <Byte>]
+Save-GitHubActionsCache [-Key] <String> -LiteralPath <String[]> [-UploadChunkSizes <UInt32>] [-UploadConcurrency <Byte>]
 
 # Parameter Set: Path (Default)
-Restore-GitHubActionsCache [-Key] <String> [-Path] <String[]> [-UploadChunkSizes <UInt32>] [-UploadConcurrency <Byte>]
+Save-GitHubActionsCache [-Key] <String> [-Path] <String[]> [-UploadChunkSizes <UInt32>] [-UploadConcurrency <Byte>]
 ```
 
-Save cache to persist data and/or share with another job in the same workflow.
+Save cache to persist the data and/or share with the future jobs in the same workflow.
 
 ### Parameter
 
 #### `Key`
 
-`<String>` Cache key.
+`<String>` Key of the cache.
 
 - **Parameter Set:**
   - LiteralPath
@@ -37,11 +37,11 @@ Save cache to persist data and/or share with another job in the same workflow.
 
 #### `LiteralPath`
 
-`<String[]>` Cache literal path.
+`<String[]>` Literal paths of the cache.
 
 - **Parameter Set:** LiteralPath
 - **Position:** Named
-- **Accept Pipeline Input:** True ✔
+- **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
@@ -52,13 +52,15 @@ Save cache to persist data and/or share with another job in the same workflow.
   - `PSPath`
   - `PSPaths`
 
+> **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
+
 #### `Path`
 
-`<String[]>` Cache path.
+`<String[]>` Paths of the cache.
 
 - **Parameter Set:** Path
 - **Position:** 1
-- **Accept Pipeline Input:** True ✔
+- **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** True ✔
 - **Alias:**
@@ -66,9 +68,11 @@ Save cache to persist data and/or share with another job in the same workflow.
   - `Files`
   - `Paths`
 
+> **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
+
 #### `UploadChunkSizes`
 
-**\[Optional\]** `<UInt32>` Maximum chunk size, by KB, in range 1KB\~1GB (i.e.: 1\~1048576).
+**\[Optional\]** `<UInt32>` Maximum chunk size of the cache, by KB, in range 1KB\~1GB (i.e.: 1\~1048576).
 
 - **Parameter Set:**
   - LiteralPath
@@ -84,7 +88,7 @@ Save cache to persist data and/or share with another job in the same workflow.
 
 #### `UploadConcurrency`
 
-**\[Optional\]** `<Byte>` Number of parallel uploads, in range 1\~16.
+**\[Optional\]** `<Byte>` Number of parallel uploads of the cache, in range 1\~16.
 
 - **Parameter Set:**
   - LiteralPath
@@ -98,4 +102,4 @@ Save cache to persist data and/or share with another job in the same workflow.
 
 ### Output
 
-`<String>` The key of the cache hit.
+`<String>` ID of the cache.

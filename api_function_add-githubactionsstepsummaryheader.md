@@ -18,13 +18,13 @@
 Add-GitHubActionsStepSummaryHeader [-Level] <Byte> [-Header] <String>
 ```
 
-Add header for step so that it will display on the summary page of a run.
+Add header for the step to display on the summary page of a run.
 
 ### Parameter
 
 #### `Header`
 
-`<String>` Header title.
+`<String>` Title of the header.
 
 - **Position:** 1
 - **Accept Pipeline Input:** False ❌
@@ -36,7 +36,7 @@ Add header for step so that it will display on the summary page of a run.
 
 #### `Level`
 
-`<Byte>` Header level, in range 1\~6.
+`<Byte>` Level of the header, in range 1\~6.
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌

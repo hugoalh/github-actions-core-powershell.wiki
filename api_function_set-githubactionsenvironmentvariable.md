@@ -16,7 +16,7 @@ Set-GitHubActionsEnvironmentVariable [-InputObject] <Hashtable> [-NoToUpper] [-S
 Set-GitHubActionsEnvironmentVariable [-Name] <String> [-Value] <String> [-NoToUpper] [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
 ```
 
-Set environment variable to current step and all subsequent steps in the current job.
+Set environment variable to current step and all of the subsequent steps in the current job.
 
 ### Parameter
 
@@ -46,12 +46,12 @@ Set environment variable to current step and all subsequent steps in the current
 
 #### `NoToUpper`
 
-**\[Optional\]** `<Switch>` Do not format environment variable name to uppercase.
+**\[Optional\]** `<Switch>` Do not format environment variable name to upper case.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 - **Alias:**
-  - `NoToUppercase`
+  - `NoToUpperCase`
 
 #### `Scope`
 

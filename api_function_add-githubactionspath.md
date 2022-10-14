@@ -9,16 +9,18 @@
 Add-GitHubActionsPATH [-Path] <String[]> [-NoValidator] [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
 ```
 
-Add PATH to current step and all subsequent steps in the current job.
+Add PATH to the current step and/or all of the subsequent steps in the current job.
 
 ### Parameter
 
 #### `NoValidator`
 
-**\[Optional\]** `<Switch>` Do not check the PATH whether is valid.
+**\[Optional\]** `<Switch>` Whether to not check the paths are valid.
 
 - **Position:** Named
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input By Property Name:**
+  - **(>= v1.1.0)** True ✔
+  - **(< v1.1.0)** False ❌
 - **Alias:**
   - `NoValidate`
   - `SkipValidate`
@@ -26,7 +28,7 @@ Add PATH to current step and all subsequent steps in the current job.
 
 #### `Path`
 
-`<String[]>` Path.
+`<String[]>` Absolute paths.
 
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
@@ -37,7 +39,7 @@ Add PATH to current step and all subsequent steps in the current job.
 
 #### `Scope`
 
-**\[Optional\]** [`<EnumFlag:GitHubActionsEnvironmentVariableScopes>`](./api_enumflag_githubactionsenvironmentvariablescopes#GitHubActionsEnvironmentVariableScopes) Scope of PATH.
+**\[Optional\]** [`<EnumFlag:GitHubActionsEnvironmentVariableScopes>`](./api_enumflag_githubactionsenvironmentvariablescopes#GitHubActionsEnvironmentVariableScopes) Scope of the PATHs.
 
 - **Default Value:**
   ```ps1
@@ -45,7 +47,9 @@ Add PATH to current step and all subsequent steps in the current job.
   ```
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input By Property Name:**
+  - **(>= v1.1.0)** True ✔
+  - **(< v1.1.0)** False ❌
 - **Accept Wildcard Characters:** False ❌
 
 ### Output

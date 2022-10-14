@@ -20,7 +20,7 @@
 Add-GitHubActionsStepSummaryImage [-Uri] <String> [-Title <String>] [-AlternativeText <String>] [-Width <Int32>] [-Height <Int32>] [-NoNewLine]
 ```
 
-Add image for step so that it will display on the summary page of a run.
+Add image for the step to display on the summary page of a run.
 
 > **⚠ Important:** Not support reference image!
 
@@ -28,7 +28,7 @@ Add image for step so that it will display on the summary page of a run.
 
 #### `AlternativeText`
 
-**\[Optional\]** `<String>` Image alternative text.
+**\[Optional\]** `<String>` Alternative text of the image.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -39,7 +39,7 @@ Add image for step so that it will display on the summary page of a run.
 
 #### `Height`
 
-**\[Optional\]** `<Int32>` Image height.
+**\[Optional\]** `<Int32>` Height of the image, by pixels (px).
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -47,14 +47,14 @@ Add image for step so that it will display on the summary page of a run.
 
 #### `NoNewLine`
 
-**\[Optional\]** `<Switch>` Do not add a new line or carriage return to the content, the string representations of the input objects are concatenated to form the output, no spaces or newlines are inserted between the output strings, no newline is added after the last output string.
+**\[Optional\]** `<Switch>` Whether to not add a new line or carriage return to the content; The string representations of the input objects are concatenated to form the output, no spaces or newlines are inserted between the output strings, no newline is added after the last output string.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
 #### `Title`
 
-**\[Optional\]** `<String>` Image title, by pixels (px).
+**\[Optional\]** `<String>` Title of the image.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -63,7 +63,7 @@ Add image for step so that it will display on the summary page of a run.
 
 #### `Uri`
 
-`<String>` Image URI.
+`<String>` URI of the image.
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
@@ -74,7 +74,7 @@ Add image for step so that it will display on the summary page of a run.
 
 #### `Width`
 
-**\[Optional\]** `<Int32>` Image width, by pixels (px).
+**\[Optional\]** `<Int32>` Width of the image, by pixels (px).
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
