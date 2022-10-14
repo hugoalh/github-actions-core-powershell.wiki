@@ -36,8 +36,8 @@
 | **`Restore-Cache`** | `cache.restoreCache` |  |  |
 | **`Save-Cache`** | `cache.saveCache` |  |  |
 | **`Set-EnvironmentVariable`** | `core.exportVariable` | ~~`set-env`~~ | `GITHUB_ENV` |
-| **`Set-Output`** | `core.setOutput` | `set-output` | `GITHUB_OUTPUT` |
-| **`Set-State`** | `core.saveState` | `save-state` | `GITHUB_STATE` |
+| **`Set-Output`** | `core.setOutput` | ~~`set-output`~~ | `GITHUB_OUTPUT` |
+| **`Set-State`** | `core.saveState` | ~~`save-state`~~ | `GITHUB_STATE` |
 | **`Set-StepSummary`** |  |  | `GITHUB_STEP_SUMMARY` |
 | **`Test-Environment`** |  |  |  |
 | **`Test-NodeJsEnvironment`** |  |  |  |
