@@ -8,10 +8,10 @@
 ### Description
 
 ```ps1
-# Parameter Set: Multiple (Default)
+# Parameter Set: Multiple
 Set-GitHubActionsState [-InputObject] <Hashtable>
 
-# Parameter Set: Single
+# Parameter Set: Single (Default)
 Set-GitHubActionsState [-Name] <String> [-Value] <String>
 ```
 
@@ -23,7 +23,7 @@ Set state.
 
 `<Hashtable>` States.
 
-- **Parameter Set:** multiple
+- **Parameter Set:** Multiple
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -35,7 +35,7 @@ Set state.
 
 `<String>` Name of the state.
 
-- **Parameter Set:** single
+- **Parameter Set:** Single
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
@@ -47,7 +47,7 @@ Set state.
 
 `<String>` Value of the state.
 
-- **Parameter Set:** single
+- **Parameter Set:** Single
 - **Position:** 1
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔

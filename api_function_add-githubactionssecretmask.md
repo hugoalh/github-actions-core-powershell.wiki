@@ -38,6 +38,8 @@ Make a secret get masked from the log.
   - **(>= v1.1.0)** True ✔
   - **(< v1.1.0)** False ❌
 - **Alias:**
+  - **(>= v1.1.0)** `Advance`
+  - **(>= v1.1.0)** `Advanced`
   - `Chunk`
   - `Chunks`
   - `WithChunk`

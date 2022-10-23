@@ -9,7 +9,7 @@
 Remove-GitHubActionsStepSummary
 ```
 
-Remove step summary that previously added/setted from functions [`Add-GitHubActionsStepSummary`](./api_function_add-githubactionsstepsummary#Add-GitHubActionsStepSummary) and [`Set-GitHubActionsStepSummary`](./api_function_set-githubactionsstepsummary#Set-GitHubActionsStepSummary).
+Remove the step summary.
 
 ### Parameter
 

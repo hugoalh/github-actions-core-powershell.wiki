@@ -27,7 +27,7 @@ Get state.
 
 #### `All`
 
-`<Switch>` Get all of the states.
+`<Switch>` Whether to get all of the states.
 
 - **Parameter Set:** All
 - **Position:** Named
@@ -35,7 +35,7 @@ Get state.
 
 #### `EmptyStringAsNull`
 
-**\[Optional\]** `<Switch>` Assume empty string of state's value as `$Null`.
+**\[Optional\]** `<Switch>` Whether to assume empty string value of the state(s) as `$Null`.
 
 - **Parameter Set:**
   - All
@@ -99,7 +99,7 @@ Get state.
 
 #### `Trim`
 
-**\[Optional\]** `<Switch>` Trim the state's value.
+**\[Optional\]** `<Switch>` Whether to trim the value of the state(s).
 
 - **Parameter Set:**
   - All
@@ -112,6 +112,6 @@ Get state.
 ### Output
 
 - **All:** `<Hashtable>` States.
-- **One:** `<String>` State value.
+- **One:** `<String>` Value of the state.
 - **Prefix:** `<Hashtable>` States.
 - **Suffix:** `<Hashtable>` States.

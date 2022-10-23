@@ -26,7 +26,7 @@ Interact with the GitHub OpenID Connect (OIDC) provider and get a JSON Web Token
 
 #### `UseNodeJsWrapper`
 
-**\[Optional\]** `<Switch>` Use NodeJS wrapper edition instead of PowerShell edition.
+**\[Optional\]** `<Switch>` Whether to use NodeJS wrapper edition instead of PowerShell edition.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** True ✔

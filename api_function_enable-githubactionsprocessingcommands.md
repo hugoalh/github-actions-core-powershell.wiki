@@ -31,7 +31,7 @@ Enable processing any commands, to allow execute any commands.
 
 #### `EndToken`
 
-`<String>` An end token from function [`Disable-GitHubActionsProcessingCommands`](./api_function_disable-githubactionsprocessingcommands#Disable-GitHubActionsProcessingCommands).
+`<String>` An end token from disable processing commands.
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌

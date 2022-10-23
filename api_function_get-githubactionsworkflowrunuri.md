@@ -11,7 +11,7 @@
 Get-GitHubActionsWorkflowRunUri
 ```
 
-Get the workflow run's URI; Which is a shortcut of:
+Get the URI of the workflow run; Which is a shortcut of:
 
 ```ps1
 "$Env:GITHUB_SERVER_URL/$Env:GITHUB_REPOSITORY/actions/runs/$Env:GITHUB_RUN_ID"
@@ -23,4 +23,4 @@ Get the workflow run's URI; Which is a shortcut of:
 
 ### Output
 
-`<String>` Workflow run's URI.
+`<String>` URI of the workflow run.

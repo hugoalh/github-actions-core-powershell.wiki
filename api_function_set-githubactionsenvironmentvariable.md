@@ -16,7 +16,7 @@ Set-GitHubActionsEnvironmentVariable [-InputObject] <Hashtable> [-NoToUpper] [-S
 Set-GitHubActionsEnvironmentVariable [-Name] <String> [-Value] <String> [-NoToUpper] [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
 ```
 
-Set environment variable to current step and all of the subsequent steps in the current job.
+Set environment variable to the current step and/or all of the subsequent steps in the current job.
 
 ### Parameter
 
@@ -34,7 +34,7 @@ Set environment variable to current step and all of the subsequent steps in the 
 
 #### `Name`
 
-`<String>` Environment variable name.
+`<String>` Name of the environment variable.
 
 - **Parameter Set:** Single
 - **Position:** 0
@@ -46,16 +46,18 @@ Set environment variable to current step and all of the subsequent steps in the 
 
 #### `NoToUpper`
 
-**\[Optional\]** `<Switch>` Do not format environment variable name to upper case.
+**\[Optional\]** `<Switch>` Whether to not format names of the environment variable to the upper case.
 
 - **Position:** Named
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input By Property Name:**
+  - **(>= v1.1.0)** True ✔
+  - **(< v1.1.0)** False ❌
 - **Alias:**
   - `NoToUpperCase`
 
 #### `Scope`
 
-**\[Optional\]** [`<EnumFlag:GitHubActionsEnvironmentVariableScopes>`](./api_enumflag_githubactionsenvironmentvariablescopes#GitHubActionsEnvironmentVariableScopes) Scope of environment variable.
+**\[Optional\]** [`<EnumFlag:GitHubActionsEnvironmentVariableScopes>`](./api_enumflag_githubactionsenvironmentvariablescopes#GitHubActionsEnvironmentVariableScopes) Scope of the environment variable(s).
 
 - **Default Value:**
   ```ps1
@@ -63,12 +65,16 @@ Set environment variable to current step and all of the subsequent steps in the 
   ```
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input By Property Name:**
+  - **(>= v1.1.0)** True ✔
+  - **(< v1.1.0)** False ❌
 - **Accept Wildcard Characters:** False ❌
+- **Alias:**
+  - **(>= v1.1.0)** `Scopes`
 
 #### `Value`
 
-`<String>` Environment variable value.
+`<String>` Value of the environment variable.
 
 - **Parameter Set:** Single
 - **Position:** 1

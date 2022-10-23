@@ -17,7 +17,7 @@ Find the path of a tool in the local installed tool cache.
 
 #### `Architecture`
 
-**\[Optional\]** `<String>` Tool architecture; Default to current machine architecture.
+**\[Optional\]** `<String>` Architecture of the tool; Default to the architecture of the current machine.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -28,7 +28,7 @@ Find the path of a tool in the local installed tool cache.
 
 #### `Name`
 
-`<String>` Tool name.
+`<String>` Name of the tool.
 
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
@@ -39,20 +39,17 @@ Find the path of a tool in the local installed tool cache.
 
 #### `Version`
 
-**\[Optional\]** `<String>` Tool version, by Semantic Versioning (SemVer); Default to all versions.
+**\[Optional\]** `<String>` Version of the tool, by Semantic Versioning (SemVer); Default to all of the versions.
 
-- **Default Value:**
-  ```ps1
-  '*'# All Versions
-  ```
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
+  - **(>= v1.1.0)** `V`
   - `Ver`
 
 ### Output
 
-- `<String>` Paths of a version of a tool.
-- `<String[]>` Paths of all versions of a tool.
+- `<String>` Absolute path of a version of a tool.
+- `<String[]>` Absolute paths of all of the versions of a tool.

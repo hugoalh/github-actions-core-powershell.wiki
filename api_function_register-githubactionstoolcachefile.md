@@ -17,7 +17,7 @@ Register a tool file to cache and install in the tool cache.
 
 #### `Architecture`
 
-**\[Optional\]** `<String>` Tool architecture; Default to current machine architecture.
+**\[Optional\]** `<String>` Architecture for the tool; Default to the architecture of the current machine.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -28,7 +28,7 @@ Register a tool file to cache and install in the tool cache.
 
 #### `Name`
 
-`<String>` Tool name.
+`<String>` Name for the tool.
 
 - **Position:** 2
 - **Accept Pipeline Input:** False ❌
@@ -39,7 +39,7 @@ Register a tool file to cache and install in the tool cache.
 
 #### `Source`
 
-`<String>` Tool file.
+`<String>` Path of the tool file.
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
@@ -50,7 +50,7 @@ Register a tool file to cache and install in the tool cache.
 
 #### `Target`
 
-`<String>` Tool file in the tool cache.
+`<String>` Path for the tool file in the tool cache.
 
 - **Position:** 1
 - **Accept Pipeline Input:** False ❌
@@ -61,15 +61,16 @@ Register a tool file to cache and install in the tool cache.
 
 #### `Version`
 
-`<String>` Tool version, by Semantic Versioning (SemVer)
+`<String>` Version for the tool, by Semantic Versioning (SemVer).
 
 - **Position:** 3
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
+  - **(>= v1.1.0)** `V`
   - `Ver`
 
 ### Output
 
-`<String>` Tool cached path.
+`<String>` Absolute path of the tool cached.

@@ -9,7 +9,7 @@
 Get-GitHubActionsIsDebug
 ```
 
-Get debug status.
+Get the debug status of the runner.
 
 ### Parameter
 

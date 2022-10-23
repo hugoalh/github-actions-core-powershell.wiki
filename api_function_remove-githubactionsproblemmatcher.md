@@ -9,17 +9,19 @@
 Remove-GitHubActionsProblemMatcher [-Owner] <String[]>
 ```
 
-Remove problem matcher that previously added from function [`Add-GitHubActionsProblemMatcher`](./api_function_add-githubactionsproblemmatcher#Add-GitHubActionsProblemMatcher).
+Remove problem matcher.
 
 ### Parameter
 
 #### `Owner`
 
-`<String[]>` System path.
+`<String[]>` Owners of the problem matchers.
 
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input By Property Name:**
+  - **(>= v1.1.0)** True ✔
+  - **(< v1.1.0)** False ❌
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Identifies`

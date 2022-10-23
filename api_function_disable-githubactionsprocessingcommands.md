@@ -31,7 +31,7 @@ Disable processing any commands, to allow log anything without accidentally exec
 
 #### `EndToken`
 
-**\[Optional\]** `<String>` An end token for function [`Enable-GitHubActionsProcessingCommands`](./api_function_enable-githubactionsprocessingcommands#Enable-GitHubActionsProcessingCommands), must be in single line string, more than or equal to 4 characters, not match any GitHub Actions commands, and unique.
+**\[Optional\]** `<String>` An end token for re-enable processing commands., must be in single line string, more than or equal to 4 characters, not match any GitHub Actions commands, and unique.
 
 - **Default Value:**
   ```ps1
@@ -50,4 +50,4 @@ Disable processing any commands, to allow log anything without accidentally exec
 
 ### Output
 
-`<String>` An end token for function [`Enable-GitHubActionsProcessingCommands`](./api_function_enable-githubactionsprocessingcommands#Enable-GitHubActionsProcessingCommands).
+`<String>` An end token for re-enable processing commands.

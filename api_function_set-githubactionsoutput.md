@@ -6,10 +6,10 @@
 ### Description
 
 ```ps1
-# Parameter Set: Multiple (Default)
+# Parameter Set: Multiple
 Set-GitHubActionsOutput [-InputObject] <Hashtable>
 
-# Parameter Set: Single
+# Parameter Set: Single (Default)
 Set-GitHubActionsOutput [-Name] <String> [-Value] <String>
 ```
 

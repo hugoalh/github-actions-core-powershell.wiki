@@ -23,7 +23,7 @@ Import artifact that shared the data from the past jobs in the same workflow.
 
 #### `All`
 
-`<Switch>` Import all of the artifacts that shared the data from the past jobs in the same workflow; Always create subfolders.
+`<Switch>` Whether to import all of the artifacts that shared the data from the past jobs in the same workflow; Always create subfolders.
 
 - **Parameter Set:** All
 - **Position:** Named
@@ -54,6 +54,7 @@ Import artifact that shared the data from the past jobs in the same workflow.
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Dest`
+  - **(>= v1.1.0)** `Path`
   - `Target`
 
 #### `Name`
@@ -70,7 +71,7 @@ Import artifact that shared the data from the past jobs in the same workflow.
 
 - **All:** `<PSCustomObject[]>` Metadata of the imported artifacts.
   - **`[*].Name`:** Name of the artifact.
-  - **`[*].Path`:** Absolute literal path of the destination of the artifact.
+  - **`[*].Path`:** Absolute path of the destination of the artifact.
 - **Single:** `<PSCustomObject>` Metadata of the imported artifact.
   - **`Name`:** Name of the artifact.
-  - **`Path`:** Absolute literal path of the destination of the artifact.
+  - **`Path`:** Absolute path of the destination of the artifact.

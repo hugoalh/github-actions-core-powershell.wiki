@@ -51,6 +51,8 @@ Add PATH to the current step and/or all of the subsequent steps in the current j
   - **(>= v1.1.0)** True ✔
   - **(< v1.1.0)** False ❌
 - **Accept Wildcard Characters:** False ❌
+- **Alias:**
+  - **(>= v1.1.0)** `Scopes`
 
 ### Output
 

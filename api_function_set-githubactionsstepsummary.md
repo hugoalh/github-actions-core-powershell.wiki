@@ -18,9 +18,11 @@
 Set-GitHubActionsStepSummary [-Value] <String[]> [-NoNewLine]
 ```
 
-Set some GitHub flavored Markdown for step so that it will be displayed on the summary page of a run; Can use to display and group unique content, such as test result summaries, so that viewing the result of a run does not need to go into the logs to see important information related to the run, such as failures.
+Set some GitHub flavored Markdown for the step to display on the summary page of a run.
 
-When a run's job finishes, the summaries for all steps in a job are grouped together into a single job summary and are shown on the run summary page. If multiple jobs generate summaries, the job summaries are ordered by job completion time.
+Can use to display and group unique content, such as test result summaries, so that viewing the result of a run does not need to go into the logs to see important information related to the run, such as failures.
+
+When a run's job finished, the summaries for all steps in a job are grouped together into a single job summary and are shown on the run summary page. If multiple jobs generate summaries, the job summaries are ordered by job completion time.
 
 ### Parameter
 
@@ -33,11 +35,13 @@ When a run's job finishes, the summaries for all steps in a job are grouped toge
 
 #### `Value`
 
-`<String[]>` Content.
+`<String[]>` Contents of the step summary.
 
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
-- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Pipeline Input By Property Name:**
+  - **(>= v1.1.0)** True ✔
+  - **(< v1.1.0)** False ❌
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Content`

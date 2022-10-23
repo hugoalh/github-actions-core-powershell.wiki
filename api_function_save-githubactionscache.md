@@ -72,7 +72,7 @@ Save cache to persist the data and/or share with the future jobs in the same wor
 
 #### `UploadChunkSizes`
 
-**\[Optional\]** `<UInt32>` Maximum chunk size of the cache, by KB, in range 1KB\~1GB (i.e.: 1\~1048576).
+**\[Optional\]** `<UInt32>` Maximum chunk size of the cache, by KB in range 1KB\~1GB (i.e.: 1\~1048576).
 
 - **Parameter Set:**
   - LiteralPath

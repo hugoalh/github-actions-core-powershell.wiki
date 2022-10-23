@@ -26,7 +26,7 @@ Write command to communicate with the runner machine.
 
 #### `Value`
 
-**\[Optional\]** `<String>` Command value.
+**\[Optional\]** `<String>` Value of the command.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -38,7 +38,7 @@ Write command to communicate with the runner machine.
 
 #### `Parameter`
 
-**\[Optional\]** `<Hashtable>` Command parameters.
+**\[Optional\]** `<Hashtable>` Parameters of the command.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌

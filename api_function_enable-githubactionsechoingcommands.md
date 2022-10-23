@@ -25,7 +25,7 @@
 Enable-GitHubActionsEchoingCommands
 ```
 
-Enable echoing most of the commands, the log will show the command itself; Secret `ACTIONS_STEP_DEBUG` will ignore this setting.
+Enable echoing most of the commands, the log will show the command itself; Environment variable `ACTIONS_STEP_DEBUG` will ignore this setting.
 
 ### Parameter
 

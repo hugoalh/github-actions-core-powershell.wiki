@@ -17,7 +17,7 @@ Download a tool from URI and stream it into a file.
 
 #### `Authorization`
 
-**\[Optional\]** `<String>` Tool URI request authorization.
+**\[Optional\]** `<String>` Authorization of the URI request.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -28,7 +28,7 @@ Download a tool from URI and stream it into a file.
 
 #### `Destination`
 
-**\[Optional\]** `<String>` Tool destination path.
+**\[Optional\]** `<String>` Path for the tool destination.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -39,7 +39,7 @@ Download a tool from URI and stream it into a file.
 
 #### `Header`
 
-**\[Optional\]** `<Hashtable>` Tool URI request header.
+**\[Optional\]** `<Hashtable>` Header of the URI request.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -50,15 +50,16 @@ Download a tool from URI and stream it into a file.
 
 #### `Uri`
 
-`<Uri>` Tool URI.
+`<Uri>` URI of the tool.
 
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
+  - **(>= v1.1.0)** `Source`
   - `Url`
 
 ### Output
 
-`<String>` Path of the downloaded tool.
+`<String>` Absolute path of the downloaded tool.

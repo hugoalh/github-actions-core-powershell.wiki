@@ -25,7 +25,7 @@ Get input.
 
 #### `All`
 
-`<Switch>` Get all of the inputs.
+`<Switch>` Whether to get all of the inputs.
 
 - **Parameter Set:** All
 - **Position:** Named
@@ -33,7 +33,7 @@ Get input.
 
 #### `EmptyStringAsNull`
 
-**\[Optional\]** `<Switch>` Assume empty string of input's value as `$Null`.
+**\[Optional\]** `<Switch>` Whether to assume empty string value of the input(s) as `$Null`.
 
 - **Parameter Set:**
   - All
@@ -42,10 +42,12 @@ Get input.
   - Suffix
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
+- **Alias:**
+  - **(>= v1.1.0)** `AssumeEmptyStringAsNull`
 
 #### `Mandatory`
 
-**\[Optional\]** `<Switch>` The input whether is mandatory; If mandatory but not exist, will throw an error.
+**\[Optional\]** `<Switch>` Whether the input is mandatory; If mandatory but not exist, will throw an error.
 
 - **Parameter Set:** One
 - **Position:** Named
@@ -126,7 +128,7 @@ Get input.
 
 #### `Trim`
 
-**\[Optional\]** `<Switch>` Trim the input's value.
+**\[Optional\]** `<Switch>` Whether to trim the value of the input(s).
 
 - **Parameter Set:**
   - All
@@ -139,6 +141,6 @@ Get input.
 ### Output
 
 - **All:** `<Hashtable>` Inputs.
-- **One:** `<String>` Input value.
+- **One:** `<String>` Value of the input.
 - **Prefix:** `<Hashtable>` Inputs.
 - **Suffix:** `<Hashtable>` Inputs.

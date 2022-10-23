@@ -11,7 +11,7 @@
 ### Description
 
 ```ps1
-Get-GitHubActionsWebhookEventPayload [-AsHashtable] [-Depth <UInt16>] [-NoEnumerate]
+Get-GitHubActionsWebhookEventPayload [-AsHashtable]
 ```
 
 Get the complete webhook event payload.
@@ -20,7 +20,7 @@ Get the complete webhook event payload.
 
 #### `AsHashtable`
 
-**\[Optional\]** `<Switch>` Output as hashtable instead of object.
+**\[Optional\]** `<Switch>` Whether to output as hashtable instead of object.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -29,7 +29,9 @@ Get the complete webhook event payload.
 
 #### `Depth`
 
-**\[Optional\]** `<UInt16>` Set the maximum depth the JSON input is allowed to have.
+> **❌ Removed:** This is officially removed, will throw error in the latest version.
+
+**(< v1.1.0) \[Optional\]** `<UInt16>` Set the maximum depth the JSON input is allowed to have.
 
 - **Default Value:**
   ```ps1
@@ -41,7 +43,9 @@ Get the complete webhook event payload.
 
 #### `NoEnumerate`
 
-**\[Optional\]** `<Switch>` Specify that output is not enumerated; Setting this parameter causes arrays to be sent as a single object instead of sending every element separately, this guarantees that JSON can be round-tripped via Cmdlet `ConvertTo-Json`.
+> **❌ Removed:** This is officially removed, will throw error in the latest version.
+
+**(< v1.1.0) \[Optional\]** `<Switch>` Specify that output is not enumerated; Setting this parameter causes arrays to be sent as a single object instead of sending every element separately, this guarantees that JSON can be round-tripped via Cmdlet `ConvertTo-Json`.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -49,4 +53,4 @@ Get the complete webhook event payload.
 ### Output
 
 - `<Hashtable>` Webhook event payload as hashtable.
-- `<PSCustomObject>` Webhook event payload as custom object.
+- `<PSCustomObject>` Webhook event payload as object.

@@ -17,21 +17,21 @@ Test the current process whether is executing inside the GitHub Actions environm
 
 #### `Artifact`
 
-**\[Optional\]** `<Switch>` Also test the current process whether has GitHub Actions artifact resources.
+**\[Optional\]** `<Switch>` Also test whether has artifact resources.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
 #### `Cache`
 
-**\[Optional\]** `<Switch>` Also test the current process whether has GitHub Actions cache resources.
+**\[Optional\]** `<Switch>` Also test whether has cache resources.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
 #### `Mandatory`
 
-**\[Optional\]** `<Switch>` The requirement whether is mandatory; If mandatory but not fulfill, will throw an error.
+**\[Optional\]** `<Switch>` Whether the requirement is mandatory; If mandatory but not fulfill, will throw an error.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -45,7 +45,7 @@ Test the current process whether is executing inside the GitHub Actions environm
 
 - **Default Value:**
   ```ps1
-  'This process require to execute inside the GitHub Actions environment!'
+  'This process requires to invoke inside the GitHub Actions environment!'
   ```
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -57,7 +57,7 @@ Test the current process whether is executing inside the GitHub Actions environm
 
 #### `OpenIdConnect`
 
-**\[Optional\]** `<Switch>` Also test the current process whether has GitHub Actions OpenID Connect (OIDC) resources.
+**\[Optional\]** `<Switch>` Also test whether has OpenID Connect (OIDC) resources.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -66,18 +66,21 @@ Test the current process whether is executing inside the GitHub Actions environm
 
 #### `StepSummary`
 
-**\[Optional\]** `<Switch>` Also test the current process whether has GitHub Actions step summary resources.
+**\[Optional\]** `<Switch>` Also test whether has step summary resources.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
 #### `ToolCache`
 
-**\[Optional\]** `<Switch>` Also test the current process whether has GitHub Actions tool cache resources.
+**\[Optional\]** `<Switch>` Also test whether has tool cache resources.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
 ### Output
 
-`<Boolean>` Test result.
+- **(>= v1.1.0)**
+  - `<Boolean>` Test result when the requirement is not mandatory.
+  - `<Void>` Nothing when the requirement is mandatory.
+- **(< v1.1.0)** `<Boolean>` Test result.

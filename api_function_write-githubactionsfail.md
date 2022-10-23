@@ -15,7 +15,7 @@ Prints an error message to the log and end the process.
 
 #### `Column`
 
-**\[Optional\]** `<UInt32>` Issue file column start.
+**\[Optional\]** `<UInt32>` Column start of the issue file of the annotation.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -29,7 +29,7 @@ Prints an error message to the log and end the process.
 
 #### `EndColumn`
 
-**\[Optional\]** `<UInt32>` Issue file column end.
+**\[Optional\]** `<UInt32>` Column end of the issue file of the annotation.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -41,7 +41,7 @@ Prints an error message to the log and end the process.
 
 #### `EndLine`
 
-**\[Optional\]** `<UInt32>` Issue file line end.
+**\[Optional\]** `<UInt32>` Line end of the issue file of the annotation.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -51,7 +51,7 @@ Prints an error message to the log and end the process.
 
 #### `File`
 
-**\[Optional\]** `<String>` Issue file path.
+**\[Optional\]** `<String>` Path of the issue file of the annotation.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -62,7 +62,7 @@ Prints an error message to the log and end the process.
 
 #### `Line`
 
-**\[Optional\]** `<UInt32>` Issue file line start.
+**\[Optional\]** `<UInt32>` Line start of the issue file of the annotation.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -84,7 +84,7 @@ Prints an error message to the log and end the process.
 
 #### `Title`
 
-**\[Optional\]** `<String>` Issue title.
+**\[Optional\]** `<String>` Title of the error message.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌

@@ -15,7 +15,7 @@ Prints an annotation message to the log.
 
 #### `Column`
 
-**\[Optional\]** `<UInt32>` Issue file column start.
+**\[Optional\]** `<UInt32>` Column start of the issue file of the annotation.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -29,7 +29,7 @@ Prints an annotation message to the log.
 
 #### `EndColumn`
 
-**\[Optional\]** `<UInt32>` Issue file column end.
+**\[Optional\]** `<UInt32>` Column end of the issue file of the annotation.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -41,7 +41,7 @@ Prints an annotation message to the log.
 
 #### `EndLine`
 
-**\[Optional\]** `<UInt32>` Issue file line end.
+**\[Optional\]** `<UInt32>` Line end of the issue file of the annotation.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -51,7 +51,7 @@ Prints an annotation message to the log.
 
 #### `File`
 
-**\[Optional\]** `<String>` Issue file path.
+**\[Optional\]** `<String>` Path of the issue file of the annotation.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -62,7 +62,7 @@ Prints an annotation message to the log.
 
 #### `Line`
 
-**\[Optional\]** `<UInt32>` Issue file line start.
+**\[Optional\]** `<UInt32>` Line start of the issue file of the annotation.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -73,10 +73,12 @@ Prints an annotation message to the log.
 
 #### `Message`
 
-`<String>` Message that need to log at annotation.
+`<String>` Message of the annotation.
 
 - **Position:** 1
-- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input:**
+  - **(>= v1.1.0)** True ✔
+  - **(< v1.1.0)** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
@@ -84,7 +86,7 @@ Prints an annotation message to the log.
 
 #### `Title`
 
-**\[Optional\]** `<String>` Issue title.
+**\[Optional\]** `<String>` Title of the annotation.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -95,7 +97,7 @@ Prints an annotation message to the log.
 
 #### `Type`
 
-[`<Enum:GitHubActionsAnnotationType>`](./api_enum_githubactionsannotationtype#GitHubActionsAnnotationType) Annotation type.
+[`<Enum:GitHubActionsAnnotationType>`](./api_enum_githubactionsannotationtype#GitHubActionsAnnotationType) Type of the annotation.
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌

@@ -17,7 +17,7 @@ Prints a warning message to the log.
 
 #### `Column`
 
-**\[Optional\]** `<UInt32>` Issue file column start.
+**\[Optional\]** `<UInt32>` Column start of the issue file of the annotation.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -31,7 +31,7 @@ Prints a warning message to the log.
 
 #### `EndColumn`
 
-**\[Optional\]** `<UInt32>` Issue file column end.
+**\[Optional\]** `<UInt32>` Column end of the issue file of the annotation.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -43,7 +43,7 @@ Prints a warning message to the log.
 
 #### `EndLine`
 
-**\[Optional\]** `<UInt32>` Issue file line end.
+**\[Optional\]** `<UInt32>` Line end of the issue file of the annotation.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -53,7 +53,7 @@ Prints a warning message to the log.
 
 #### `File`
 
-**\[Optional\]** `<String>` Issue file path.
+**\[Optional\]** `<String>` Path of the issue file of the annotation.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -64,7 +64,7 @@ Prints a warning message to the log.
 
 #### `Line`
 
-**\[Optional\]** `<UInt32>` Issue file line start.
+**\[Optional\]** `<UInt32>` Line start of the issue file of the annotation.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -78,7 +78,9 @@ Prints a warning message to the log.
 `<String>` Message that need to log at warning level.
 
 - **Position:** 0
-- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input:**
+  - **(>= v1.1.0)** True ✔
+  - **(< v1.1.0)** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
@@ -86,7 +88,7 @@ Prints a warning message to the log.
 
 #### `Title`
 
-**\[Optional\]** `<String>` Issue title.
+**\[Optional\]** `<String>` Title of the warning message.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌

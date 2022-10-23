@@ -100,7 +100,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
 
 #### `SegmentTimeout`
 
-**\[Optional\]** `<UInt16>` Maximum time for each segment download request of the cache, by minutes, in range 1\~360; This allows the segment download to get aborted and hence allow the job to proceed with a cache miss.
+**(>= v1.1.0) \[Optional\]** `<UInt16>` Maximum time for each segment download request of the cache, by minutes in range 1\~360; This allows the segment download to get aborted and hence allow the job to proceed with a cache miss.
 
 - **Parameter Set:**
   - LiteralPath
@@ -110,7 +110,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
 
 #### `Timeout`
 
-**\[Optional\]** `<UInt16>` Maximum time for each download request of the cache, by seconds (only for Azure SDK), in range 5\~900.
+**\[Optional\]** `<UInt16>` Maximum time for each download request of the cache (only for Azure SDK), by seconds in range 5\~900.
 
 - **Parameter Set:**
   - LiteralPath
