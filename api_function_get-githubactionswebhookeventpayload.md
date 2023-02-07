@@ -29,7 +29,7 @@ Get the complete webhook event payload.
 
 #### `Depth`
 
-> **❌ Removed:** This is officially removed, will throw error in the latest version.
+> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
 
 **(< v1.1.0) \[Optional\]** `<UInt16>` Set the maximum depth the JSON input is allowed to have.
 
@@ -43,7 +43,7 @@ Get the complete webhook event payload.
 
 #### `NoEnumerate`
 
-> **❌ Removed:** This is officially removed, will throw error in the latest version.
+> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
 
 **(< v1.1.0) \[Optional\]** `<Switch>` Specify that output is not enumerated; Setting this parameter causes arrays to be sent as a single object instead of sending every element separately, this guarantees that JSON can be round-tripped via Cmdlet `ConvertTo-Json`.
 

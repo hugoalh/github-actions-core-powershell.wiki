@@ -8,16 +8,25 @@
 ### Description
 
 ```ps1
-Test-GitHubActionsNodeJsEnvironment [-ReinstallDependencies] [-Retest]
+Test-GitHubActionsNodeJsEnvironment [-Retest]
 ```
 
 Test the current machine whether has compatible NodeJS and NPM environment, and has dependencies ready; Test result always cache for reuse.
 
 ### Parameter
 
+#### `Retest`
+
+**\[Optional\]** `<Switch>` Whether to redo this test by ignore the cached test result.
+
+- **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
+
 #### `ReinstallDependencies`
 
-**\[Optional\]** `<Switch>` Whether to force reinstall dependencies even though available.
+> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+
+**(<= v1.1.X) \[Optional\]** `<Switch>` Whether to force reinstall dependencies even though available.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -26,13 +35,6 @@ Test the current machine whether has compatible NodeJS and NPM environment, and 
   - `ReinstallDependency`
   - `ReinstallPackage`
   - `ReinstallPackages`
-
-#### `Retest`
-
-**\[Optional\]** `<Switch>` Whether to redo this test, ignore the cached test result.
-
-- **Position:** Named
-- **Accept Pipeline Input By Property Name:** False ❌
 
 ### Output
 

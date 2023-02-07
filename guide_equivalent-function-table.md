@@ -26,7 +26,6 @@
 | **`Get-State`** | `core.getState` |  | `STATE_{NAME}` |
 | **`Get-StepSummary`** |  |  | `GITHUB_STEP_SUMMARY` |
 | **`Get-WebhookEventPayload`** | `github.context.payload` |  |  |
-| **`Get-WorkflowRunUri`** |  |  |  |
 | **`Import-Artifact`** | `artifact.artifactClient.downloadArtifact` / `artifact.artifactClient.downloadAllArtifacts` |  |  |
 | **`Invoke-ToolCacheToolDownloader`** | `toolCache.downloadTool` |  |  |
 | **`Register-ToolCacheDirectory`** | `toolCache.cacheDir` |  |  |
@@ -39,10 +38,6 @@
 | **`Set-Output`** | `core.setOutput` | ~~`set-output`~~ | `GITHUB_OUTPUT` |
 | **`Set-State`** | `core.saveState` | ~~`save-state`~~ | `GITHUB_STATE` |
 | **`Set-StepSummary`** |  |  | `GITHUB_STEP_SUMMARY` |
-| **`Test-Environment`** |  |  |  |
-| **`Test-NodeJsEnvironment`** |  |  |  |
-| **`Write-Annotation`** |  |  |  |
-| **`Write-Command`** |  |  |  |
 | **`Write-Debug`** | `core.debug` | `debug` |  |
 | **`Write-Error`** | `core.error` | `error` |  |
 | **`Write-Fail`** | `core.setFailed` | `error` |  |

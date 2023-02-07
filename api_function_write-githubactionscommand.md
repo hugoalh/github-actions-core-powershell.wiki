@@ -11,7 +11,7 @@ Write-GitHubActionsCommand [-Command] <String> [[-Value] <String>] [[-Parameter]
 
 Write command to communicate with the runner machine.
 
-> **💡 Hint:** This function will be useful when GitHub Actions has new commands but this module has not include yet.
+> **🅰️ Advanced:** This function is suitable for advanced users, useful when GitHub Actions has new commands but this module has not include yet.
 
 ### Parameter
 
@@ -24,18 +24,6 @@ Write command to communicate with the runner machine.
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 
-#### `Value`
-
-**\[Optional\]** `<String>` Value of the command.
-
-- **Position:** Named
-- **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
-- **Accept Wildcard Characters:** False ❌
-- **Alias:**
-  - `Content`
-  - `Message`
-
 #### `Parameter`
 
 **\[Optional\]** `<Hashtable>` Parameters of the command.
@@ -47,6 +35,18 @@ Write command to communicate with the runner machine.
   - `Parameters`
   - `Properties`
   - `Property`
+
+#### `Value`
+
+**\[Optional\]** `<String>` Value of the command.
+
+- **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Wildcard Characters:** False ❌
+- **Alias:**
+  - `Content`
+  - `Message`
 
 ### Output
 

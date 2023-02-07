@@ -1,7 +1,9 @@
 ## `GitHubActionsFileCommandTypes`
 
+> **❌ Removed:** This is officially removed, will throw error in the latest version.
+
 - **Type:** Enum Flag
-- **In Version:** >= v1.1.0
+- **In Version:** v1.1.X
 
 ### Description
 

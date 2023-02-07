@@ -14,7 +14,7 @@
 #### Enum Flag
 
 - [`GitHubActionsEnvironmentVariableScopes`](./api_enumflag_githubactionsenvironmentvariablescopes#GitHubActionsEnvironmentVariableScopes)
-- [`GitHubActionsFileCommandTypes`](./api_enumflag_githubactionsfilecommandtypes#GitHubActionsFileCommandTypes)
+- [`GitHubActionsFileCommandTypes` ❌](./api_enumflag_githubactionsfilecommandtypes#GitHubActionsFileCommandTypes)
 
 #### Function
 
@@ -27,7 +27,6 @@
 - [`Add-GitHubActionsStepSummaryLink`](./api_function_add-githubactionsstepsummarylink#Add-GitHubActionsStepSummaryLink)
 - [`Add-GitHubActionsStepSummarySubscriptText`](./api_function_add-githubactionsstepsummarysubscripttext#Add-GitHubActionsStepSummarySubscriptText)
 - [`Add-GitHubActionsStepSummarySuperscriptText`](./api_function_add-githubactionsstepsummarysuperscripttext#Add-GitHubActionsStepSummarySuperscriptText)
-- [`Clear-GitHubActionsFileCommand`](./api_function_clear-githubactionsfilecommand#Clear-GitHubActionsFileCommand)
 - [`Disable-GitHubActionsEchoingCommands`](./api_function_disable-githubactionsechoingcommands#Disable-GitHubActionsEchoingCommands)
 - [`Disable-GitHubActionsProcessingCommands`](./api_function_disable-githubactionsprocessingcommands#Disable-GitHubActionsProcessingCommands)
 - [`Enable-GitHubActionsEchoingCommands`](./api_function_enable-githubactionsechoingcommands#Enable-GitHubActionsEchoingCommands)
@@ -63,9 +62,11 @@
 - [`Write-GitHubActionsDebug`](./api_function_write-githubactionsdebug#Write-GitHubActionsDebug)
 - [`Write-GitHubActionsError`](./api_function_write-githubactionserror#Write-GitHubActionsError)
 - [`Write-GitHubActionsFail`](./api_function_write-githubactionsfail#Write-GitHubActionsFail)
+- [`Write-GitHubActionsFileCommand`](./api_function_write-githubactionsfilecommand#Write-GitHubActionsFileCommand)
 - [`Write-GitHubActionsNotice`](./api_function_write-githubactionsnotice#Write-GitHubActionsNotice)
 - [`Write-GitHubActionsRaw`](./api_function_write-githubactionsraw#Write-GitHubActionsRaw)
 - [`Write-GitHubActionsWarning`](./api_function_write-githubactionswarning#Write-GitHubActionsWarning)
+- [`Clear-GitHubActionsFileCommand` 👎](./api_function_clear-githubactionsfilecommand#Clear-GitHubActionsFileCommand)
 
 #### Function Alias
 
