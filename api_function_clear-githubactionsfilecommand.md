@@ -19,7 +19,7 @@ Clear the file commands.
 
 #### `Type`
 
-[`<EnumFlag:GitHubActionsFileCommandTypes>`](./api_enumflag_githubactionsfilecommandtypes#GitHubActionsFileCommandTypes) Types of the file commands.
+[`<EnumFlag:GitHubActionsFileCommandTypes>`](./api_enumflag_githubactionsfilecommandtypes) Types of the file commands.
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌

@@ -39,7 +39,7 @@ Add PATH to the current step and/or all of the subsequent steps in the current j
 
 #### `Scope`
 
-**\[Optional\]** [`<EnumFlag:GitHubActionsEnvironmentVariableScopes>`](./api_enumflag_githubactionsenvironmentvariablescopes#GitHubActionsEnvironmentVariableScopes) Scope of the PATHs.
+**\[Optional\]** [`<EnumFlag:GitHubActionsEnvironmentVariableScopes>`](./api_enumflag_githubactionsenvironmentvariablescopes) Scope of the PATHs.
 
 - **Default Value:**
   ```ps1

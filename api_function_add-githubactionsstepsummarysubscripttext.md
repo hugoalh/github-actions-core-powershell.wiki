@@ -2,12 +2,12 @@
 
 > **⚠ Important:** Do not confused with functions:
 >
-> - [`Add-GitHubActionsStepSummary`](./api_function_add-githubactionsstepsummary#Add-GitHubActionsStepSummary)
-> - [`Add-GitHubActionsStepSummaryHeader`](./api_function_add-githubactionsstepsummaryheader#Add-GitHubActionsStepSummaryHeader)
-> - [`Add-GitHubActionsStepSummaryImage`](./api_function_add-githubactionsstepsummaryimage#Add-GitHubActionsStepSummaryImage)
-> - [`Add-GitHubActionsStepSummaryLink`](./api_function_add-githubactionsstepsummarylink#Add-GitHubActionsStepSummaryLink)
-> - [`Add-GitHubActionsStepSummarySuperscriptText`](./api_function_add-githubactionsstepsummarysuperscripttext#Add-GitHubActionsStepSummarySuperscriptText)
-> - [`Set-GitHubActionsStepSummary`](./api_function_set-githubactionsstepsummary#Set-GitHubActionsStepSummary)
+> - [`Add-GitHubActionsStepSummary`](./api_function_add-githubactionsstepsummary)
+> - [`Add-GitHubActionsStepSummaryHeader`](./api_function_add-githubactionsstepsummaryheader)
+> - [`Add-GitHubActionsStepSummaryImage`](./api_function_add-githubactionsstepsummaryimage)
+> - [`Add-GitHubActionsStepSummaryLink`](./api_function_add-githubactionsstepsummarylink)
+> - [`Add-GitHubActionsStepSummarySuperscriptText`](./api_function_add-githubactionsstepsummarysuperscripttext)
+> - [`Set-GitHubActionsStepSummary`](./api_function_set-githubactionsstepsummary)
 
 - **Type:** Function
 - **In Version:** >= v0.5.0

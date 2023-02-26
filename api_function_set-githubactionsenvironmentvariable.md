@@ -57,7 +57,7 @@ Set environment variable to the current step and/or all of the subsequent steps 
 
 #### `Scope`
 
-**\[Optional\]** [`<EnumFlag:GitHubActionsEnvironmentVariableScopes>`](./api_enumflag_githubactionsenvironmentvariablescopes#GitHubActionsEnvironmentVariableScopes) Scope of the environment variable(s).
+**\[Optional\]** [`<EnumFlag:GitHubActionsEnvironmentVariableScopes>`](./api_enumflag_githubactionsenvironmentvariablescopes) Scope of the environment variable(s).
 
 - **Default Value:**
   ```ps1

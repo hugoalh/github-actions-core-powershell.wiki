@@ -97,7 +97,7 @@ Prints an annotation message to the log.
 
 #### `Type`
 
-[`<Enum:GitHubActionsAnnotationType>`](./api_enum_githubactionsannotationtype#GitHubActionsAnnotationType) Type of the annotation.
+[`<Enum:GitHubActionsAnnotationType>`](./api_enum_githubactionsannotationtype) Type of the annotation.
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
