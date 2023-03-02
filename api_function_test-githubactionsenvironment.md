@@ -1,6 +1,6 @@
 ## `Test-GitHubActionsEnvironment`
 
-> **⚠ Important:** Do not confused with function [`Test-GitHubActionsNodeJsEnvironment`](./api_function_test-githubactionsnodejsenvironment)!
+> **⚠ Important:** Do not confused with function [`Test-GitHubActionsNodeJsEnvironment`](./api_function_testgithubactionsnodejsenvironment)!
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
