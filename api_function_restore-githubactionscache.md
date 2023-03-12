@@ -11,10 +11,10 @@
 
 ```ps1
 # Parameter Set: LiteralPath
-Restore-GitHubActionsCache [-Key] <String[]> -LiteralPath <String[]> [-NotUseAzureSdk] [-DownloadConcurrency <Byte>] [-Timeout <UInt16>] [-SegmentTimeout <UInt16>]
+Restore-GitHubActionsCache [-Key] <String[]> -LiteralPath <String[]> [-NotUseAzureSdk] [-DownloadConcurrency <Byte>] [-Timeout <UInt16>] [-SegmentTimeout <UInt16>] [-LookUp]
 
 # Parameter Set: Path (Default)
-Restore-GitHubActionsCache [-Key] <String[]> [-Path] <String[]> [-NotUseAzureSdk] [-DownloadConcurrency <Byte>] [-Timeout <UInt16>] [-SegmentTimeout <UInt16>]
+Restore-GitHubActionsCache [-Key] <String[]> [-Path] <String[]> [-NotUseAzureSdk] [-DownloadConcurrency <Byte>] [-Timeout <UInt16>] [-SegmentTimeout <UInt16>] [-LookUp]
 ```
 
 Restore cache that shared the data from the past jobs in the same workflow.
@@ -69,6 +69,16 @@ Restore cache that shared the data from the past jobs in the same workflow.
   - `PSPaths`
 
 > **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
+
+#### `LookUp`
+
+**(>= v1.2.3) \[Optional\]** `<Switch>` Weather to skip downloading the cache entry, and only check if a matching cache entry exists and return the cache key if it does.
+
+- **Parameter Set:**
+  - LiteralPath
+  - Path
+- **Position:** Named
+- **Accept Pipeline Input By Property Name:** True ✔
 
 #### `NotUseAzureSdk`
 

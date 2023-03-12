@@ -1,5 +1,7 @@
 ## `Get-GitHubActionsOpenIdConnectToken`
 
+> **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
+
 - **Type:** Function
 - **In Version:** >= v0.4.0
 - **Alias:**
@@ -8,7 +10,7 @@
 ### Description
 
 ```ps1
-Get-GitHubActionsOpenIdConnectToken [[-Audience] <String>] [-UseNodeJsWrapper]
+Get-GitHubActionsOpenIdConnectToken [[-Audience] <String>]
 ```
 
 Interact with the GitHub OpenID Connect (OIDC) provider and get a JSON Web Token (JWT) ID token which would help to get access token from third party cloud providers.
@@ -26,7 +28,9 @@ Interact with the GitHub OpenID Connect (OIDC) provider and get a JSON Web Token
 
 #### `UseNodeJsWrapper`
 
-**\[Optional\]** `<Switch>` Whether to use NodeJS wrapper edition instead of PowerShell edition.
+> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+
+**(< v1.3.0) \[Optional\]** `<Switch>` Whether to use NodeJS wrapper edition instead of PowerShell edition.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** True ✔
