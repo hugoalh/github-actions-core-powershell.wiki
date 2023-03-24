@@ -78,9 +78,7 @@ Prints a notice message to the log.
 `<String>` Message that need to log at notice level.
 
 - **Position:** 0
-- **Accept Pipeline Input:**
-  - **(>= v1.1.0)** True ✔
-  - **(< v1.1.0)** False ❌
+- **Accept Pipeline Input:** True ✔
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**

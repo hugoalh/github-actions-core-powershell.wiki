@@ -18,9 +18,7 @@ Add PATH to the current step and/or all of the subsequent steps in the current j
 **\[Optional\]** `<Switch>` Whether to not check the paths are valid.
 
 - **Position:** Named
-- **Accept Pipeline Input By Property Name:**
-  - **(>= v1.1.0)** True ✔
-  - **(< v1.1.0)** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Alias:**
   - `NoValidate`
   - `SkipValidate`
@@ -47,12 +45,10 @@ Add PATH to the current step and/or all of the subsequent steps in the current j
   ```
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:**
-  - **(>= v1.1.0)** True ✔
-  - **(< v1.1.0)** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
-  - **(>= v1.1.0)** `Scopes`
+  - `Scopes`
 
 ### Output
 

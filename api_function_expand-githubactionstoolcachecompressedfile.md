@@ -69,18 +69,10 @@ Most `.7z` archives do not have this problem, if `.7z` archive contains very lon
 
 - **Accept Value:**
   - `7z`
-  - **(< v1.1.0)** `Auto`
-  - **(< v1.1.0)** `Automatic`
-  - **(< v1.1.0)** `Automatically`
   - `Tar`
   - `Xar`
   - `Zip`
-- **Default Value:**
-  - **(>= v1.1.0)** *N/A*
-  - **(< v1.1.0)**
-    ```ps1
-    'Automatically'
-    ```
+- **Default Value:** *N/A*
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔

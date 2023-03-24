@@ -43,7 +43,7 @@ Get input.
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 - **Alias:**
-  - **(>= v1.1.0)** `AssumeEmptyStringAsNull`
+  - `AssumeEmptyStringAsNull`
 
 #### `Mandatory`
 

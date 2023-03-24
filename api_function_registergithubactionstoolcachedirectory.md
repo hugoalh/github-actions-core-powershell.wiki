@@ -57,7 +57,7 @@ Register a tool directory to cache and install in the tool cache.
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
-  - **(>= v1.1.0)** `V`
+  - `V`
   - `Ver`
 
 ### Output

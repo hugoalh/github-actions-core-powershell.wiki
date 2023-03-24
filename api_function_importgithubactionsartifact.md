@@ -54,7 +54,7 @@ Import artifact that shared the data from the past jobs in the same workflow.
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Dest`
-  - **(>= v1.1.0)** `Path`
+  - `Path`
   - `Target`
 
 #### `Name`

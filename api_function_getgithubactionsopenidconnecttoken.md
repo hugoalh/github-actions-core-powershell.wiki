@@ -30,7 +30,7 @@ Interact with the GitHub OpenID Connect (OIDC) provider and get a JSON Web Token
 
 > **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
 
-**(< v1.3.0) \[Optional\]** `<Switch>` Whether to use NodeJS wrapper edition instead of PowerShell edition.
+**(< v1.3.0, v1.3.2) \[Optional\]** `<Switch>` Whether to use NodeJS wrapper edition instead of PowerShell edition.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** True ✔

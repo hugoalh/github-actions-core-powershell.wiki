@@ -8,7 +8,7 @@
 ### Description
 
 ```ps1
-Test-GitHubActionsEnvironment [-Artifact] [-Cache] [-OpenIdConnect] [-StepSummary] [-ToolCache] [-Mandatory] [-MandatoryMessage <String>]
+Test-GitHubActionsEnvironment [-Artifact] [-Cache] [-OpenIdConnect] [-ToolCache] [-Mandatory] [-MandatoryMessage <String>]
 ```
 
 Test the current process whether is executing inside the GitHub Actions environment.
@@ -31,7 +31,10 @@ Test the current process whether is executing inside the GitHub Actions environm
 
 #### `Mandatory`
 
-**\[Optional\]** `<Switch>` Whether the requirement is mandatory; If mandatory but not fulfill, will throw an error.
+- **(>= v1.4.0) \[Optional\]** `<Switch>` Whether the requirement is mandatory; If mandatory but not fulfill, will throw an PowerShell error annotation.
+- **(< v1.4.0) \[Optional\]** `<Switch>` Whether the requirement is mandatory; If mandatory but not fulfill, will throw an GitHub Actions fail annotation.
+
+•
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -64,13 +67,6 @@ Test the current process whether is executing inside the GitHub Actions environm
 - **Alias:**
   - `Oidc`
 
-#### `StepSummary`
-
-**\[Optional\]** `<Switch>` Also test whether has step summary resources.
-
-- **Position:** Named
-- **Accept Pipeline Input By Property Name:** False ❌
-
 #### `ToolCache`
 
 **\[Optional\]** `<Switch>` Also test whether has tool cache resources.
@@ -78,9 +74,16 @@ Test the current process whether is executing inside the GitHub Actions environm
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
+#### `StepSummary`
+
+> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+
+**(< v1.4.0) \[Optional\]** `<Switch>` Also test whether has step summary resources.
+
+- **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
+
 ### Output
 
-- **(>= v1.1.0)**
-  - `<Boolean>` Test result when the requirement is not mandatory.
-  - `<Void>` Nothing when the requirement is mandatory.
-- **(< v1.1.0)** `<Boolean>` Test result.
+- `<Boolean>` Test result when the requirement is not mandatory.
+- `<Void>` Nothing when the requirement is mandatory.

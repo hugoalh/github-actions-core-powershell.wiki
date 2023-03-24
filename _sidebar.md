@@ -14,7 +14,6 @@
 #### Enum Flag
 
 - [`GitHubActionsEnvironmentVariableScopes`](./api_enumflag_githubactionsenvironmentvariablescopes)
-- [`GitHubActionsFileCommandTypes` ❌](./api_enumflag_githubactionsfilecommandtypes)
 
 #### Function
 
@@ -58,15 +57,14 @@
 - [`Test-GitHubActionsEnvironment`](./api_function_testgithubactionsenvironment)
 - [`Test-GitHubActionsNodeJsEnvironment`](./api_function_testgithubactionsnodejsenvironment)
 - [`Write-GitHubActionsAnnotation`](./api_function_writegithubactionsannotation)
-- [`Write-GitHubActionsCommand`](./api_function_writegithubactionscommand)
 - [`Write-GitHubActionsDebug`](./api_function_writegithubactionsdebug)
 - [`Write-GitHubActionsError`](./api_function_writegithubactionserror)
 - [`Write-GitHubActionsFail`](./api_function_writegithubactionsfail)
 - [`Write-GitHubActionsFileCommand`](./api_function_writegithubactionsfilecommand)
+- [`Write-GitHubActionsStdOutCommand`](./api_function_writegithubactionsstdoutcommand)
 - [`Write-GitHubActionsNotice`](./api_function_writegithubactionsnotice)
 - [`Write-GitHubActionsRaw`](./api_function_writegithubactionsraw)
 - [`Write-GitHubActionsWarning`](./api_function_writegithubactionswarning)
-- [`Clear-GitHubActionsFileCommand` 👎](./api_function_cleargithubactionsfilecommand)
 
 #### Function Alias
 
@@ -156,5 +154,6 @@
 - [`Stop-GitHubActionsProcessCommands`](./api_function_disablegithubactionsprocessingcommands)
 - [`Stop-GitHubActionsProcessingCommand`](./api_function_disablegithubactionsprocessingcommands)
 - [`Stop-GitHubActionsProcessingCommands`](./api_function_disablegithubactionsprocessingcommands)
+- [`Write-GitHubActionsCommand`](./api_function_writegithubactionsstdoutcommand)
 - [`Write-GitHubActionsNote`](./api_function_writegithubactionsnotice)
 - [`Write-GitHubActionsWarn`](./api_function_writegithubactionswarning)

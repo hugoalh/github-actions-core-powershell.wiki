@@ -31,12 +31,9 @@ Disable processing any commands, to allow log anything without accidentally exec
 
 #### `EndToken`
 
-**\[Optional\]** `<String>` An end token for re-enable processing commands., must be in single line string, more than or equal to 4 characters, not match any GitHub Actions commands, and unique.
+**\[Optional\]** `<String>` An end token for re-enable processing commands, must be in single line string, more than or equal to 4 characters, not match any GitHub Actions commands, and unique.
 
-- **Default Value:**
-  ```ps1
-  '012..xyz'# Random 64 characters with pool 0~9 and a~z
-  ```
+- **Default Value:** *A random token.*
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌

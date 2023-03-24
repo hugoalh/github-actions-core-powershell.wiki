@@ -72,7 +72,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
 
 #### `LookUp`
 
-**(>= v1.2.3) \[Optional\]** `<Switch>` Weather to skip downloading the cache entry, and only check if a matching cache entry exists and return the cache key if it does.
+**\[Optional\]** `<Switch>` Weather to skip downloading the cache entry, and only check if a matching cache entry exists and return the cache key if it does.
 
 - **Parameter Set:**
   - LiteralPath
@@ -110,10 +110,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
 
 #### `SegmentTimeout`
 
-- **(>= v1.2.3) \[Optional\]** `<UInt16>` Maximum time for each segment download request of the cache, by seconds in range 5\~7200; This allows the segment download to get aborted and hence allow the job to proceed with a cache miss.
-- **(v1.1.0 \~ v1.2.2) \[Optional\]** `<UInt16>` Maximum time for each segment download request of the cache, by minutes in range 1\~360; This allows the segment download to get aborted and hence allow the job to proceed with a cache miss.
-
-•
+**\[Optional\]** `<UInt16>` Maximum time for each segment download request of the cache, by seconds in range 5\~7200; This allows the segment download to get aborted and hence allow the job to proceed with a cache miss.
 
 - **Parameter Set:**
   - LiteralPath
@@ -123,10 +120,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
 
 #### `Timeout`
 
-- **(>= v1.2.3) \[Optional\]** `<UInt16>` Maximum time for each download request of the cache (only for Azure SDK), by seconds in range 5\~7200.
-- **(<= v1.2.2) \[Optional\]** `<UInt16>` Maximum time for each download request of the cache (only for Azure SDK), by seconds in range 5\~900.
-
-•
+**\[Optional\]** `<UInt16>` Maximum time for each download request of the cache (only for Azure SDK), by seconds in range 5\~7200.
 
 - **Parameter Set:**
   - LiteralPath

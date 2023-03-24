@@ -6,7 +6,7 @@
 ### Description
 
 ```ps1
-Write-GitHubActionsFileCommand [-LiteralPath] <String> [-Name] <String> [-Value] <String>
+Write-GitHubActionsFileCommand [-FileCommand] <String> [-Name] <String> [-Value] <String>
 ```
 
 Write file command to communicate with the runner machine.
@@ -15,14 +15,16 @@ Write file command to communicate with the runner machine.
 
 ### Parameter
 
-#### `LiteralPath`
+#### `FileCommand`
 
-`<String>` Literal path of the file command.
+**(>= v1.4.0)** `<String>` File command. (LEGACY: Literal path of the file command.)
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
+- **Alias:**
+  - **(>= v1.2.0)** `LiteralPath` (LEGACY)
 
 #### `Name`
 

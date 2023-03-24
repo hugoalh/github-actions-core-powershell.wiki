@@ -34,12 +34,10 @@ Make a secret get masked from the log.
 **\[Optional\]** `<Switch>` Whether to split a secret into chunks to well make a secret get masked from the log.
 
 - **Position:** Named
-- **Accept Pipeline Input By Property Name:**
-  - **(>= v1.1.0)** True ✔
-  - **(< v1.1.0)** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Alias:**
-  - **(>= v1.1.0)** `Advance`
-  - **(>= v1.1.0)** `Advanced`
+  - `Advance`
+  - `Advanced`
   - `Chunk`
   - `Chunks`
   - `WithChunk`

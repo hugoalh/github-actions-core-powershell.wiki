@@ -32,9 +32,7 @@ Print anything to the log without accidentally execute any commands.
 
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
-- **Accept Pipeline Input By Property Name:**
-  - **(>= v1.1.0)** True ✔
-  - **(< v1.1.0)** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Alias:**
   - `Content`
   - `Input`

@@ -76,9 +76,7 @@ Prints an annotation message to the log.
 `<String>` Message of the annotation.
 
 - **Position:** 1
-- **Accept Pipeline Input:**
-  - **(>= v1.1.0)** True ✔
-  - **(< v1.1.0)** False ❌
+- **Accept Pipeline Input:** True ✔
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**

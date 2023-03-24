@@ -49,9 +49,7 @@ Set environment variable to the current step and/or all of the subsequent steps 
 **\[Optional\]** `<Switch>` Whether to not format names of the environment variable to the upper case.
 
 - **Position:** Named
-- **Accept Pipeline Input By Property Name:**
-  - **(>= v1.1.0)** True ✔
-  - **(< v1.1.0)** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Alias:**
   - `NoToUpperCase`
 
@@ -65,12 +63,10 @@ Set environment variable to the current step and/or all of the subsequent steps 
   ```
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:**
-  - **(>= v1.1.0)** True ✔
-  - **(< v1.1.0)** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
-  - **(>= v1.1.0)** `Scopes`
+  - `Scopes`
 
 #### `Value`
 

@@ -57,7 +57,7 @@ Download a tool from URI and stream it into a file.
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
-  - **(>= v1.1.0)** `Source`
+  - `Source`
   - `Url`
 
 ### Output
