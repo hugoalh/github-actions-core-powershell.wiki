@@ -1,11 +1,8 @@
-## Getting Started
-
-### Install
+## Target
 
 - **(>= v1.4.0)** GitHub Actions Runner >= v2.303.0
   - PowerShell >= v7.2.0
   - NodeJS >= v14.15.0 (only for NodeJS wrapper API)
-  - NPM >= v6.14.8 (only for NodeJS wrapper API) **\***
 - **(< v1.4.0)** GitHub Actions Runner
   - PowerShell >= v7.2.0
   - NodeJS >= v14.15.0 (only for NodeJS wrapper API)
@@ -16,8 +13,6 @@
 ```ps1
 Install-Module -Name 'hugoalh.GitHubActionsToolkit' -AcceptLicense
 ```
-
-### Use
 
 ```ps1
 <# Either #>
