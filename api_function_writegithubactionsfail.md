@@ -6,7 +6,7 @@
 ### Description
 
 ```ps1
-Write-GitHubActionsFail [-Message] <String> [-File <String>] [-Line <UInt32>] [-Column <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>]
+Write-GitHubActionsFail [-Message] <String> [-File <String>] [-Line <UInt32>] [-Column <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>] [-Finally <ScriptBlock>] [-ExitCode <Int32>]
 ```
 
 Prints an error message to the log and end the process.
@@ -49,6 +49,14 @@ Prints an error message to the log and end the process.
 - **Alias:**
   - `LineEnd`
 
+#### `ExitCode`
+
+**(>= v1.5.0) \[Optional\]** `<Int32>` Exit code of the process.
+
+- **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** False ❌
+
 #### `File`
 
 **\[Optional\]** `<String>` Path of the issue file of the annotation.
@@ -59,6 +67,15 @@ Prints an error message to the log and end the process.
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Path`
+
+#### `Finally`
+
+**(>= v1.5.0) \[Optional\]** `<ScriptBlock>` A script that execute before end the process, use to free any resources that are no longer needed.
+
+- **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** False ❌
+- **Accept Wildcard Characters:** False ❌
 
 #### `Line`
 
