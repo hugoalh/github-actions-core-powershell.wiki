@@ -75,7 +75,6 @@ Prints an error message to the log and end the process.
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
-- **Accept Wildcard Characters:** False ❌
 
 #### `Line`
 
