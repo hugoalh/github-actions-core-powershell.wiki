@@ -4,7 +4,7 @@ Welcome to the official documentation for GitHub Actions Toolkit (PowerShell)!
 
 GitHub Actions Toolkit (PowerShell) is a PowerShell module to provide a better and easier way for GitHub Actions to communicate with the runner machine, and the toolkit for developing GitHub Actions in PowerShell.
 
-> **⚠ Important:** This documentation is v1.3.2 based.
+> **⚠ Important:** This documentation is v1.4.0 based.
 
 | **Legend** | **Description** |
 |:-:|:--|

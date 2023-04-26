@@ -31,10 +31,7 @@ Test the current process whether is executing inside the GitHub Actions environm
 
 #### `Mandatory`
 
-- **(>= v1.4.0) \[Optional\]** `<Switch>` Whether the requirement is mandatory; If mandatory but not fulfill, will throw an PowerShell error annotation.
-- **(< v1.4.0) \[Optional\]** `<Switch>` Whether the requirement is mandatory; If mandatory but not fulfill, will throw an GitHub Actions fail annotation.
-
-•
+**\[Optional\]** `<Switch>` Whether the requirement is mandatory; If mandatory but not fulfill, will throw an error (PowerShell error).
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
