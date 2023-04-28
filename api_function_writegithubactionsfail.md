@@ -6,7 +6,7 @@
 ### Description
 
 ```ps1
-Write-GitHubActionsFail [-Message] <String> [-File <String>] [-Line <UInt32>] [-Column <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>] [-Finally <ScriptBlock>] [-ExitCode <Int32>]
+Write-GitHubActionsFail [-Message] <String> [-File <String>] [-Line <UInt32>] [-Column <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>] [-Finally <ScriptBlock>] [-ExitCode <Byte>]
 ```
 
 Prints an error message to the log and end the process.
@@ -51,8 +51,12 @@ Prints an error message to the log and end the process.
 
 #### `ExitCode`
 
-**(>= v1.5.0) \[Optional\]** `<Int32>` Exit code of the process.
+**(>= v1.5.0) \[Optional\]** `<Byte>` Exit code of the process.
 
+- **Default Value:**
+  ```ps1
+  1
+  ```
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌

@@ -72,7 +72,6 @@ Most `.7z` archives do not have this problem, if `.7z` archive contains very lon
   - `Tar`
   - `Xar`
   - `Zip`
-- **Default Value:** *N/A*
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔
