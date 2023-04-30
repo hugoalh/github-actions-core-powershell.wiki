@@ -1,4 +1,4 @@
-## `Disable-GitHubActionsEchoingCommands`
+# `Disable-GitHubActionsEchoingCommands`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
@@ -19,7 +19,7 @@
   - `Stop-GitHubActionsEchoingCommand`
   - `Stop-GitHubActionsEchoingCommands`
 
-### Description
+## Description
 
 ```ps1
 Disable-GitHubActionsEchoingCommands
@@ -27,10 +27,10 @@ Disable-GitHubActionsEchoingCommands
 
 Disable echoing most of the commands, the log will not show the command itself; Environment variable `ACTIONS_STEP_DEBUG` will ignore this setting; When processing a command, it will still echo if there has any issues.
 
-### Parameter
+## Parameter
 
 *N/A*
 
-### Output
+## Output
 
 `<Void>`

@@ -1,11 +1,11 @@
-## `Test-GitHubActionsEnvironment`
+# `Test-GitHubActionsEnvironment`
 
 > **⚠ Important:** Do not confused with function [`Test-GitHubActionsNodeJsEnvironment`](./api_function_testgithubactionsnodejsenvironment)!
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-### Description
+## Description
 
 ```ps1
 Test-GitHubActionsEnvironment [-Artifact] [-Cache] [-OpenIdConnect] [-ToolCache] [-Mandatory] [-MandatoryMessage <String>]
@@ -13,23 +13,23 @@ Test-GitHubActionsEnvironment [-Artifact] [-Cache] [-OpenIdConnect] [-ToolCache]
 
 Test the current process whether is executing inside the GitHub Actions environment.
 
-### Parameter
+## Parameter
 
-#### `Artifact`
+### `Artifact`
 
 **\[Optional\]** `<Switch>` Also test whether has artifact resources.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-#### `Cache`
+### `Cache`
 
 **\[Optional\]** `<Switch>` Also test whether has cache resources.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-#### `Mandatory`
+### `Mandatory`
 
 **\[Optional\]** `<Switch>` Whether the requirement is mandatory; If mandatory but not fulfill, will throw an error (PowerShell error).
 
@@ -39,7 +39,7 @@ Test the current process whether is executing inside the GitHub Actions environm
   - `Require`
   - `Required`
 
-#### `MandatoryMessage`
+### `MandatoryMessage`
 
 **\[Optional\]** `<String>` Message when the requirement is mandatory but not fulfill.
 
@@ -55,7 +55,7 @@ Test the current process whether is executing inside the GitHub Actions environm
   - `RequiredMessage`
   - `RequireMessage`
 
-#### `OpenIdConnect`
+### `OpenIdConnect`
 
 **\[Optional\]** `<Switch>` Also test whether has OpenID Connect (OIDC) resources.
 
@@ -64,14 +64,14 @@ Test the current process whether is executing inside the GitHub Actions environm
 - **Alias:**
   - `Oidc`
 
-#### `ToolCache`
+### `ToolCache`
 
 **\[Optional\]** `<Switch>` Also test whether has tool cache resources.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-#### `StepSummary`
+### `StepSummary`
 
 > **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
 
@@ -80,7 +80,7 @@ Test the current process whether is executing inside the GitHub Actions environm
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-### Output
+## Output
 
 - `<Boolean>` Test result when the requirement is not mandatory.
 - `<Void>` Nothing when the requirement is mandatory.

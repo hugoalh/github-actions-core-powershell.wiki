@@ -1,4 +1,4 @@
-## `Restore-GitHubActionsCache`
+# `Restore-GitHubActionsCache`
 
 > **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
 
@@ -7,7 +7,7 @@
 - **Alias:**
   - `Import-GitHubActionsCache`
 
-### Description
+## Description
 
 ```ps1
 # Parameter Set: LiteralPath
@@ -19,9 +19,9 @@ Restore-GitHubActionsCache [-Key] <String[]> [-Path] <String[]> [-NotUseAzureSdk
 
 Restore cache that shared the data from the past jobs in the same workflow.
 
-### Parameter
+## Parameter
 
-#### `DownloadConcurrency`
+### `DownloadConcurrency`
 
 **\[Optional\]** `<Byte>` Number of parallel downloads of the cache (only for Azure SDK), in range 1\~16.
 
@@ -35,7 +35,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
 - **Alias:**
   - `Concurrency`
 
-#### `Key`
+### `Key`
 
 `<String[]>` Keys of the cache.
 
@@ -51,7 +51,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
   - `Name`
   - `Names`
 
-#### `LiteralPath`
+### `LiteralPath`
 
 `<String[]>` Literal paths of the cache.
 
@@ -70,7 +70,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
 
 > **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
 
-#### `LookUp`
+### `LookUp`
 
 **\[Optional\]** `<Switch>` Weather to skip downloading the cache entry, and only check if a matching cache entry exists and return the cache key if it does.
 
@@ -80,7 +80,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** True ✔
 
-#### `NotUseAzureSdk`
+### `NotUseAzureSdk`
 
 **\[Optional\]** `<Switch>` Whether to not use Azure Blob SDK to download the cache that stored on the Azure Blob Storage, this maybe affect the reliability and performance.
 
@@ -92,7 +92,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
 - **Alias:**
   - `NoAzureSdk`
 
-#### `Path`
+### `Path`
 
 `<String[]>` Paths of the cache.
 
@@ -108,7 +108,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
 
 > **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
 
-#### `SegmentTimeout`
+### `SegmentTimeout`
 
 **\[Optional\]** `<UInt16>` Maximum time for each segment download request of the cache, by seconds in range 5\~7200; This allows the segment download to get aborted and hence allow the job to proceed with a cache miss.
 
@@ -118,7 +118,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** True ✔
 
-#### `Timeout`
+### `Timeout`
 
 **\[Optional\]** `<UInt16>` Maximum time for each download request of the cache (only for Azure SDK), by seconds in range 5\~7200.
 
@@ -128,6 +128,6 @@ Restore cache that shared the data from the past jobs in the same workflow.
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** True ✔
 
-### Output
+## Output
 
 `<String>` The key of the cache hit.

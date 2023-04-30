@@ -1,11 +1,11 @@
-## `Invoke-GitHubActionsToolCacheToolDownloader`
+# `Invoke-GitHubActionsToolCacheToolDownloader`
 
 > **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
 
 - **Type:** Function
 - **In Version:** >= v0.5.0
 
-### Description
+## Description
 
 ```ps1
 Invoke-ToolCacheToolDownloader [-Uri] <Uri> [-Destination <String>] [-Authorization <String>] [-Header <Hashtable>]
@@ -13,9 +13,9 @@ Invoke-ToolCacheToolDownloader [-Uri] <Uri> [-Destination <String>] [-Authorizat
 
 Download a tool from URI and stream it into a file.
 
-### Parameter
+## Parameter
 
-#### `Authorization`
+### `Authorization`
 
 **\[Optional\]** `<String>` Authorization of the URI request.
 
@@ -26,7 +26,7 @@ Download a tool from URI and stream it into a file.
 - **Alias:**
   - `Auth`
 
-#### `Destination`
+### `Destination`
 
 **\[Optional\]** `<String>` Path for the tool destination.
 
@@ -37,7 +37,7 @@ Download a tool from URI and stream it into a file.
 - **Alias:**
   - `Target`
 
-#### `Header`
+### `Header`
 
 **\[Optional\]** `<Hashtable>` Header of the URI request.
 
@@ -48,7 +48,7 @@ Download a tool from URI and stream it into a file.
 - **Alias:**
   - `Headers`
 
-#### `Uri`
+### `Uri`
 
 `<Uri>` URI of the tool.
 
@@ -60,6 +60,6 @@ Download a tool from URI and stream it into a file.
   - `Source`
   - `Url`
 
-### Output
+## Output
 
 `<String>` Absolute path of the downloaded tool.

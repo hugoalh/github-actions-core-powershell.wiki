@@ -1,9 +1,9 @@
-## `Get-GitHubActionsInput`
+# `Get-GitHubActionsInput`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-### Description
+## Description
 
 ```ps1
 # Parameter Set: All
@@ -21,9 +21,9 @@ Get-GitHubActionsInput -NameSuffix <String> [-EmptyStringAsNull] [-Trim]
 
 Get input.
 
-### Parameter
+## Parameter
 
-#### `All`
+### `All`
 
 `<Switch>` Whether to get all of the inputs.
 
@@ -31,7 +31,7 @@ Get input.
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-#### `EmptyStringAsNull`
+### `EmptyStringAsNull`
 
 **\[Optional\]** `<Switch>` Whether to assume empty string value of the input(s) as `$Null`.
 
@@ -45,7 +45,7 @@ Get input.
 - **Alias:**
   - `AssumeEmptyStringAsNull`
 
-#### `Mandatory`
+### `Mandatory`
 
 **\[Optional\]** `<Switch>` Whether the input is mandatory; If mandatory but not exist, will throw an error.
 
@@ -56,7 +56,7 @@ Get input.
   - `Require`
   - `Required`
 
-#### `MandatoryMessage`
+### `MandatoryMessage`
 
 **\[Optional\]** `<String>` Message when the input is mandatory but not exist; Placeholder `{0}` will represent current input name.
 
@@ -74,7 +74,7 @@ Get input.
   - `RequiredMessage`
   - `RequireMessage`
 
-#### `Name`
+### `Name`
 
 `<String>` Name of the input.
 
@@ -86,7 +86,7 @@ Get input.
 - **Alias:**
   - `Key`
 
-#### `NamePrefix`
+### `NamePrefix`
 
 `<String>` Name of the inputs start with.
 
@@ -106,7 +106,7 @@ Get input.
   - `StartWithKey`
   - `StartWithName`
 
-#### `NameSuffix`
+### `NameSuffix`
 
 `<String>` Name of the inputs end with.
 
@@ -126,7 +126,7 @@ Get input.
   - `SuffixKey`
   - `SuffixName`
 
-#### `Trim`
+### `Trim`
 
 **\[Optional\]** `<Switch>` Whether to trim the value of the input(s).
 
@@ -138,7 +138,7 @@ Get input.
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-### Output
+## Output
 
 - **All:** `<Hashtable>` Inputs.
 - **One:** `<String>` Value of the input.

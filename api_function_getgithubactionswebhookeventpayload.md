@@ -1,4 +1,4 @@
-## `Get-GitHubActionsWebhookEventPayload`
+# `Get-GitHubActionsWebhookEventPayload`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
@@ -8,7 +8,7 @@
   - `Get-GitHubActionsWebhookEvent`
   - `Get-GitHubActionsWebhookPayload`
 
-### Description
+## Description
 
 ```ps1
 Get-GitHubActionsWebhookEventPayload [-AsHashtable]
@@ -16,9 +16,9 @@ Get-GitHubActionsWebhookEventPayload [-AsHashtable]
 
 Get the complete webhook event payload.
 
-### Parameter
+## Parameter
 
-#### `AsHashtable`
+### `AsHashtable`
 
 **\[Optional\]** `<Switch>` Whether to output as hashtable instead of object.
 
@@ -27,7 +27,7 @@ Get the complete webhook event payload.
 - **Alias:**
   - `ToHashtable`
 
-### Output
+## Output
 
 - `<Hashtable>` Webhook event payload as hashtable.
 - `<PSCustomObject>` Webhook event payload as object.

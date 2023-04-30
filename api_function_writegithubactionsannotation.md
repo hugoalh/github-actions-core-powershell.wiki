@@ -1,9 +1,9 @@
-## `Write-GitHubActionsAnnotation`
+# `Write-GitHubActionsAnnotation`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-### Description
+## Description
 
 ```ps1
 Write-GitHubActionsAnnotation [-Type] <Enum:GitHubActionsAnnotationType> [-Message] <String> [-File <String>] [-Line <UInt32>] [-Column <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>]
@@ -11,9 +11,9 @@ Write-GitHubActionsAnnotation [-Type] <Enum:GitHubActionsAnnotationType> [-Messa
 
 Prints an annotation message to the log.
 
-### Parameter
+## Parameter
 
-#### `Column`
+### `Column`
 
 **\[Optional\]** `<UInt32>` Column start of the issue file of the annotation.
 
@@ -27,7 +27,7 @@ Prints an annotation message to the log.
   - `StartCol`
   - `StartColumn`
 
-#### `EndColumn`
+### `EndColumn`
 
 **\[Optional\]** `<UInt32>` Column end of the issue file of the annotation.
 
@@ -39,7 +39,7 @@ Prints an annotation message to the log.
   - `ColumnEnd`
   - `EndCol`
 
-#### `EndLine`
+### `EndLine`
 
 **\[Optional\]** `<UInt32>` Line end of the issue file of the annotation.
 
@@ -49,7 +49,7 @@ Prints an annotation message to the log.
 - **Alias:**
   - `LineEnd`
 
-#### `File`
+### `File`
 
 **\[Optional\]** `<String>` Path of the issue file of the annotation.
 
@@ -60,7 +60,7 @@ Prints an annotation message to the log.
 - **Alias:**
   - `Path`
 
-#### `Line`
+### `Line`
 
 **\[Optional\]** `<UInt32>` Line start of the issue file of the annotation.
 
@@ -71,7 +71,7 @@ Prints an annotation message to the log.
   - `LineStart`
   - `StartLine`
 
-#### `Message`
+### `Message`
 
 `<String>` Message of the annotation.
 
@@ -82,7 +82,7 @@ Prints an annotation message to the log.
 - **Alias:**
   - `Content`
 
-#### `Title`
+### `Title`
 
 **\[Optional\]** `<String>` Title of the annotation.
 
@@ -93,7 +93,7 @@ Prints an annotation message to the log.
 - **Alias:**
   - `Header`
 
-#### `Type`
+### `Type`
 
 [`<Enum:GitHubActionsAnnotationType>`](./api_enum_githubactionsannotationtype) Type of the annotation.
 
@@ -102,6 +102,6 @@ Prints an annotation message to the log.
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 
-### Output
+## Output
 
 `<Void>`

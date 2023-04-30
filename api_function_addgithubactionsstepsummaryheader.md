@@ -1,4 +1,4 @@
-## `Add-GitHubActionsStepSummaryHeader`
+# `Add-GitHubActionsStepSummaryHeader`
 
 > **⚠ Important:** Do not confused with functions:
 >
@@ -12,7 +12,7 @@
 - **Type:** Function
 - **In Version:** >= v0.5.0
 
-### Description
+## Description
 
 ```ps1
 Add-GitHubActionsStepSummaryHeader [-Level] <Byte> [-Header] <String>
@@ -20,9 +20,9 @@ Add-GitHubActionsStepSummaryHeader [-Level] <Byte> [-Header] <String>
 
 Add header for the step to display on the summary page of a run.
 
-### Parameter
+## Parameter
 
-#### `Header`
+### `Header`
 
 `<String>` Title of the header.
 
@@ -34,7 +34,7 @@ Add header for the step to display on the summary page of a run.
   - `Title`
   - `Value`
 
-#### `Level`
+### `Level`
 
 `<Byte>` Level of the header, in range 1\~6.
 
@@ -42,6 +42,6 @@ Add header for the step to display on the summary page of a run.
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
 
-### Output
+## Output
 
 `<Void>`

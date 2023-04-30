@@ -1,4 +1,4 @@
-## `Set-GitHubActionsEnvironmentVariable`
+# `Set-GitHubActionsEnvironmentVariable`
 
 - **Type:** Function
 - **In Version:** >= v0.5.0
@@ -6,7 +6,7 @@
   - `Set-GitHubActionsEnv`
   - `Set-GitHubActionsEnvironment`
 
-### Description
+## Description
 
 ```ps1
 # Parameter Set: Multiple (Default)
@@ -18,9 +18,9 @@ Set-GitHubActionsEnvironmentVariable [-Name] <String> [-Value] <String> [-NoToUp
 
 Set environment variable to the current step and/or all of the subsequent steps in the current job.
 
-### Parameter
+## Parameter
 
-#### `InputObject`
+### `InputObject`
 
 `<Hashtable>` Environment variables.
 
@@ -32,7 +32,7 @@ Set environment variable to the current step and/or all of the subsequent steps 
   - `Input`
   - `Object`
 
-#### `Name`
+### `Name`
 
 `<String>` Name of the environment variable.
 
@@ -44,7 +44,7 @@ Set environment variable to the current step and/or all of the subsequent steps 
 - **Alias:**
   - `Key`
 
-#### `NoToUpper`
+### `NoToUpper`
 
 **\[Optional\]** `<Switch>` Whether to not format names of the environment variable to the upper case.
 
@@ -53,7 +53,7 @@ Set environment variable to the current step and/or all of the subsequent steps 
 - **Alias:**
   - `NoToUpperCase`
 
-#### `Scope`
+### `Scope`
 
 **\[Optional\]** [`<EnumFlag:GitHubActionsEnvironmentVariableScopes>`](./api_enumflag_githubactionsenvironmentvariablescopes) Scope of the environment variable(s).
 
@@ -68,7 +68,7 @@ Set environment variable to the current step and/or all of the subsequent steps 
 - **Alias:**
   - `Scopes`
 
-#### `Value`
+### `Value`
 
 `<String>` Value of the environment variable.
 
@@ -78,6 +78,6 @@ Set environment variable to the current step and/or all of the subsequent steps 
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 
-### Output
+## Output
 
 `<Void>`

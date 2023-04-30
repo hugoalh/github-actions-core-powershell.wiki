@@ -1,11 +1,11 @@
-## `Register-GitHubActionsToolCacheFile`
+# `Register-GitHubActionsToolCacheFile`
 
 > **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
 
 - **Type:** Function
 - **In Version:** >= v0.5.0
 
-### Description
+## Description
 
 ```ps1
 Register-GitHubActionsToolCacheFile [-Source] <String> [-Target] <String> [-Name] <String> [-Version] <String> [-Architecture <String>]
@@ -13,9 +13,9 @@ Register-GitHubActionsToolCacheFile [-Source] <String> [-Target] <String> [-Name
 
 Register a tool file to cache and install in the tool cache.
 
-### Parameter
+## Parameter
 
-#### `Architecture`
+### `Architecture`
 
 **\[Optional\]** `<String>` Architecture for the tool; Default to the architecture of the current machine.
 
@@ -26,7 +26,7 @@ Register a tool file to cache and install in the tool cache.
 - **Alias:**
   - `Arch`
 
-#### `Name`
+### `Name`
 
 `<String>` Name for the tool.
 
@@ -37,7 +37,7 @@ Register a tool file to cache and install in the tool cache.
 - **Alias:**
   - `ToolName`
 
-#### `Source`
+### `Source`
 
 `<String>` Path of the tool file.
 
@@ -48,7 +48,7 @@ Register a tool file to cache and install in the tool cache.
 - **Alias:**
   - `SourceFile`
 
-#### `Target`
+### `Target`
 
 `<String>` Path for the tool file in the tool cache.
 
@@ -59,7 +59,7 @@ Register a tool file to cache and install in the tool cache.
 - **Alias:**
   - `TargetFile`
 
-#### `Version`
+### `Version`
 
 `<String>` Version for the tool, by Semantic Versioning (SemVer).
 
@@ -71,6 +71,6 @@ Register a tool file to cache and install in the tool cache.
   - `V`
   - `Ver`
 
-### Output
+## Output
 
 `<String>` Absolute path of the tool cached.

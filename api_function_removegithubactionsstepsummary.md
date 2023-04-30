@@ -1,9 +1,9 @@
-## `Remove-GitHubActionsStepSummary`
+# `Remove-GitHubActionsStepSummary`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-### Description
+## Description
 
 ```ps1
 Remove-GitHubActionsStepSummary
@@ -11,10 +11,10 @@ Remove-GitHubActionsStepSummary
 
 Remove the step summary.
 
-### Parameter
+## Parameter
 
 *N/A*
 
-### Output
+## Output
 
 `<Void>`

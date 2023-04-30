@@ -1,9 +1,9 @@
-## `Write-GitHubActionsFail`
+# `Write-GitHubActionsFail`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-### Description
+## Description
 
 ```ps1
 Write-GitHubActionsFail [-Message] <String> [-File <String>] [-Line <UInt32>] [-Column <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>] [-Finally <ScriptBlock>] [-ExitCode <Byte>]
@@ -11,9 +11,9 @@ Write-GitHubActionsFail [-Message] <String> [-File <String>] [-Line <UInt32>] [-
 
 Prints an error message to the log and end the process.
 
-### Parameter
+## Parameter
 
-#### `Column`
+### `Column`
 
 **\[Optional\]** `<UInt32>` Column start of the issue file of the annotation.
 
@@ -27,7 +27,7 @@ Prints an error message to the log and end the process.
   - `StartCol`
   - `StartColumn`
 
-#### `EndColumn`
+### `EndColumn`
 
 **\[Optional\]** `<UInt32>` Column end of the issue file of the annotation.
 
@@ -39,7 +39,7 @@ Prints an error message to the log and end the process.
   - `ColumnEnd`
   - `EndCol`
 
-#### `EndLine`
+### `EndLine`
 
 **\[Optional\]** `<UInt32>` Line end of the issue file of the annotation.
 
@@ -49,7 +49,7 @@ Prints an error message to the log and end the process.
 - **Alias:**
   - `LineEnd`
 
-#### `ExitCode`
+### `ExitCode`
 
 **(>= v1.5.0) \[Optional\]** `<Byte>` Exit code of the process.
 
@@ -61,7 +61,7 @@ Prints an error message to the log and end the process.
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
 
-#### `File`
+### `File`
 
 **\[Optional\]** `<String>` Path of the issue file of the annotation.
 
@@ -72,7 +72,7 @@ Prints an error message to the log and end the process.
 - **Alias:**
   - `Path`
 
-#### `Finally`
+### `Finally`
 
 **(>= v1.5.0) \[Optional\]** `<ScriptBlock>` A script that execute before end the process, use to free any resources that are no longer needed.
 
@@ -80,7 +80,7 @@ Prints an error message to the log and end the process.
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
 
-#### `Line`
+### `Line`
 
 **\[Optional\]** `<UInt32>` Line start of the issue file of the annotation.
 
@@ -91,7 +91,7 @@ Prints an error message to the log and end the process.
   - `LineStart`
   - `StartLine`
 
-#### `Message`
+### `Message`
 
 `<String>` Message that need to log at error level.
 
@@ -102,7 +102,7 @@ Prints an error message to the log and end the process.
 - **Alias:**
   - `Content`
 
-#### `Title`
+### `Title`
 
 **\[Optional\]** `<String>` Title of the error message.
 
@@ -113,6 +113,6 @@ Prints an error message to the log and end the process.
 - **Alias:**
   - `Header`
 
-### Output
+## Output
 
 `<Void>`

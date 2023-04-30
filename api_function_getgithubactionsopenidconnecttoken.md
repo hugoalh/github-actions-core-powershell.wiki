@@ -1,4 +1,4 @@
-## `Get-GitHubActionsOpenIdConnectToken`
+# `Get-GitHubActionsOpenIdConnectToken`
 
 > **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
 
@@ -7,7 +7,7 @@
 - **Alias:**
   - `Get-GitHubActionsOidcToken`
 
-### Description
+## Description
 
 ```ps1
 Get-GitHubActionsOpenIdConnectToken [[-Audience] <String>]
@@ -15,9 +15,9 @@ Get-GitHubActionsOpenIdConnectToken [[-Audience] <String>]
 
 Interact with the GitHub OpenID Connect (OIDC) provider and get a JSON Web Token (JWT) ID token which would help to get access token from third party cloud providers.
 
-### Parameter
+## Parameter
 
-#### `Audience`
+### `Audience`
 
 **\[Optional\]** `<String>` Audience.
 
@@ -26,7 +26,7 @@ Interact with the GitHub OpenID Connect (OIDC) provider and get a JSON Web Token
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 
-#### `UseNodeJsWrapper`
+### `UseNodeJsWrapper`
 
 > **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
 
@@ -39,6 +39,6 @@ Interact with the GitHub OpenID Connect (OIDC) provider and get a JSON Web Token
   - `NodeJsWrapper`
   - `UseNodeJs`
 
-### Output
+## Output
 
 `<String>` A JSON Web Token (JWT) ID token.

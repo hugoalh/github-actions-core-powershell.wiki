@@ -1,9 +1,9 @@
-## `Add-GitHubActionsProblemMatcher`
+# `Add-GitHubActionsProblemMatcher`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-### Description
+## Description
 
 ```ps1
 # Parameter Set: LiteralPath
@@ -59,9 +59,9 @@ Problem matcher has specified schema:
 }
 ```
 
-### Parameter
+## Parameter
 
-#### `LiteralPath`
+### `LiteralPath`
 
 `<String[]>` Literal paths of the JSON problem matcher files.
 
@@ -78,7 +78,7 @@ Problem matcher has specified schema:
   - `PSPath`
   - `PSPaths`
 
-#### `Path`
+### `Path`
 
 `<String[]>` Paths of the JSON problem matcher files.
 
@@ -92,6 +92,6 @@ Problem matcher has specified schema:
   - `Files`
   - `Paths`
 
-### Output
+## Output
 
 `<Void>`

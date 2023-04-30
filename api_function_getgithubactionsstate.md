@@ -1,11 +1,11 @@
-## `Get-GitHubActionsState`
+# `Get-GitHubActionsState`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
   - `Restore-GitHubActionsState`
 
-### Description
+## Description
 
 ```ps1
 # Parameter Set: All
@@ -23,9 +23,9 @@ Get-GitHubActionsState -NameSuffix <String> [-EmptyStringAsNull] [-Trim]
 
 Get state.
 
-### Parameter
+## Parameter
 
-#### `All`
+### `All`
 
 `<Switch>` Whether to get all of the states.
 
@@ -33,7 +33,7 @@ Get state.
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-#### `EmptyStringAsNull`
+### `EmptyStringAsNull`
 
 **\[Optional\]** `<Switch>` Whether to assume empty string value of the state(s) as `$Null`.
 
@@ -45,7 +45,7 @@ Get state.
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-#### `Name`
+### `Name`
 
 `<String>` Name of the state.
 
@@ -57,7 +57,7 @@ Get state.
 - **Alias:**
   - `Key`
 
-#### `NamePrefix`
+### `NamePrefix`
 
 `<String>` Name of the states start with.
 
@@ -77,7 +77,7 @@ Get state.
   - `StartWithKey`
   - `StartWithName`
 
-#### `NameSuffix`
+### `NameSuffix`
 
 `<String>` Name of the states end with.
 
@@ -97,7 +97,7 @@ Get state.
   - `SuffixKey`
   - `SuffixName`
 
-#### `Trim`
+### `Trim`
 
 **\[Optional\]** `<Switch>` Whether to trim the value of the state(s).
 
@@ -109,7 +109,7 @@ Get state.
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-### Output
+## Output
 
 - **All:** `<Hashtable>` States.
 - **One:** `<String>` Value of the state.

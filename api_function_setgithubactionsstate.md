@@ -1,11 +1,11 @@
-## `Set-GitHubActionsState`
+# `Set-GitHubActionsState`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
   - `Save-GitHubActionsState`
 
-### Description
+## Description
 
 ```ps1
 # Parameter Set: Multiple
@@ -17,9 +17,9 @@ Set-GitHubActionsState [-Name] <String> [-Value] <String>
 
 Set state.
 
-### Parameter
+## Parameter
 
-#### `InputObject`
+### `InputObject`
 
 `<Hashtable>` States.
 
@@ -31,7 +31,7 @@ Set state.
   - `Input`
   - `Object`
 
-#### `Name`
+### `Name`
 
 `<String>` Name of the state.
 
@@ -43,7 +43,7 @@ Set state.
 - **Alias:**
   - `Key`
 
-#### `Value`
+### `Value`
 
 `<String>` Value of the state.
 
@@ -53,6 +53,6 @@ Set state.
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 
-### Output
+## Output
 
 `<Void>`

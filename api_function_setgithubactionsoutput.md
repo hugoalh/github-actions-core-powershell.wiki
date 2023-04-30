@@ -1,9 +1,9 @@
-## `Set-GitHubActionsOutput`
+# `Set-GitHubActionsOutput`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-### Description
+## Description
 
 ```ps1
 # Parameter Set: Multiple
@@ -15,9 +15,9 @@ Set-GitHubActionsOutput [-Name] <String> [-Value] <String>
 
 Set output.
 
-### Parameter
+## Parameter
 
-#### `InputObject`
+### `InputObject`
 
 `<Hashtable>` Outputs.
 
@@ -29,7 +29,7 @@ Set output.
   - `Input`
   - `Object`
 
-#### `Name`
+### `Name`
 
 `<String>` Name of the output.
 
@@ -41,7 +41,7 @@ Set output.
 - **Alias:**
   - `Key`
 
-#### `Value`
+### `Value`
 
 `<String>` Value of the output.
 
@@ -51,6 +51,6 @@ Set output.
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 
-### Output
+## Output
 
 `<Void>`

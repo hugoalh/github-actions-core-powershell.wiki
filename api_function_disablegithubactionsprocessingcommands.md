@@ -1,4 +1,4 @@
-## `Disable-GitHubActionsProcessingCommands`
+# `Disable-GitHubActionsProcessingCommands`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
@@ -19,7 +19,7 @@
   - `Stop-GitHubActionsProcessingCommand`
   - `Stop-GitHubActionsProcessingCommands`
 
-### Description
+## Description
 
 ```ps1
 Disable-GitHubActionsProcessingCommands [[-EndToken] <String>]
@@ -27,9 +27,9 @@ Disable-GitHubActionsProcessingCommands [[-EndToken] <String>]
 
 Disable processing any commands, to allow log anything without accidentally execute any commands.
 
-### Parameter
+## Parameter
 
-#### `EndToken`
+### `EndToken`
 
 **\[Optional\]** `<String>` An end token for re-enable processing commands, must be in single line string, more than or equal to 4 characters, not match any GitHub Actions commands, and unique.
 
@@ -45,6 +45,6 @@ Disable processing any commands, to allow log anything without accidentally exec
   - `Token`
   - `Value`
 
-### Output
+## Output
 
 `<String>` An end token for re-enable processing commands.

@@ -1,9 +1,9 @@
-## `GitHubActionsAnnotationType`
+# `GitHubActionsAnnotationType`
 
 - **Type:** Enum
 - **In Version:** >= v0.3.0
 
-### Description
+## Description
 
 GitHub Actions annotation type.
 

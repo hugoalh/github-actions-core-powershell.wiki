@@ -1,11 +1,11 @@
-## `Enter-GitHubActionsLogGroup`
+# `Enter-GitHubActionsLogGroup`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
   - `Enter-GitHubActionsGroup`
 
-### Description
+## Description
 
 ```ps1
 Enter-GitHubActionsLogGroup [-Title] <String>
@@ -13,9 +13,9 @@ Enter-GitHubActionsLogGroup [-Title] <String>
 
 Create an expandable group in the log; Anything write to the log are inside this expandable group in the log.
 
-### Parameter
+## Parameter
 
-#### `Title`
+### `Title`
 
 `<String>` Title of the log group.
 
@@ -27,6 +27,6 @@ Create an expandable group in the log; Anything write to the log are inside this
   - `Header`
   - `Summary`
 
-### Output
+## Output
 
 `<Void>`

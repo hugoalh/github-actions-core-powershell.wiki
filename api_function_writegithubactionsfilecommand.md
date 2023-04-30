@@ -1,9 +1,9 @@
-## `Write-GitHubActionsFileCommand`
+# `Write-GitHubActionsFileCommand`
 
 - **Type:** Function
 - **In Version:** >= v1.2.0
 
-### Description
+## Description
 
 ```ps1
 Write-GitHubActionsFileCommand [-FileCommand] <String> [-Name] <String> [-Value] <String>
@@ -13,9 +13,9 @@ Write file command to communicate with the runner machine.
 
 > **🅰️ Advanced:** This function is suitable for advanced users, useful when GitHub Actions has new file commands but this module has not include yet.
 
-### Parameter
+## Parameter
 
-#### `FileCommand`
+### `FileCommand`
 
 **(>= v1.4.0)** `<String>` File command. (LEGACY: Literal path of the file command.)
 
@@ -26,7 +26,7 @@ Write file command to communicate with the runner machine.
 - **Alias:**
   - **(>= v1.2.0)** `LiteralPath` (LEGACY)
 
-#### `Name`
+### `Name`
 
 `<String>` Name.
 
@@ -35,7 +35,7 @@ Write file command to communicate with the runner machine.
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 
-#### `Value`
+### `Value`
 
 `<String>` Value.
 
@@ -44,6 +44,6 @@ Write file command to communicate with the runner machine.
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 
-### Output
+## Output
 
 `<Void>`

@@ -1,11 +1,11 @@
-## `Exit-GitHubActionsLogGroup`
+# `Exit-GitHubActionsLogGroup`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
   - `Exit-GitHubActionsGroup`
 
-### Description
+## Description
 
 ```ps1
 Exit-GitHubActionsLogGroup
@@ -13,10 +13,10 @@ Exit-GitHubActionsLogGroup
 
 End an expandable group in the log.
 
-### Parameter
+## Parameter
 
 *N/A*
 
-### Output
+## Output
 
 `<Void>`

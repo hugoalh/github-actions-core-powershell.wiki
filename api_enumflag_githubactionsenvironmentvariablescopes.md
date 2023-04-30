@@ -1,9 +1,9 @@
-## `GitHubActionsEnvironmentVariableScopes`
+# `GitHubActionsEnvironmentVariableScopes`
 
 - **Type:** Enum Flag
 - **In Version:** >= v0.5.0
 
-### Description
+## Description
 
 GitHub Actions environment variable scopes.
 
@@ -12,7 +12,7 @@ GitHub Actions environment variable scopes.
 | `Current` | 1 |
 | `Subsequent` | 2 |
 
-### Example
+## Example
 
 ```ps1
 [GitHubActionsEnvironmentVariableScopes]3

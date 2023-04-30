@@ -1,9 +1,9 @@
-## `Get-GitHubActionsIsDebug`
+# `Get-GitHubActionsIsDebug`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-### Description
+## Description
 
 ```ps1
 Get-GitHubActionsIsDebug
@@ -11,10 +11,10 @@ Get-GitHubActionsIsDebug
 
 Get the debug status of the runner.
 
-### Parameter
+## Parameter
 
 *N/A*
 
-### Output
+## Output
 
 `<Boolean>` Debug status.

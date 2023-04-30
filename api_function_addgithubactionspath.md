@@ -1,9 +1,9 @@
-## `Add-GitHubActionsPATH`
+# `Add-GitHubActionsPATH`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-### Description
+## Description
 
 ```ps1
 Add-GitHubActionsPATH [-Path] <String[]> [-NoValidator] [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
@@ -11,9 +11,9 @@ Add-GitHubActionsPATH [-Path] <String[]> [-NoValidator] [-Scope <EnumFlag:GitHub
 
 Add PATH to the current step and/or all of the subsequent steps in the current job.
 
-### Parameter
+## Parameter
 
-#### `NoValidator`
+### `NoValidator`
 
 **\[Optional\]** `<Switch>` Whether to not check the paths are valid.
 
@@ -24,7 +24,7 @@ Add PATH to the current step and/or all of the subsequent steps in the current j
   - `SkipValidate`
   - `SkipValidator`
 
-#### `Path`
+### `Path`
 
 `<String[]>` Absolute paths.
 
@@ -35,7 +35,7 @@ Add PATH to the current step and/or all of the subsequent steps in the current j
 - **Alias:**
   - `Paths`
 
-#### `Scope`
+### `Scope`
 
 **\[Optional\]** [`<EnumFlag:GitHubActionsEnvironmentVariableScopes>`](./api_enumflag_githubactionsenvironmentvariablescopes) Scope of the PATHs.
 
@@ -50,6 +50,6 @@ Add PATH to the current step and/or all of the subsequent steps in the current j
 - **Alias:**
   - `Scopes`
 
-### Output
+## Output
 
 `<Void>`

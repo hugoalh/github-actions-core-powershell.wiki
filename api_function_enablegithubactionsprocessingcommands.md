@@ -1,4 +1,4 @@
-## `Enable-GitHubActionsProcessingCommands`
+# `Enable-GitHubActionsProcessingCommands`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
@@ -19,7 +19,7 @@
   - `Start-GitHubActionsProcessingCommand`
   - `Start-GitHubActionsProcessingCommands`
 
-### Description
+## Description
 
 ```ps1
 Enable-GitHubActionsProcessingCommands [-EndToken] <String>
@@ -27,9 +27,9 @@ Enable-GitHubActionsProcessingCommands [-EndToken] <String>
 
 Enable processing any commands, to allow execute any commands.
 
-### Parameter
+## Parameter
 
-#### `EndToken`
+### `EndToken`
 
 `<String>` An end token from disable processing commands.
 
@@ -44,6 +44,6 @@ Enable processing any commands, to allow execute any commands.
   - `Token`
   - `Value`
 
-### Output
+## Output
 
 `<Void>`

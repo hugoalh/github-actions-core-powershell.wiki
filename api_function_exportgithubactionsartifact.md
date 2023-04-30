@@ -1,4 +1,4 @@
-## `Export-GitHubActionsArtifact`
+# `Export-GitHubActionsArtifact`
 
 > **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
 
@@ -7,7 +7,7 @@
 - **Alias:**
   - `Save-GitHubActionsArtifact`
 
-### Description
+## Description
 
 ```ps1
 # Parameter Set: LiteralPath
@@ -19,9 +19,9 @@ Export-GitHubActionsArtifact [-Name] <String> [-Path] <String[]> [-BaseRoot <Str
 
 Export artifact to persist the data and/or share with the future jobs in the same workflow.
 
-### Parameter
+## Parameter
 
-#### `BaseRoot`
+### `BaseRoot`
 
 **\[Optional\]** `<String>` Absolute literal path of the base root directory of the files for control files structure.
 
@@ -39,7 +39,7 @@ Export artifact to persist the data and/or share with the future jobs in the sam
 - **Alias:**
   - `Root`
 
-#### `ContinueOnIssue`
+### `ContinueOnIssue`
 
 **\[Optional\]** `<Switch>` Whether the export should continue in the event of files fail to export; If not set and issue is encountered, export will stop and queued files will not export, the partial artifact availables which include files up until the issue; If set and issue is encountered, the issue file will ignore and skip, and queued files will still export, the partial artifact availables which include everything but exclude issue files.
 
@@ -51,7 +51,7 @@ Export artifact to persist the data and/or share with the future jobs in the sam
 - **Alias:**
   - `ContinueOnError`
 
-#### `LiteralPath`
+### `LiteralPath`
 
 `<String[]>` Literal paths of the files that need to export as artifact.
 
@@ -70,7 +70,7 @@ Export artifact to persist the data and/or share with the future jobs in the sam
 
 > **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
 
-#### `Name`
+### `Name`
 
 `<String>` Name of the artifact.
 
@@ -82,7 +82,7 @@ Export artifact to persist the data and/or share with the future jobs in the sam
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 
-#### `Path`
+### `Path`
 
 `<String[]>` Paths of the files that need to export as artifact.
 
@@ -98,7 +98,7 @@ Export artifact to persist the data and/or share with the future jobs in the sam
 
 > **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
 
-#### `RetentionTime`
+### `RetentionTime`
 
 **\[Optional\]** `<Byte>` Retention time of the artifact, by days in range 1\~90.
 
@@ -108,7 +108,7 @@ Export artifact to persist the data and/or share with the future jobs in the sam
 - **Alias:**
   - `RetentionDay`
 
-### Output
+## Output
 
 `<PSCustomObject>` Metadata of the exported artifact.
 

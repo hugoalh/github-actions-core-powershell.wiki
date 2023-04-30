@@ -1,4 +1,4 @@
-## `Import-GitHubActionsArtifact`
+# `Import-GitHubActionsArtifact`
 
 > **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
 
@@ -7,7 +7,7 @@
 - **Alias:**
   - `Restore-GitHubActionsArtifact`
 
-### Description
+## Description
 
 ```ps1
 # Parameter Set: All
@@ -19,9 +19,9 @@ Import-GitHubActionsArtifact [-Name] <String> [-CreateSubfolder] [-Destination <
 
 Import artifact that shared the data from the past jobs in the same workflow.
 
-### Parameter
+## Parameter
 
-#### `All`
+### `All`
 
 `<Switch>` Whether to import all of the artifacts that shared the data from the past jobs in the same workflow; Always create subfolders.
 
@@ -29,7 +29,7 @@ Import artifact that shared the data from the past jobs in the same workflow.
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-#### `CreateSubfolder`
+### `CreateSubfolder`
 
 **\[Optional\]** `<Switch>` Whether to create a subfolder with artifact name and put the data into there.
 
@@ -37,7 +37,7 @@ Import artifact that shared the data from the past jobs in the same workflow.
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** True ✔
 
-#### `Destination`
+### `Destination`
 
 **\[Optional\]** `<String>` Absolute literal path of the destination of the artifact(s).
 
@@ -57,7 +57,7 @@ Import artifact that shared the data from the past jobs in the same workflow.
   - `Path`
   - `Target`
 
-#### `Name`
+### `Name`
 
 `<String>` Name of the artifact.
 
@@ -67,7 +67,7 @@ Import artifact that shared the data from the past jobs in the same workflow.
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 
-### Output
+## Output
 
 - **All:** `<PSCustomObject[]>` Metadata of the imported artifacts.
   - **`[*].Name`:** Name of the artifact.

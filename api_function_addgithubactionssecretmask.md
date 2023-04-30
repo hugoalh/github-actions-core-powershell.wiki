@@ -1,4 +1,4 @@
-## `Add-GitHubActionsSecretMask`
+# `Add-GitHubActionsSecretMask`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
@@ -6,7 +6,7 @@
   - `Add-GitHubActionsMask`
   - `Add-GitHubActionsSecret`
 
-### Description
+## Description
 
 ```ps1
 Add-GitHubActionsSecretMask [-Value] <String> [-WithChunks]
@@ -14,9 +14,9 @@ Add-GitHubActionsSecretMask [-Value] <String> [-WithChunks]
 
 Make a secret get masked from the log.
 
-### Parameter
+## Parameter
 
-#### `Value`
+### `Value`
 
 `<String>` A secret that need to get masked from the log.
 
@@ -29,7 +29,7 @@ Make a secret get masked from the log.
   - `Secret`
   - `Token`
 
-#### `WithChunks`
+### `WithChunks`
 
 **\[Optional\]** `<Switch>` Whether to split a secret into chunks to well make a secret get masked from the log.
 
@@ -42,6 +42,6 @@ Make a secret get masked from the log.
   - `Chunks`
   - `WithChunk`
 
-### Output
+## Output
 
 `<Void>`

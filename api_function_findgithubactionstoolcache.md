@@ -1,11 +1,11 @@
-## `Find-GitHubActionsToolCache`
+# `Find-GitHubActionsToolCache`
 
 > **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
 
 - **Type:** Function
 - **In Version:** >= v0.5.0
 
-### Description
+## Description
 
 ```ps1
 Find-GitHubActionsToolCache [-Name] <String> [-Version <String>] [-Architecture <String>]
@@ -13,9 +13,9 @@ Find-GitHubActionsToolCache [-Name] <String> [-Version <String>] [-Architecture 
 
 Find the path of a tool in the local installed tool cache.
 
-### Parameter
+## Parameter
 
-#### `Architecture`
+### `Architecture`
 
 **\[Optional\]** `<String>` Architecture of the tool; Default to the architecture of the current machine.
 
@@ -26,7 +26,7 @@ Find the path of a tool in the local installed tool cache.
 - **Alias:**
   - `Arch`
 
-#### `Name`
+### `Name`
 
 `<String>` Name of the tool.
 
@@ -37,7 +37,7 @@ Find the path of a tool in the local installed tool cache.
 - **Alias:**
   - `ToolName`
 
-#### `Version`
+### `Version`
 
 **\[Optional\]** `<String>` Version of the tool, by Semantic Versioning (SemVer); Default to all of the versions.
 
@@ -49,7 +49,7 @@ Find the path of a tool in the local installed tool cache.
   - `V`
   - `Ver`
 
-### Output
+## Output
 
 - `<String>` Absolute path of a version of a tool.
 - `<String[]>` Absolute paths of all of the versions of a tool.

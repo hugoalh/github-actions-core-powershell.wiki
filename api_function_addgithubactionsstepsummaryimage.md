@@ -1,4 +1,4 @@
-## `Add-GitHubActionsStepSummaryImage`
+# `Add-GitHubActionsStepSummaryImage`
 
 > **⚠ Important:** Do not confused with functions:
 >
@@ -14,7 +14,7 @@
 - **Alias:**
   - `Add-GitHubActionsStepSummaryPicture`
 
-### Description
+## Description
 
 ```ps1
 Add-GitHubActionsStepSummaryImage [-Uri] <String> [-Title <String>] [-AlternativeText <String>] [-Width <Int32>] [-Height <Int32>] [-NoNewLine]
@@ -24,9 +24,9 @@ Add image for the step to display on the summary page of a run.
 
 > **⚠ Important:** Not support reference image!
 
-### Parameter
+## Parameter
 
-#### `AlternativeText`
+### `AlternativeText`
 
 **\[Optional\]** `<String>` Alternative text of the image.
 
@@ -37,7 +37,7 @@ Add image for the step to display on the summary page of a run.
 - **Alias:**
   - `AltText`
 
-#### `Height`
+### `Height`
 
 **\[Optional\]** `<Int32>` Height of the image, by pixels (px).
 
@@ -45,14 +45,14 @@ Add image for the step to display on the summary page of a run.
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
 
-#### `NoNewLine`
+### `NoNewLine`
 
 **\[Optional\]** `<Switch>` Whether to not add a new line or carriage return to the content; The string representations of the input objects are concatenated to form the output, no spaces or newlines are inserted between the output strings, no newline is added after the last output string.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-#### `Title`
+### `Title`
 
 **\[Optional\]** `<String>` Title of the image.
 
@@ -61,7 +61,7 @@ Add image for the step to display on the summary page of a run.
 - **Accept Pipeline Input By Property Name:** False ❌
 - **Accept Wildcard Characters:** False ❌
 
-#### `Uri`
+### `Uri`
 
 `<String>` URI of the image.
 
@@ -72,7 +72,7 @@ Add image for the step to display on the summary page of a run.
 - **Alias:**
   - `Url`
 
-#### `Width`
+### `Width`
 
 **\[Optional\]** `<Int32>` Width of the image, by pixels (px).
 
@@ -80,6 +80,6 @@ Add image for the step to display on the summary page of a run.
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** False ❌
 
-### Output
+## Output
 
 `<Void>`

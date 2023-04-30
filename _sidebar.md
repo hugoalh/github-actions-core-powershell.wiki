@@ -1,21 +1,21 @@
-## [GitHub Actions Toolkit (PowerShell) Documentation](./)
+# [GitHub Actions Toolkit (PowerShell) Documentation](./)
 
-### Guide
+## Guide
 
 - [Getting Started](./guide_gettingstarted)
 - [Equivalent Function Table](./guide_equivalentfunctiontable)
 
-### API
+## API
 
-#### Enum
+### Enum
 
 - [`GitHubActionsAnnotationType`](./api_enum_githubactionsannotationtype)
 
-#### Enum Flag
+### Enum Flag
 
 - [`GitHubActionsEnvironmentVariableScopes`](./api_enumflag_githubactionsenvironmentvariablescopes)
 
-#### Function
+### Function
 
 - [`Add-GitHubActionsPATH`](./api_function_addgithubactionspath)
 - [`Add-GitHubActionsProblemMatcher`](./api_function_addgithubactionsproblemmatcher)
@@ -66,7 +66,7 @@
 - [`Write-GitHubActionsRaw`](./api_function_writegithubactionsraw)
 - [`Write-GitHubActionsWarning`](./api_function_writegithubactionswarning)
 
-#### Function Alias
+### Function Alias
 
 - [`Add-GitHubActionsMask`](./api_function_addgithubactionssecretmask)
 - [`Add-GitHubActionsSecret`](./api_function_addgithubactionssecretmask)

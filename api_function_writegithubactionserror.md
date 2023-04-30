@@ -1,11 +1,11 @@
-## `Write-GitHubActionsError`
+# `Write-GitHubActionsError`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
 - **Alias:**
   - `Write-GHActionsError`
 
-### Description
+## Description
 
 ```ps1
 Write-GitHubActionsError [-Message] <String> [-File <String>] [-Line <UInt32>] [-Column <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>]
@@ -13,9 +13,9 @@ Write-GitHubActionsError [-Message] <String> [-File <String>] [-Line <UInt32>] [
 
 Prints an error message to the log.
 
-### Parameter
+## Parameter
 
-#### `Column`
+### `Column`
 
 **\[Optional\]** `<UInt32>` Column start of the issue file of the annotation.
 
@@ -29,7 +29,7 @@ Prints an error message to the log.
   - `StartCol`
   - `StartColumn`
 
-#### `EndColumn`
+### `EndColumn`
 
 **\[Optional\]** `<UInt32>` Column end of the issue file of the annotation.
 
@@ -41,7 +41,7 @@ Prints an error message to the log.
   - `ColumnEnd`
   - `EndCol`
 
-#### `EndLine`
+### `EndLine`
 
 **\[Optional\]** `<UInt32>` Line end of the issue file of the annotation.
 
@@ -51,7 +51,7 @@ Prints an error message to the log.
 - **Alias:**
   - `LineEnd`
 
-#### `File`
+### `File`
 
 **\[Optional\]** `<String>` Path of the issue file of the annotation.
 
@@ -62,7 +62,7 @@ Prints an error message to the log.
 - **Alias:**
   - `Path`
 
-#### `Line`
+### `Line`
 
 **\[Optional\]** `<UInt32>` Line start of the issue file of the annotation.
 
@@ -73,7 +73,7 @@ Prints an error message to the log.
   - `LineStart`
   - `StartLine`
 
-#### `Message`
+### `Message`
 
 `<String>` Message that need to log at error level.
 
@@ -84,7 +84,7 @@ Prints an error message to the log.
 - **Alias:**
   - `Content`
 
-#### `Title`
+### `Title`
 
 **\[Optional\]** `<String>` Title of the error message.
 
@@ -95,6 +95,6 @@ Prints an error message to the log.
 - **Alias:**
   - `Header`
 
-### Output
+## Output
 
 `<Void>`

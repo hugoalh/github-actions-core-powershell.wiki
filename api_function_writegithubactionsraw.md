@@ -1,9 +1,9 @@
-## `Write-GitHubActionsRaw`
+# `Write-GitHubActionsRaw`
 
 - **Type:** Function
 - **In Version:** >= v0.5.0
 
-### Description
+## Description
 
 ```ps1
 Write-GitHubActionsRaw [-InputObject] <Any> [-GroupTitle <String>]
@@ -11,9 +11,9 @@ Write-GitHubActionsRaw [-InputObject] <Any> [-GroupTitle <String>]
 
 Print anything to the log without accidentally execute any commands.
 
-### Parameter
+## Parameter
 
-#### `GroupTitle`
+### `GroupTitle`
 
 **\[Optional\]** `<String>` Title of the log group; This creates an expandable group in the log, and anything are inside this expandable group in the log.
 
@@ -26,7 +26,7 @@ Print anything to the log without accidentally execute any commands.
   - `Header`
   - `Title`
 
-#### `InputObject`
+### `InputObject`
 
 `<Any>` Item that need to log.
 
@@ -39,6 +39,6 @@ Print anything to the log without accidentally execute any commands.
   - `Message`
   - `Object`
 
-### Output
+## Output
 
 `<Void>`

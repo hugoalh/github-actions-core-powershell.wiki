@@ -1,4 +1,4 @@
-## Equivalent Function Table
+# Equivalent Function Table
 
 |  | **NodeJS Toolkit ([`actions/toolkit`](https://github.com/actions/toolkit))** | **Command (Echo)** | **Environment File / Variable** |
 |:-:|:-:|:-:|:-:|

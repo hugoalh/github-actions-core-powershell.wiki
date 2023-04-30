@@ -1,4 +1,4 @@
-## `Enable-GitHubActionsEchoingCommands`
+# `Enable-GitHubActionsEchoingCommands`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
@@ -19,7 +19,7 @@
   - `Start-GitHubActionsEchoingCommand`
   - `Start-GitHubActionsEchoingCommands`
 
-### Description
+## Description
 
 ```ps1
 Enable-GitHubActionsEchoingCommands
@@ -27,10 +27,10 @@ Enable-GitHubActionsEchoingCommands
 
 Enable echoing most of the commands, the log will show the command itself; Environment variable `ACTIONS_STEP_DEBUG` will ignore this setting.
 
-### Parameter
+## Parameter
 
 *N/A*
 
-### Output
+## Output
 
 `<Void>`

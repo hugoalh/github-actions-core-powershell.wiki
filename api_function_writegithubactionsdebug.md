@@ -1,9 +1,9 @@
-## `Write-GitHubActionsDebug`
+# `Write-GitHubActionsDebug`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-### Description
+## Description
 
 ```ps1
 Write-GitHubActionsDebug [-Message] <String>
@@ -11,9 +11,9 @@ Write-GitHubActionsDebug [-Message] <String>
 
 Prints a debug message to the log.
 
-### Parameter
+## Parameter
 
-#### `Message`
+### `Message`
 
 `<String>` Message that need to log at debug level.
 
@@ -24,6 +24,6 @@ Prints a debug message to the log.
 - **Alias:**
   - `Content`
 
-### Output
+## Output
 
 `<Void>`

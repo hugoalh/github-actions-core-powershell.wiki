@@ -1,4 +1,4 @@
-## `Expand-GitHubActionsToolCacheCompressedFile`
+# `Expand-GitHubActionsToolCacheCompressedFile`
 
 > **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
 
@@ -9,7 +9,7 @@
   - `Expand-GitHubActionsToolCacheCompressedArchive`
   - `Expand-GitHubActionsToolCacheFile`
 
-### Description
+## Description
 
 ```ps1
 Expand-GitHubActionsToolCacheCompressedFile [-File] <String> [-Destination <String>] [-Method <String>] [-7zrPath <String>] [-Flag <String>]
@@ -17,9 +17,9 @@ Expand-GitHubActionsToolCacheCompressedFile [-File] <String> [-Destination <Stri
 
 Expand a compressed archive/file.
 
-### Parameter
+## Parameter
 
-#### `7zrPath`
+### `7zrPath`
 
 **\[Optional\]** `<String>` Literal path of the 7zr application, for long path support (only when parameter `Method` is `7z`).
 
@@ -30,7 +30,7 @@ Most `.7z` archives do not have this problem, if `.7z` archive contains very lon
 - **Accept Pipeline Input By Property Name:** False ❌
 - **Accept Wildcard Characters:** False ❌
 
-#### `Destination`
+### `Destination`
 
 **\[Optional\]** `<String>` Path for the expand destination.
 
@@ -41,7 +41,7 @@ Most `.7z` archives do not have this problem, if `.7z` archive contains very lon
 - **Alias:**
   - `Target`
 
-#### `File`
+### `File`
 
 `<String>` Path of the compressed archive/file.
 
@@ -52,7 +52,7 @@ Most `.7z` archives do not have this problem, if `.7z` archive contains very lon
 - **Alias:**
   - `Source`
 
-#### `Flag`
+### `Flag`
 
 **\[Optional\]** `<String>` Flag to use for expand (only when parameter `Method` is `Tar` or `Xar`).
 
@@ -63,7 +63,7 @@ Most `.7z` archives do not have this problem, if `.7z` archive contains very lon
 - **Alias:**
   - `Flags`
 
-#### `Method`
+### `Method`
 
 **\[Optional\]** `<String>` Method to expand compressed archive/file; Define this parameter will enforce to use defined method.
 
@@ -77,6 +77,6 @@ Most `.7z` archives do not have this problem, if `.7z` archive contains very lon
 - **Accept Pipeline Input By Property Name:** True ✔
 - **Accept Wildcard Characters:** False ❌
 
-### Output
+## Output
 
 `<String>` Absolute path of the expand destination.

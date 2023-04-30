@@ -1,11 +1,11 @@
-## `Write-GitHubActionsStdOutCommand`
+# `Write-GitHubActionsStdOutCommand`
 
 - **Type:** Function
 - **In Version:** >= v1.4.0
 - **Alias:**
   - **(>= v0.3.0)** `Write-GitHubActionsCommand`
 
-### Description
+## Description
 
 ```ps1
 Write-GitHubActionsStdOutCommand [-StdOutCommand] <String> [[-Value] <String>] [[-Parameter] <Hashtable>]
@@ -15,9 +15,9 @@ Write stdout command to communicate with the runner machine.
 
 > **🅰️ Advanced:** This function is suitable for advanced users, useful when GitHub Actions has new stdout commands but this module has not include yet.
 
-### Parameter
+## Parameter
 
-#### `StdOutCommand`
+### `StdOutCommand`
 
 **(>= v1.4.0)** `<String>` Stdout command.
 
@@ -28,7 +28,7 @@ Write stdout command to communicate with the runner machine.
 - **Alias:**
   - **(>= v0.3.0)** `Command`
 
-#### `Parameter`
+### `Parameter`
 
 **\[Optional\]** `<Hashtable>` Parameters of the stdout command.
 
@@ -40,7 +40,7 @@ Write stdout command to communicate with the runner machine.
   - `Properties`
   - `Property`
 
-#### `Value`
+### `Value`
 
 **\[Optional\]** `<String>` Value of the stdout command.
 
@@ -52,6 +52,6 @@ Write stdout command to communicate with the runner machine.
   - `Content`
   - `Message`
 
-### Output
+## Output
 
 `<Void>`

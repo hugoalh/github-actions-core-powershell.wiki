@@ -1,9 +1,9 @@
-## `Remove-GitHubActionsProblemMatcher`
+# `Remove-GitHubActionsProblemMatcher`
 
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-### Description
+## Description
 
 ```ps1
 Remove-GitHubActionsProblemMatcher [-Owner] <String[]>
@@ -11,9 +11,9 @@ Remove-GitHubActionsProblemMatcher [-Owner] <String[]>
 
 Remove problem matcher.
 
-### Parameter
+## Parameter
 
-#### `Owner`
+### `Owner`
 
 `<String[]>` Owners of the problem matchers.
 
@@ -32,6 +32,6 @@ Remove problem matcher.
   - `Names`
   - `Owners`
 
-### Output
+## Output
 
 `<Void>`

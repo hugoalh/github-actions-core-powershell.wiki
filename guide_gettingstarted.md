@@ -1,4 +1,4 @@
-## Getting Started
+# Getting Started
 
 - GitHub Actions Runner >= v2.303.0
   - PowerShell >= v7.2.0

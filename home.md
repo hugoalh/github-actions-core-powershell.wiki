@@ -1,4 +1,4 @@
-## 👋 Welcome
+# 👋 Welcome
 
 Welcome to the official documentation for GitHub Actions Toolkit (PowerShell)!
 

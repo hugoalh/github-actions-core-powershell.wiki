@@ -1,9 +1,9 @@
-## `Get-GitHubActionsStepSummary`
+# `Get-GitHubActionsStepSummary`
 
 - **Type:** Function
 - **In Version:** >= v0.3.1
 
-### Description
+## Description
 
 ```ps1
 # Parameter Set: Content (Default)
@@ -15,9 +15,9 @@ Get-GitHubActionsStepSummary -Sizes
 
 Get the step summary.
 
-### Parameter
+## Parameter
 
-#### `Raw`
+### `Raw`
 
 **\[Optional\]** `<Switch>` Whether to ignore newline characters and output the entire contents of a file in one string with the newlines preserved; By default, newline characters in a file are used as delimiters to separate the input into an array of strings.
 
@@ -25,7 +25,7 @@ Get the step summary.
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-#### `Sizes`
+### `Sizes`
 
 `<Switch>` Whether to get the sizes of the step summary instead of the contents of the step summary.
 
@@ -35,7 +35,7 @@ Get the step summary.
 - **Alias:**
   - `Size`
 
-### Output
+## Output
 
 - **Content:** `<String>` Step summary with the entire contents in one string.
 - **Content:** `<String[]>` Step summary with the entire contents in multiple strings separated by newline characters.

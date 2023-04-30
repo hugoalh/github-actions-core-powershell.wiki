@@ -1,4 +1,4 @@
-## `Add-GitHubActionsStepSummarySubscriptText`
+# `Add-GitHubActionsStepSummarySubscriptText`
 
 > **⚠ Important:** Do not confused with functions:
 >
@@ -14,7 +14,7 @@
 - **Alias:**
   - `Add-GitHubActionsStepSummarySubscript`
 
-### Description
+## Description
 
 ```ps1
 Add-GitHubActionsStepSummarySubscriptText [-Text] <String> [-NoNewLine]
@@ -22,16 +22,16 @@ Add-GitHubActionsStepSummarySubscriptText [-Text] <String> [-NoNewLine]
 
 Add subscript text for the step to display on the summary page of a run.
 
-### Parameter
+## Parameter
 
-#### `NoNewLine`
+### `NoNewLine`
 
 **\[Optional\]** `<Switch>` Whether to not add a new line or carriage return to the content; The string representations of the input objects are concatenated to form the output, no spaces or newlines are inserted between the output strings, no newline is added after the last output string.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-#### `Text`
+### `Text`
 
 `<String>` A string that need to subscript text.
 
@@ -44,6 +44,6 @@ Add subscript text for the step to display on the summary page of a run.
   - `InputObject`
   - `Object`
 
-### Output
+## Output
 
 `<Void>`

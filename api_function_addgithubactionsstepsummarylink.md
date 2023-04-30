@@ -1,4 +1,4 @@
-## `Add-GitHubActionsStepSummaryLink`
+# `Add-GitHubActionsStepSummaryLink`
 
 > **⚠ Important:** Do not confused with functions:
 >
@@ -14,7 +14,7 @@
 - **Alias:**
   - `Add-GitHubActionsStepSummaryHyperlink`
 
-### Description
+## Description
 
 ```ps1
 Add-GitHubActionsStepSummaryLink [-Text] <String> [-Uri] <String> [-Title <String>] [-NoNewLine]
@@ -24,16 +24,16 @@ Add link for the step to display on the summary page of a run.
 
 > **⚠ Important:** Not support reference link!
 
-### Parameter
+## Parameter
 
-#### `NoNewLine`
+### `NoNewLine`
 
 **\[Optional\]** `<Switch>` Whether to not add a new line or carriage return to the content; The string representations of the input objects are concatenated to form the output, no spaces or newlines are inserted between the output strings, no newline is added after the last output string.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-#### `Text`
+### `Text`
 
 `<String>` Text of the link.
 
@@ -42,7 +42,7 @@ Add link for the step to display on the summary page of a run.
 - **Accept Pipeline Input By Property Name:** False ❌
 - **Accept Wildcard Characters:** False ❌
 
-#### `Title`
+### `Title`
 
 **\[Optional\]** `<String>` Title of the link.
 
@@ -51,7 +51,7 @@ Add link for the step to display on the summary page of a run.
 - **Accept Pipeline Input By Property Name:** False ❌
 - **Accept Wildcard Characters:** False ❌
 
-#### `Uri`
+### `Uri`
 
 `<String>` URI of the link.
 
@@ -62,6 +62,6 @@ Add link for the step to display on the summary page of a run.
 - **Alias:**
   - `Url`
 
-### Output
+## Output
 
 `<Void>`
