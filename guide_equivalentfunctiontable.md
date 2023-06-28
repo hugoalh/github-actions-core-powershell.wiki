@@ -11,17 +11,17 @@
 | **`Add-StepSummaryLink`** |  |  | `GITHUB_STEP_SUMMARY` |
 | **`Add-StepSummarySubscriptText`** |  |  | `GITHUB_STEP_SUMMARY` |
 | **`Add-StepSummarySuperscriptText`** |  |  | `GITHUB_STEP_SUMMARY` |
-| **`Disable-EchoingCommands`** | `core.setCommandEcho` | `echo` |  |
-| **`Disable-ProcessingCommands`** |  | `stop-commands` |  |
-| **`Enable-EchoingCommands`** | `core.setCommandEcho` | `echo` |  |
-| **`Enable-ProcessingCommands`** |  | `{endtoken}` |  |
+| **`Disable-StdOutCommandEcho`** | `core.setCommandEcho` | `echo` |  |
+| **`Disable-StdOutCommandProcess`** |  | `stop-commands` |  |
+| **`Enable-StdOutCommandEcho`** | `core.setCommandEcho` | `echo` |  |
+| **`Enable-StdOutCommandProcess`** |  | `{endtoken}` |  |
 | **`Enter-LogGroup`** | `core.startGroup` | `group` |  |
 | **`Exit-LogGroup`** | `core.endGroup` | `endgroup` |  |
 | **`Expand-ToolCacheCompressedFile`** | `toolCache.extract7z` / `toolCache.extractTar` / `toolCache.extractXar` / `toolCache.extractZip` |  |  |
 | **`Export-Artifact`** | `artifact.artifactClient.uploadArtifact` |  |  |
 | **`Find-ToolCache`** | `toolCache.find` / `toolCache.findAllVersions` |  |  |
 | **`Get-Input`** | `core.getInput` |  | `INPUT_{NAME}` |
-| **`Get-IsDebug`** | `core.isDebug` |  | `RUNNER_DEBUG` |
+| **`Get-DebugStatus`** | `core.isDebug` |  | `RUNNER_DEBUG` |
 | **`Get-OpenIdConnectToken`** | `core.getIDToken` |  |  |
 | **`Get-State`** | `core.getState` |  | `STATE_{NAME}` |
 | **`Get-StepSummary`** |  |  | `GITHUB_STEP_SUMMARY` |

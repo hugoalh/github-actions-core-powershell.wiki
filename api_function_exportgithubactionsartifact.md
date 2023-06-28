@@ -11,10 +11,10 @@
 
 ```ps1
 # Parameter Set: LiteralPath
-Export-GitHubActionsArtifact [-Name] <String> -LiteralPath <String[]> [-BaseRoot <String>] [-ContinueOnIssue] [-RetentionTime <Byte>]
+Export-GitHubActionsArtifact [-Name] <String> -LiteralPath <String[]> [-BaseRoot <String>] [-ContinueOnIssue] [-RetentionTime <Int16>]
 
 # Parameter Set: Path (Default)
-Export-GitHubActionsArtifact [-Name] <String> [-Path] <String[]> [-BaseRoot <String>] [-ContinueOnIssue] [-RetentionTime <Byte>]
+Export-GitHubActionsArtifact [-Name] <String> [-Path] <String[]> [-BaseRoot <String>] [-ContinueOnIssue] [-RetentionTime <Int16>]
 ```
 
 Export artifact to persist the data and/or share with the future jobs in the same workflow.
@@ -100,7 +100,10 @@ Export artifact to persist the data and/or share with the future jobs in the sam
 
 ### `RetentionTime`
 
-**\[Optional\]** `<Byte>` Retention time of the artifact, by days in range 1\~90.
+- **(>= v1.6.0) \[Optional\]** `<Int16>` Retention time of the artifact, by days in range 1\~364.
+- **(< v1.6.0) \[Optional\]** `<Byte>` Retention time of the artifact, by days in range 1\~90.
+
+•
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌

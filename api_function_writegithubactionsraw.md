@@ -9,7 +9,7 @@
 Write-GitHubActionsRaw [-InputObject] <Any> [-GroupTitle <String>]
 ```
 
-Print anything to the log without accidentally execute any commands.
+Print anything to the log without accidentally execute any stdout command.
 
 ## Parameter
 
