@@ -86,6 +86,7 @@
 - [`Expand-GitHubActionsToolCacheFile`](./api_function_expandgithubactionstoolcachecompressedfile)
 - [`Export-GitHubActionsCache`](./api_function_savegithubactionscache)
 - [`Get-GitHubActionsEvent`](./api_function_getgithubactionswebhookeventpayload)
+- [`Get-GitHubActionsEventPayload`](./api_function_getgithubactionswebhookeventpayload)
 - [`Get-GitHubActionsIsDebug`](./api_function_getgithubactionsdebugstatus)
 - [`Get-GitHubActionsOidcToken`](./api_function_getgithubactionsopenidconnecttoken)
 - [`Get-GitHubActionsPayload`](./api_function_getgithubactionswebhookeventpayload)

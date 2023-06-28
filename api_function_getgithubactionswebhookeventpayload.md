@@ -4,6 +4,7 @@
 - **In Version:** >= v0.3.0
 - **Alias:**
   - `Get-GitHubActionsEvent`
+  - **(>= v1.6.0)** `Get-GitHubActionsEventPayload`
   - `Get-GitHubActionsPayload`
   - `Get-GitHubActionsWebhookEvent`
   - `Get-GitHubActionsWebhookPayload`
