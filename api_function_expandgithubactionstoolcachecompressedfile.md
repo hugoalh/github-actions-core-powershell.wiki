@@ -15,7 +15,7 @@
 Expand-GitHubActionsToolCacheCompressedFile [-File] <String> [-Destination <String>] [-Method <String>] [-7zrPath <String>] [-Flag <String>]
 ```
 
-Expand a compressed archive/file.
+Expand an archive or a compressed file.
 
 ## Parameter
 
@@ -23,7 +23,7 @@ Expand a compressed archive/file.
 
 **\[Optional\]** `<String>` Literal path of the 7zr application, for long path support (only when parameter `Method` is `7z`).
 
-Most `.7z` archives do not have this problem, if `.7z` archive contains very long path, pass the path to 7zr which will gracefully handle long paths, by default 7zdec is used because it is a very small program and is bundled with the GitHub Actions NodeJS toolkit, however it does not support long paths, 7zr is the reduced command line interface, it is smaller than the full command line interface, and it does support long paths, at the time of this writing, it is freely available from the LZMA SDK that is available on the 7-Zip website, be sure to check the current license agreement, if 7zr is bundled with your action, then the path to 7zr can be pass to this function.
+Most of the `.7z` archives do not have this problem, if `.7z` archive contains very long path, pass the path to 7zr which will gracefully handle long paths, by default 7zdec is used because it is a very small program and is bundled with the GitHub Actions NodeJS toolkit, however it does not support long paths, 7zr is the reduced command line interface, it is smaller than the full command line interface, and it does support long paths, at the time of this writing, it is freely available from the LZMA SDK that is available on the 7-Zip website, be sure to check the current license agreement, if 7zr is bundled with your action, then the path to 7zr can be pass to this function.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -43,7 +43,7 @@ Most `.7z` archives do not have this problem, if `.7z` archive contains very lon
 
 ### `File`
 
-`<String>` Path of the compressed archive/file.
+`<String>` Path of the archive or the compressed file.
 
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔
@@ -65,7 +65,7 @@ Most `.7z` archives do not have this problem, if `.7z` archive contains very lon
 
 ### `Method`
 
-**\[Optional\]** `<String>` Method to expand compressed archive/file; Define this parameter will enforce to use defined method.
+**\[Optional\]** `<String>` Method to expand the archive or the compressed file; Define this parameter will enforce to use the defined method.
 
 - **Accept Value:**
   - `7z`
