@@ -8,7 +8,7 @@
 ## Description
 
 ```ps1
-Register-GitHubActionsToolCacheDirectory [-Source] <String> [-Name] <String> [-Version] <String> [-Architecture <String>]
+Register-GitHubActionsToolCacheDirectory [-Source] <String> [-Name] <String> [-Version] <SemVer> [-Architecture <String>]
 ```
 
 Register a tool directory to cache and install in the tool cache.
@@ -50,7 +50,7 @@ Register a tool directory to cache and install in the tool cache.
 
 ### `Version`
 
-`<String>` Version for the tool, by Semantic Versioning (SemVer).
+`<SemVer>` Version for the tool, by Semantic Versioning (SemVer).
 
 - **Position:** 2
 - **Accept Pipeline Input:** False ❌
