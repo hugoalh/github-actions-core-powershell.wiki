@@ -6,8 +6,8 @@
 - **In Version:** >= v0.5.0
 - **Alias:**
   - `Expand-GitHubActionsToolCacheArchive`
-  - `Expand-GitHubActionsToolCacheCompressedArchive`
-  - `Expand-GitHubActionsToolCacheFile`
+  - **(v0.5.0 \~ v1.5.X)** `Expand-GitHubActionsToolCacheCompressedArchive` 👎
+  - **(v0.5.0 \~ v1.5.X)** `Expand-GitHubActionsToolCacheFile` 👎
 
 ## Description
 
