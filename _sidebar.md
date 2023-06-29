@@ -26,6 +26,8 @@
 - [`Add-GitHubActionsStepSummaryLink`](./api_function_addgithubactionsstepsummarylink)
 - [`Add-GitHubActionsStepSummarySubscriptText`](./api_function_addgithubactionsstepsummarysubscripttext)
 - [`Add-GitHubActionsStepSummarySuperscriptText`](./api_function_addgithubactionsstepsummarysuperscripttext)
+- [`ConvertFrom-GitHubActionsCsvM`](./api_function_convertfromgithubactionscsvm)
+- [`ConvertFrom-GitHubActionsCsvS`](./api_function_convertfromgithubactionscsvs)
 - [`Disable-GitHubActionsStdOutCommandEcho`](./api_function_disablegithubactionsstdoutcommandecho)
 - [`Disable-GitHubActionsStdOutCommandProcess`](./api_function_disablegithubactionsstdoutcommandprocess)
 - [`Enable-GitHubActionsStdOutCommandEcho`](./api_function_enablegithubactionsstdoutcommandecho)
