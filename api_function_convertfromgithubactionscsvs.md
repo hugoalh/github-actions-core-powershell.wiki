@@ -1,6 +1,6 @@
 # `ConvertFrom-GitHubActionsCsvS`
 
-> **⚠ Important:** Do not confused with function [`ConvertFrom-GitHubActionsCsvM`](./api_function_convertfromgithubactionscsvm)
+> **⚠ Important:** Do not confused with function [`ConvertFrom-GitHubActionsCsvM`](./api_function_convertfromgithubactionscsvm)!
 
 - **Type:** Function
 - **In Version:** >= v1.6.0
