@@ -6,7 +6,7 @@
 ## Description
 
 ```ps1
-Write-GitHubActionsDebug [-Message] <String>
+Write-GitHubActionsDebug [-Message] <String> [-SkipEmptyLine] [-PassThru]
 ```
 
 Prints a debug message to the log.
@@ -24,6 +24,23 @@ Prints a debug message to the log.
 - **Alias:**
   - `Content`
 
+### `PassThru`
+
+**(>= v1.6.0) \[Optional\]** `<Switch>` Return the message. By default, this function does not generate any output.
+
+- **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
+
+### `SkipEmptyLine`
+
+**(>= v1.6.0) \[Optional\]** `<Switch>` Whether to skip empty line.
+
+- **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
+- **Alias:**
+  - `NoEmptyLine`
+
 ## Output
 
-`<Void>`
+- `<String>` When use the parameter `PassThru`, this function return the message.
+- `<Void>` By default, this function does not generate any output.

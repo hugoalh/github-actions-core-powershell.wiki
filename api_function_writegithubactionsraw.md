@@ -6,7 +6,7 @@
 ## Description
 
 ```ps1
-Write-GitHubActionsRaw [-InputObject] <Any> [-GroupTitle <String>]
+Write-GitHubActionsRaw [-InputObject] <Any> [-GroupTitle <String>] [-WriteIf] [-PassThru]
 ```
 
 Print anything to the log without accidentally execute any stdout command.
@@ -39,6 +39,22 @@ Print anything to the log without accidentally execute any stdout command.
   - `Message`
   - `Object`
 
+### `PassThru`
+
+**(>= v1.6.0) \[Optional\]** `<Switch>` Return the item. By default, this function does not generate any output.
+
+- **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
+
+### `WriteIf`
+
+**(>= v1.6.0) \[Optional\]** `<Boolean = True>` Log item based on specify condition.
+
+- **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** False ❌
+
 ## Output
 
-`<Void>`
+- `<Unknown>` When use the parameter `PassThru`, this function return the item.
+- `<Void>` By default, this function does not generate any output.
