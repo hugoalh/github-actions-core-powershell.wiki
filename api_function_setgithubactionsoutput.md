@@ -8,7 +8,7 @@
 ```ps1
 # Parameter Set: Multiple
 Set-GitHubActionsOutput
-  [-InputObject] <Hashtable / OrderedDictionary / PSCustomObject>
+  [-InputObject] <Hashtable / OrderedDictionary / PSCustomObject[]>
 
 # Parameter Set: Single (Default)
 Set-GitHubActionsOutput
@@ -22,7 +22,7 @@ Set output.
 
 ### `InputObject`
 
-`<Hashtable / OrderedDictionary / PSCustomObject>` Outputs.
+`<Hashtable / OrderedDictionary / PSCustomObject[]>` Outputs.
 
 - **Parameter Set:** Multiple
 - **Position:** 0
