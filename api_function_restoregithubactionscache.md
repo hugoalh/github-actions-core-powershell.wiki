@@ -11,10 +11,24 @@
 
 ```ps1
 # Parameter Set: LiteralPath
-Restore-GitHubActionsCache [-Key] <String[]> -LiteralPath <String[]> [-NotUseAzureSdk] [-DownloadConcurrency <Byte>] [-Timeout <UInt16>] [-SegmentTimeout <UInt16>] [-LookUp]
+Restore-GitHubActionsCache
+  [-Key] <String[]>
+  -LiteralPath <String[]>
+  [-NotUseAzureSdk]
+  [-DownloadConcurrency <Byte>]
+  [-Timeout <UInt16>]
+  [-SegmentTimeout <UInt16>]
+  [-LookUp]
 
 # Parameter Set: Path (Default)
-Restore-GitHubActionsCache [-Key] <String[]> [-Path] <String[]> [-NotUseAzureSdk] [-DownloadConcurrency <Byte>] [-Timeout <UInt16>] [-SegmentTimeout <UInt16>] [-LookUp]
+Restore-GitHubActionsCache
+  [-Key] <String[]>
+  [-Path] <String[]>
+  [-NotUseAzureSdk]
+  [-DownloadConcurrency <Byte>]
+  [-Timeout <UInt16>]
+  [-SegmentTimeout <UInt16>]
+  [-LookUp]
 ```
 
 Restore cache that shared the data from the past jobs in the same workflow.

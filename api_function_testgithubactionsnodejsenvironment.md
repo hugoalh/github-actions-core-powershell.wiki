@@ -8,7 +8,8 @@
 ## Description
 
 ```ps1
-Test-GitHubActionsNodeJsEnvironment [-Retest]
+Test-GitHubActionsNodeJsEnvironment
+  [-Retest]
 ```
 
 Test the current machine whether has compatible NodeJS environment; Test result always cache for reuse.

@@ -15,7 +15,9 @@
 ## Description
 
 ```ps1
-Add-GitHubActionsStepSummaryHeader [-Level] <Byte> [-Header] <String>
+Add-GitHubActionsStepSummaryHeader
+  [-Level] <Byte>
+  [-Header] <String>
 ```
 
 Add header for the step to display on the summary page of a run.

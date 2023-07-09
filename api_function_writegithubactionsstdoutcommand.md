@@ -8,7 +8,10 @@
 ## Description
 
 ```ps1
-Write-GitHubActionsStdOutCommand [-StdOutCommand] <String> [[-Value] <String>] [[-Parameter] <Hashtable>]
+Write-GitHubActionsStdOutCommand
+  [-StdOutCommand] <String>
+  [[-Value] <String>]
+  [[-Parameter] <Hashtable>]
 ```
 
 Write stdout command to communicate with the runner machine.

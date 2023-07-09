@@ -17,7 +17,13 @@
 ## Description
 
 ```ps1
-Add-GitHubActionsStepSummaryImage [-Uri] <String> [-Title <String>] [-AlternativeText <String>] [-Width <Int32>] [-Height <Int32>] [-NoNewLine]
+Add-GitHubActionsStepSummaryImage
+  [-Uri] <String>
+  [-Title <String>]
+  [-AlternativeText <String>]
+  [-Width <Int32>]
+  [-Height <Int32>]
+  [-NoNewLine]
 ```
 
 Add image for the step to display on the summary page of a run.

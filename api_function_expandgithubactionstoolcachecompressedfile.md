@@ -12,7 +12,12 @@
 ## Description
 
 ```ps1
-Expand-GitHubActionsToolCacheCompressedFile [-File] <String> [-Destination <String>] [-Method <String>] [-7zrPath <String>] [-Flag <String>]
+Expand-GitHubActionsToolCacheCompressedFile
+  [-File] <String>
+  [-Destination <String>]
+  [-Method <String>]
+  [-7zrPath <String>]
+  [-Flag <String>]
 ```
 
 Expand an archive or a compressed file.

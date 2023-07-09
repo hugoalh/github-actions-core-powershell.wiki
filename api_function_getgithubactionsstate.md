@@ -9,16 +9,28 @@
 
 ```ps1
 # Parameter Set: All
-Get-GitHubActionsState -All [-EmptyStringAsNull] [-Trim]
+Get-GitHubActionsState
+  -All
+  [-EmptyStringAsNull]
+  [-Trim]
 
 # Parameter Set: One (Default)
-Get-GitHubActionsState [-Name] <String> [-EmptyStringAsNull] [-Trim]
+Get-GitHubActionsState
+  [-Name] <String>
+  [-EmptyStringAsNull]
+  [-Trim]
 
 # Parameter Set: Prefix
-Get-GitHubActionsState -NamePrefix <String> [-EmptyStringAsNull] [-Trim]
+Get-GitHubActionsState
+  -NamePrefix <String>
+  [-EmptyStringAsNull]
+  [-Trim]
 
 # Parameter Set: Suffix
-Get-GitHubActionsState -NameSuffix <String> [-EmptyStringAsNull] [-Trim]
+Get-GitHubActionsState
+  -NameSuffix <String>
+  [-EmptyStringAsNull]
+  [-Trim]
 ```
 
 Get state.

@@ -9,7 +9,9 @@
 ## Description
 
 ```ps1
-Add-GitHubActionsSecretMask [-Value] <String> [-WithChunks]
+Add-GitHubActionsSecretMask
+  [-Value] <String>
+  [-WithChunks]
 ```
 
 Make a secret get masked from the log.

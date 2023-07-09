@@ -8,7 +8,13 @@
 ## Description
 
 ```ps1
-Test-GitHubActionsEnvironment [-Artifact] [-Cache] [-OpenIdConnect] [-ToolCache] [-Mandatory] [-MandatoryMessage <String>]
+Test-GitHubActionsEnvironment
+  [-Artifact]
+  [-Cache]
+  [-OpenIdConnect]
+  [-ToolCache]
+  [-Mandatory]
+  [-MandatoryMessage <String>]
 ```
 
 Test the current process whether is executing inside the GitHub Actions environment.

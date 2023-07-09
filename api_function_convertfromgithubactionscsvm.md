@@ -8,7 +8,9 @@
 ## Description
 
 ```ps1
-ConvertFrom-GitHubActionsCsvM [-InputObject] <String> [-AsHashtable]
+ConvertFrom-GitHubActionsCsvM
+  [-InputObject] <String>
+  [-AsHashtable]
 ```
 
 Convert a CSVM-formatted string to a collection of custom objects or a collection of hashtables.

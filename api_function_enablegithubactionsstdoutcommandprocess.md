@@ -26,7 +26,8 @@
 ## Description
 
 ```ps1
-Enable-GitHubActionsStdOutCommandProcess [-EndToken] <String>
+Enable-GitHubActionsStdOutCommandProcess
+  [-EndToken] <String>
 ```
 
 Enable process all of the stdout commands, to allow execute any stdout command.

@@ -8,7 +8,14 @@
 ## Description
 
 ```ps1
-Write-GitHubActionsWarning [-Message] <String> [-File <String>] [-Line <UInt32>] [-Column <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>]
+Write-GitHubActionsWarning
+  [-Message] <String>
+  [-File <String>]
+  [-Line <UInt32>]
+  [-Column <UInt32>]
+  [-EndLine <UInt32>]
+  [-EndColumn <UInt32>]
+  [-Title <String>]
 ```
 
 Prints a warning message to the log.

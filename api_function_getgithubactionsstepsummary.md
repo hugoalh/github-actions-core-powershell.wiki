@@ -7,10 +7,12 @@
 
 ```ps1
 # Parameter Set: Content (Default)
-Get-GitHubActionsStepSummary [-Raw]
+Get-GitHubActionsStepSummary
+  [-Raw]
 
 # Parameter Set: Sizes
-Get-GitHubActionsStepSummary -Sizes
+Get-GitHubActionsStepSummary
+  -Sizes
 ```
 
 Get the step summary.

@@ -6,7 +6,11 @@
 ## Description
 
 ```ps1
-Write-GitHubActionsRaw [-InputObject] <Any> [-GroupTitle <String>] [-WriteIf] [-PassThru]
+Write-GitHubActionsRaw
+  [-InputObject] <Any>
+  [-GroupTitle <String>]
+  [-WriteIf <Boolean>]
+  [-PassThru]
 ```
 
 Print anything to the log without accidentally execute any stdout command.

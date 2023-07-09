@@ -11,10 +11,18 @@
 
 ```ps1
 # Parameter Set: LiteralPath
-Save-GitHubActionsCache [-Key] <String> -LiteralPath <String[]> [-UploadChunkSizes <UInt32>] [-UploadConcurrency <Byte>]
+Save-GitHubActionsCache
+  [-Key] <String>
+  -LiteralPath <String[]>
+  [-UploadChunkSizes <UInt32>]
+  [-UploadConcurrency <Byte>]
 
 # Parameter Set: Path (Default)
-Save-GitHubActionsCache [-Key] <String> [-Path] <String[]> [-UploadChunkSizes <UInt32>] [-UploadConcurrency <Byte>]
+Save-GitHubActionsCache
+  [-Key] <String>
+  [-Path] <String[]>
+  [-UploadChunkSizes <UInt32>]
+  [-UploadConcurrency <Byte>]
 ```
 
 Save cache to persist the data and/or share with the future jobs in the same workflow.

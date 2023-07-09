@@ -11,10 +11,20 @@
 
 ```ps1
 # Parameter Set: LiteralPath
-Export-GitHubActionsArtifact [-Name] <String> -LiteralPath <String[]> [-BaseRoot <String>] [-ContinueOnIssue] [-RetentionTime <Int16>]
+Export-GitHubActionsArtifact
+  [-Name] <String>
+  -LiteralPath <String[]>
+  [-BaseRoot <String>]
+  [-ContinueOnIssue]
+  [-RetentionTime <Int16>]
 
 # Parameter Set: Path (Default)
-Export-GitHubActionsArtifact [-Name] <String> [-Path] <String[]> [-BaseRoot <String>] [-ContinueOnIssue] [-RetentionTime <Int16>]
+Export-GitHubActionsArtifact
+  [-Name] <String>
+  [-Path] <String[]>
+  [-BaseRoot <String>]
+  [-ContinueOnIssue]
+  [-RetentionTime <Int16>]
 ```
 
 Export artifact to persist the data and/or share with the future jobs in the same workflow.

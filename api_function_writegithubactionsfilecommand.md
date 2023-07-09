@@ -6,7 +6,10 @@
 ## Description
 
 ```ps1
-Write-GitHubActionsFileCommand [-FileCommand] <String> [-Name] <String> [-Value] <String>
+Write-GitHubActionsFileCommand
+  [-FileCommand] <String>
+  [-Name] <String>
+  [-Value] <String>
 ```
 
 Write file command to communicate with the runner machine.

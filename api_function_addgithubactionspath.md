@@ -6,7 +6,10 @@
 ## Description
 
 ```ps1
-Add-GitHubActionsPATH [-Path] <String[]> [-NoValidator] [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
+Add-GitHubActionsPATH
+  [-Path] <String[]>
+  [-NoValidator]
+  [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
 ```
 
 Add PATH to the current step and/or all of the subsequent steps in the current job.

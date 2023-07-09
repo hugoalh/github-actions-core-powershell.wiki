@@ -12,7 +12,8 @@
 ## Description
 
 ```ps1
-Get-GitHubActionsWebhookEventPayload [-AsHashtable]
+Get-GitHubActionsWebhookEventPayload
+  [-AsHashtable]
 ```
 
 Get the complete webhook event payload.

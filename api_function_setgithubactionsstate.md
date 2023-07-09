@@ -9,10 +9,13 @@
 
 ```ps1
 # Parameter Set: Multiple
-Set-GitHubActionsState [-InputObject] <Hashtable>
+Set-GitHubActionsState
+  [-InputObject] <Hashtable / OrderedDictionary / PSCustomObject>
 
 # Parameter Set: Single (Default)
-Set-GitHubActionsState [-Name] <String> [-Value] <String>
+Set-GitHubActionsState
+  [-Name] <String>
+  [-Value] <String>
 ```
 
 Set state.
@@ -21,7 +24,7 @@ Set state.
 
 ### `InputObject`
 
-`<Hashtable>` States.
+`<Hashtable / OrderedDictionary / PSCustomObject>` States.
 
 - **Parameter Set:** Multiple
 - **Position:** 0

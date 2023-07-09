@@ -7,16 +7,30 @@
 
 ```ps1
 # Parameter Set: All
-Get-GitHubActionsInput -All [-EmptyStringAsNull] [-Trim]
+Get-GitHubActionsInput
+  -All
+  [-EmptyStringAsNull]
+  [-Trim]
 
 # Parameter Set: One (Default)
-Get-GitHubActionsInput [-Name] <String> [-Mandatory] [-MandatoryMessage <String>] [-EmptyStringAsNull] [-Trim]
+Get-GitHubActionsInput
+  [-Name] <String>
+  [-Mandatory]
+  [-MandatoryMessage <String>]
+  [-EmptyStringAsNull]
+  [-Trim]
 
 # Parameter Set: Prefix
-Get-GitHubActionsInput -NamePrefix <String> [-EmptyStringAsNull] [-Trim]
+Get-GitHubActionsInput
+  -NamePrefix <String>
+  [-EmptyStringAsNull]
+  [-Trim]
 
 # Parameter Set: Suffix
-Get-GitHubActionsInput -NameSuffix <String> [-EmptyStringAsNull] [-Trim]
+Get-GitHubActionsInput
+  -NameSuffix <String>
+  [-EmptyStringAsNull]
+  [-Trim]
 ```
 
 Get input.

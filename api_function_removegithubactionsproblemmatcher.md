@@ -6,7 +6,8 @@
 ## Description
 
 ```ps1
-Remove-GitHubActionsProblemMatcher [-Owner] <String[]>
+Remove-GitHubActionsProblemMatcher
+  [-Owner] <String[]>
 ```
 
 Remove problem matcher.

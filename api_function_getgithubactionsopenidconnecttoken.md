@@ -10,7 +10,8 @@
 ## Description
 
 ```ps1
-Get-GitHubActionsOpenIdConnectToken [[-Audience] <String>]
+Get-GitHubActionsOpenIdConnectToken
+  [[-Audience] <String>]
 ```
 
 Interact with the GitHub OpenID Connect (OIDC) provider and get a JSON Web Token (JWT) ID token which would help to get access token from third party cloud providers.

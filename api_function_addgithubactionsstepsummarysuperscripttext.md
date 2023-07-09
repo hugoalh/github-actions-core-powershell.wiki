@@ -17,7 +17,9 @@
 ## Description
 
 ```ps1
-Add-GitHubActionsStepSummarySuperscriptText [-Text] <String> [-NoNewLine]
+Add-GitHubActionsStepSummarySuperscriptText
+  [-Text] <String>
+  [-NoNewLine]
 ```
 
 Add superscript text for the step to display on the summary page of a run.

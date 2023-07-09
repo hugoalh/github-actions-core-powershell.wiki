@@ -17,7 +17,9 @@
 ## Description
 
 ```ps1
-Add-GitHubActionsStepSummary [-Value] <String[]> [-NoNewLine]
+Add-GitHubActionsStepSummary
+  [-Value] <String[]>
+  [-NoNewLine]
 ```
 
 Add some GitHub flavored Markdown for the step to display on the summary page of a run.

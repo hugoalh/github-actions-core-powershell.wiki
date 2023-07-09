@@ -26,7 +26,8 @@
 ## Description
 
 ```ps1
-Disable-GitHubActionsStdOutCommandProcess [[-EndToken] <String>]
+Disable-GitHubActionsStdOutCommandProcess
+  [[-EndToken] <String>]
 ```
 
 Disable process all of the stdout commands, to allow log anything without accidentally execute any stdout command.

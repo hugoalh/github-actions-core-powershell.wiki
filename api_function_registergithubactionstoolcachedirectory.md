@@ -8,7 +8,11 @@
 ## Description
 
 ```ps1
-Register-GitHubActionsToolCacheDirectory [-Source] <String> [-Name] <String> [-Version] <SemVer> [-Architecture <String>]
+Register-GitHubActionsToolCacheDirectory
+  [-Source] <String>
+  [-Name] <String>
+  [-Version] <SemVer>
+  [-Architecture <String>]
 ```
 
 Register a tool directory to cache and install in the tool cache.

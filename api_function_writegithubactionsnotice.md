@@ -8,7 +8,14 @@
 ## Description
 
 ```ps1
-Write-GitHubActionsNotice [-Message] <String> [-File <String>] [-Line <UInt32>] [-Column <UInt32>] [-EndLine <UInt32>] [-EndColumn <UInt32>] [-Title <String>]
+Write-GitHubActionsNotice
+  [-Message] <String>
+  [-File <String>]
+  [-Line <UInt32>]
+  [-Column <UInt32>]
+  [-EndLine <UInt32>]
+  [-EndColumn <UInt32>]
+  [-Title <String>]
 ```
 
 Prints a notice message to the log.

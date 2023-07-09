@@ -8,7 +8,10 @@
 ## Description
 
 ```ps1
-Find-GitHubActionsToolCache [-Name] <String> [-Version <SemVer>] [-Architecture <String>]
+Find-GitHubActionsToolCache
+  [-Name] <String>
+  [-Version <SemVer>]
+  [-Architecture <String>]
 ```
 
 Find the path of a tool in the local installed tool cache.

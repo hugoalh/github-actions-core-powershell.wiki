@@ -7,10 +7,12 @@
 
 ```ps1
 # Parameter Set: LiteralPath
-Add-GitHubActionsProblemMatcher -LiteralPath <String[]>
+Add-GitHubActionsProblemMatcher
+  -LiteralPath <String[]>
 
 # Parameter Set: Path (Default)
-Add-GitHubActionsProblemMatcher [-Path] <String[]>
+Add-GitHubActionsProblemMatcher
+  [-Path] <String[]>
 ```
 
 Add problem matcher to scan the logs by specified regular expression patterns and automatically surface that information prominently in the user interface, both annotation and log decoration will create when a match is detected. For more information, please visit https://github.com/actions/toolkit/blob/main/docs/problem-matchers.md.

@@ -11,10 +11,15 @@
 
 ```ps1
 # Parameter Set: All
-Import-GitHubActionsArtifact -All [-Destination <String>]
+Import-GitHubActionsArtifact
+  -All
+  [-Destination <String>]
 
 # Parameter Set: Single (Default)
-Import-GitHubActionsArtifact [-Name] <String> [-CreateSubfolder] [-Destination <String>]
+Import-GitHubActionsArtifact
+  [-Name] <String>
+  [-CreateSubfolder]
+  [-Destination <String>]
 ```
 
 Import artifact that shared the data from the past jobs in the same workflow.

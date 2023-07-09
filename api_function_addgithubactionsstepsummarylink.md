@@ -17,7 +17,11 @@
 ## Description
 
 ```ps1
-Add-GitHubActionsStepSummaryLink [-Text] <String> [-Uri] <String> [-Title <String>] [-NoNewLine]
+Add-GitHubActionsStepSummaryLink
+  [-Text] <String>
+  [-Uri] <String>
+  [-Title <String>]
+  [-NoNewLine]
 ```
 
 Add link for the step to display on the summary page of a run.

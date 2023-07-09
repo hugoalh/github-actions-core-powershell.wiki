@@ -8,7 +8,11 @@
 ## Description
 
 ```ps1
-Invoke-ToolCacheToolDownloader [-Uri] <Uri> [-Destination <String>] [-Authorization <String>] [-Header <Hashtable>]
+Invoke-ToolCacheToolDownloader
+  [-Uri] <Uri>
+  [-Destination <String>]
+  [-Authorization <String>]
+  [-Header <Hashtable>]
 ```
 
 Download a tool from URI and stream it into a file.

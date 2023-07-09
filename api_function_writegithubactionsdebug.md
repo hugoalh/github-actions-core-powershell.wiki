@@ -6,7 +6,10 @@
 ## Description
 
 ```ps1
-Write-GitHubActionsDebug [-Message] <String> [-SkipEmptyLine] [-PassThru]
+Write-GitHubActionsDebug
+  [-Message] <String>
+  [-SkipEmptyLine]
+  [-PassThru]
 ```
 
 Prints a debug message to the log.
