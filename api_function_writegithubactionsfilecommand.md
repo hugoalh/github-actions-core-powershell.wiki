@@ -28,6 +28,7 @@ Write file command to communicate with the runner machine.
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - **(>= v1.2.0)** `LiteralPath` (LEGACY)
+  - **(>= v1.2.0)** `Path` (LEGACY)
 
 ### `Name`
 
