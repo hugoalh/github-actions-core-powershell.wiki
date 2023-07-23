@@ -17,7 +17,7 @@ Expand-GitHubActionsToolCacheCompressedFile
   [-Destination <String>]
   [-Method <String>]
   [-7zrPath <String>]
-  [-Flag <String>]
+  [-Flag <String[]>]
 ```
 
 Expand an archive or a compressed file.
@@ -59,7 +59,10 @@ Most of the `.7z` archives do not have this problem, if `.7z` archive contains v
 
 ### `Flag`
 
-**\[Optional\]** `<String>` Flag to use for expand (only when parameter `Method` is `Tar` or `Xar`).
+- **(>= v1.7.0) \[Optional\]** `<String[]>` Flags to use for expand (only when parameter `Method` is `Tar` or `Xar`).
+- **(< v1.7.0) \[Optional\]** `<String>` Flag to use for expand (only when parameter `Method` is `Tar` or `Xar`).
+
+•
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌

@@ -10,9 +10,9 @@
 Get-GitHubActionsStepSummary
   [-Raw]
 
-# Parameter Set: Sizes
+# Parameter Set: Size
 Get-GitHubActionsStepSummary
-  -Sizes
+  -Size
 ```
 
 Get the step summary.
@@ -27,18 +27,18 @@ Get the step summary.
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-### `Sizes`
+### `Size`
 
-`<Switch>` Whether to get the sizes of the step summary instead of the contents of the step summary.
+`<Switch>` Whether to get the size of the step summary instead of the contents of the step summary.
 
-- **Parameter Set:** Sizes
+- **Parameter Set:** Size
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 - **Alias:**
-  - `Size`
+  - `Sizes`
 
 ## Output
 
 - **Content:** `<String>` Step summary with the entire contents in one string.
 - **Content:** `<String[]>` Step summary with the entire contents in multiple strings separated by newline characters.
-- **Sizes:** `<UInt32>` Sizes of the step summary.
+- **Size:** `<UInt32>` Size of the step summary.

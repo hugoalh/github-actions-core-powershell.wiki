@@ -23,14 +23,14 @@ Test the current process whether is executing inside the GitHub Actions environm
 
 ### `Artifact`
 
-**\[Optional\]** `<Switch>` Also test whether has artifact resources.
+**\[Optional\]** `<Switch>` Also test whether have artifact resources.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
 ### `Cache`
 
-**\[Optional\]** `<Switch>` Also test whether has cache resources.
+**\[Optional\]** `<Switch>` Also test whether have cache resources.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -63,7 +63,7 @@ Test the current process whether is executing inside the GitHub Actions environm
 
 ### `OpenIdConnect`
 
-**\[Optional\]** `<Switch>` Also test whether has OpenID Connect (OIDC) resources.
+**\[Optional\]** `<Switch>` Also test whether have OpenID Connect (OIDC) resources.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -72,7 +72,7 @@ Test the current process whether is executing inside the GitHub Actions environm
 
 ### `ToolCache`
 
-**\[Optional\]** `<Switch>` Also test whether has tool cache resources.
+**\[Optional\]** `<Switch>` Also test whether have tool cache resources.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
@@ -81,7 +81,7 @@ Test the current process whether is executing inside the GitHub Actions environm
 
 > **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
 
-**(< v1.4.0) \[Optional\]** `<Switch>` Also test whether has step summary resources.
+**(< v1.4.0) \[Optional\]** `<Switch>` Also test whether have step summary resources.
 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌

@@ -14,7 +14,7 @@ GitHub Actions environment variable scopes.
 
 ## Example
 
-```ps1
-[GitHubActionsEnvironmentVariableScopes]3
-#=> Current, Subsequent
-```
+- ```ps1
+  [GitHubActionsEnvironmentVariableScopes]3
+  #=> Current, Subsequent
+  ```

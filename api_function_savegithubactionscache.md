@@ -14,14 +14,14 @@
 Save-GitHubActionsCache
   [-Key] <String>
   -LiteralPath <String[]>
-  [-UploadChunkSizes <UInt32>]
+  [-UploadChunkSize <UInt32>]
   [-UploadConcurrency <Byte>]
 
 # Parameter Set: Path (Default)
 Save-GitHubActionsCache
   [-Key] <String>
   [-Path] <String[]>
-  [-UploadChunkSizes <UInt32>]
+  [-UploadChunkSize <UInt32>]
   [-UploadConcurrency <Byte>]
 ```
 
@@ -78,7 +78,7 @@ Save cache to persist the data and/or share with the future jobs in the same wor
 
 > **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
 
-### `UploadChunkSizes`
+### `UploadChunkSize`
 
 **\[Optional\]** `<UInt32>` Maximum chunk size of the cache, by KB in range 1KB\~1GB (i.e.: 1\~1048576).
 
@@ -92,7 +92,7 @@ Save cache to persist the data and/or share with the future jobs in the same wor
 - **Alias:**
   - `ChunkSize`
   - `ChunkSizes`
-  - `UploadChunkSize`
+  - `UploadChunkSizes`
 
 ### `UploadConcurrency`
 
@@ -110,4 +110,4 @@ Save cache to persist the data and/or share with the future jobs in the same wor
 
 ## Output
 
-`<String>` ID of the cache.
+`<UInt64>` ID of the cache.

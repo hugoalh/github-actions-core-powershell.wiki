@@ -43,7 +43,7 @@ Download a tool from URI and stream it into a file.
 
 ### `Header`
 
-**\[Optional\]** `<Hashtable>` Header of the URI request.
+**\[Optional\]** `<Hashtable>` Headers of the URI request.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌

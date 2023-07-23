@@ -55,4 +55,4 @@ Find the path of a tool in the local installed tool cache.
 ## Output
 
 - `<String>` Absolute path of a version of a tool.
-- `<String[]>` Absolute paths of all of the versions of a tool.
+- `<String[]>` Absolute path of all of the versions of a tool.
