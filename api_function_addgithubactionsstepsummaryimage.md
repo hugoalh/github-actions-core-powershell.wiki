@@ -1,6 +1,6 @@
 # `Add-GitHubActionsStepSummaryImage`
 
-> **⚠ Important:** Do not confused with functions:
+> **⚠️ Important:** Do not confused with functions:
 >
 > - [`Add-GitHubActionsStepSummary`](./api_function_addgithubactionsstepsummary)
 > - [`Add-GitHubActionsStepSummaryHeader`](./api_function_addgithubactionsstepsummaryheader)
@@ -28,7 +28,7 @@ Add-GitHubActionsStepSummaryImage
 
 Add image for the step to display on the summary page of a run.
 
-> **⚠ Important:** Not support reference image!
+> **⚠️ Important:** Not support reference image!
 
 ## Parameter
 

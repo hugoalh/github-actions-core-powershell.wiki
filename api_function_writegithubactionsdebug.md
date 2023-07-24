@@ -21,8 +21,8 @@ Prints a debug message to the log.
 `<String>` Message that need to log at debug level.
 
 - **Position:** 0
-- **Accept Pipeline Input:** True ✔
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input:** True ✔️
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Content`

@@ -39,7 +39,7 @@ Export artifact to persist the data and/or share with the future jobs in the sam
   - LiteralPath
   - Path
 - **Position:** Named
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Alias:**
   - `ContinueOnIssue`
 
@@ -50,7 +50,7 @@ Export artifact to persist the data and/or share with the future jobs in the sam
 - **Parameter Set:** LiteralPath
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `LiteralFile`
@@ -60,7 +60,7 @@ Export artifact to persist the data and/or share with the future jobs in the sam
   - `PSPath`
   - `PSPaths`
 
-> **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
+> **⚠️ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
 
 ### `Name`
 
@@ -71,7 +71,7 @@ Export artifact to persist the data and/or share with the future jobs in the sam
   - Path
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 
 ### `Path`
@@ -81,14 +81,14 @@ Export artifact to persist the data and/or share with the future jobs in the sam
 - **Parameter Set:** Path
 - **Position:** 1
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
-- **Accept Wildcard Characters:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
+- **Accept Wildcard Characters:** True ✔️
 - **Alias:**
   - `File`
   - `Files`
   - `Paths`
 
-> **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
+> **⚠️ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
 
 ### `RetentionDays`
 
@@ -100,7 +100,7 @@ Export artifact to persist the data and/or share with the future jobs in the sam
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Alias:**
   - **(>= v0.5.0)** `RetentionDay`
   - **(>= v0.5.0)** `RetentionTime`
@@ -118,7 +118,7 @@ Export artifact to persist the data and/or share with the future jobs in the sam
   ```
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - **(>= v0.5.0)** `BaseRoot`

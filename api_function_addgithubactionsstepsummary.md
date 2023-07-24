@@ -1,6 +1,6 @@
 # `Add-GitHubActionsStepSummary`
 
-> **⚠ Important:** Do not confused with functions:
+> **⚠️ Important:** Do not confused with functions:
 >
 > - [`Add-GitHubActionsStepSummaryHeader`](./api_function_addgithubactionsstepsummaryheader)
 > - [`Add-GitHubActionsStepSummaryImage`](./api_function_addgithubactionsstepsummaryimage)
@@ -35,15 +35,15 @@ When a run's job finished, the summaries for all steps in a job are grouped toge
 **\[Optional\]** `<Switch>` Whether to not add a new line or carriage return to the content; The string representations of the input objects are concatenated to form the output, no spaces or newlines are inserted between the output strings, no newline is added after the last output string.
 
 - **Position:** Named
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 
 ### `Value`
 
 `<String[]>` Contents of the step summary.
 
 - **Position:** 0
-- **Accept Pipeline Input:** True ✔
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input:** True ✔️
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Content`

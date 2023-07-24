@@ -23,8 +23,8 @@ Make a secret get masked from the log.
 `<String>` A secret that need to get masked from the log.
 
 - **Position:** 0
-- **Accept Pipeline Input:** True ✔
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input:** True ✔️
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Key`
@@ -36,7 +36,7 @@ Make a secret get masked from the log.
 **\[Optional\]** `<Switch>` Whether to split a secret into chunks to well make a secret get masked from the log.
 
 - **Position:** Named
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Alias:**
   - `Advance`
   - `Advanced`

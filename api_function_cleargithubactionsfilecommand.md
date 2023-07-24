@@ -24,7 +24,7 @@ Clear file command.
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `LiteralPath` (LEGACY)

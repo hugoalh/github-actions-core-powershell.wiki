@@ -40,7 +40,7 @@ Import artifact that shared the data from the past jobs in the same workflow.
 
 - **Parameter Set:** Single
 - **Position:** Named
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 
 ### `Destination`
 
@@ -55,7 +55,7 @@ Import artifact that shared the data from the past jobs in the same workflow.
   ```
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Dest`
@@ -68,8 +68,8 @@ Import artifact that shared the data from the past jobs in the same workflow.
 
 - **Parameter Set:** Single
 - **Position:** 0
-- **Accept Pipeline Input:** True ✔
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input:** True ✔️
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 
 ## Output

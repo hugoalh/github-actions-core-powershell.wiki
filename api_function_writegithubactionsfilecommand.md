@@ -24,7 +24,7 @@ Write file command to communicate with the runner machine.
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - **(>= v1.2.0)** `LiteralPath` (LEGACY)
@@ -36,7 +36,7 @@ Write file command to communicate with the runner machine.
 
 - **Position:** 1
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 
 ### `Value`
@@ -45,7 +45,7 @@ Write file command to communicate with the runner machine.
 
 - **Position:** 2
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 
 ## Output

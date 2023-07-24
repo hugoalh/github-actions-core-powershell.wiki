@@ -44,7 +44,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
   - Path
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Concurrency`
@@ -58,7 +58,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
   - Path
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Keys`
@@ -72,7 +72,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
 - **Parameter Set:** LiteralPath
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `LiteralFile`
@@ -82,7 +82,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
   - `PSPath`
   - `PSPaths`
 
-> **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
+> **⚠️ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
 
 ### `LookUp`
 
@@ -92,7 +92,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
   - LiteralPath
   - Path
 - **Position:** Named
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 
 ### `NotUseAzureSdk`
 
@@ -102,7 +102,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
   - LiteralPath
   - Path
 - **Position:** Named
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Alias:**
   - `NoAzureSdk`
 
@@ -113,14 +113,14 @@ Restore cache that shared the data from the past jobs in the same workflow.
 - **Parameter Set:** Path
 - **Position:** 1
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
-- **Accept Wildcard Characters:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
+- **Accept Wildcard Characters:** True ✔️
 - **Alias:**
   - `File`
   - `Files`
   - `Paths`
 
-> **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
+> **⚠️ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
 
 ### `SegmentTimeout`
 
@@ -130,7 +130,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
   - LiteralPath
   - Path
 - **Position:** Named
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 
 ### `Timeout`
 
@@ -140,7 +140,7 @@ Restore cache that shared the data from the past jobs in the same workflow.
   - LiteralPath
   - Path
 - **Position:** Named
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 
 ## Output
 

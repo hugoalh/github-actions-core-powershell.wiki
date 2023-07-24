@@ -26,7 +26,7 @@ Write stdout command to communicate with the runner machine.
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - **(>= v0.3.0)** `Command`
@@ -37,7 +37,7 @@ Write stdout command to communicate with the runner machine.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Alias:**
   - `Parameters`
   - `Properties`
@@ -49,7 +49,7 @@ Write stdout command to communicate with the runner machine.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Content`

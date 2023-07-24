@@ -1,6 +1,6 @@
 # `Set-GitHubActionsStepSummary`
 
-> **⚠ Important:** Do not confused with functions:
+> **⚠️ Important:** Do not confused with functions:
 >
 > - [`Add-GitHubActionsStepSummary`](./api_function_addgithubactionsstepsummary)
 > - [`Add-GitHubActionsStepSummaryHeader`](./api_function_addgithubactionsstepsummaryheader)
@@ -40,8 +40,8 @@ When a run's job finished, the summaries for all steps in a job are grouped toge
 `<String[]>` Contents of the step summary.
 
 - **Position:** 0
-- **Accept Pipeline Input:** True ✔
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input:** True ✔️
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Content`

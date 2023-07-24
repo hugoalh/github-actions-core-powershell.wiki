@@ -25,7 +25,7 @@ Register a tool directory to cache and install in the tool cache.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Arch`
@@ -36,7 +36,7 @@ Register a tool directory to cache and install in the tool cache.
 
 - **Position:** 1
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `ToolName`
@@ -47,7 +47,7 @@ Register a tool directory to cache and install in the tool cache.
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `SourceDirectory`
@@ -58,7 +58,7 @@ Register a tool directory to cache and install in the tool cache.
 
 - **Position:** 2
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `V`

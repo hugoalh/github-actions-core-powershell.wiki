@@ -1,6 +1,6 @@
 # `ConvertFrom-GitHubActionsCsvM`
 
-> **⚠ Important:** Do not confused with function [`ConvertFrom-GitHubActionsCsvS`](./api_function_convertfromgithubactionscsvs)!
+> **⚠️ Important:** Do not confused with function [`ConvertFrom-GitHubActionsCsvS`](./api_function_convertfromgithubactionscsvs)!
 
 - **Type:** Function
 - **In Version:** >= v1.6.0
@@ -31,7 +31,7 @@ Convert a CSVM-formatted string to a collection of custom objects or a collectio
 `<String>` CSVM string that need to convert from.
 
 - **Position:** 0
-- **Accept Pipeline Input:** True ✔
+- **Accept Pipeline Input:** True ✔️
 - **Accept Pipeline Input By Property Name:** False ❌
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**

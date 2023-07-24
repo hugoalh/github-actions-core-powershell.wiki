@@ -41,7 +41,7 @@ Most of the `.7z` archives do not have this problem, if `.7z` archive contains v
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Target`
@@ -51,8 +51,8 @@ Most of the `.7z` archives do not have this problem, if `.7z` archive contains v
 `<String>` Path of the archive or the compressed file.
 
 - **Position:** 0
-- **Accept Pipeline Input:** True ✔
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input:** True ✔️
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Source`
@@ -66,7 +66,7 @@ Most of the `.7z` archives do not have this problem, if `.7z` archive contains v
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Flags`
@@ -82,7 +82,7 @@ Most of the `.7z` archives do not have this problem, if `.7z` archive contains v
   - `Zip`
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 
 ## Output

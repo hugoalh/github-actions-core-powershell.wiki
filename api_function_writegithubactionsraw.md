@@ -35,8 +35,8 @@ Print anything to the log without accidentally execute any stdout command.
 `<Any>` Item that need to log.
 
 - **Position:** 0
-- **Accept Pipeline Input:** True ✔
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input:** True ✔️
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Alias:**
   - `Content`
   - `Input`

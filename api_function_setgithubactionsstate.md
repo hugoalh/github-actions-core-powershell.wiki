@@ -28,7 +28,7 @@ Set state.
 
 - **Parameter Set:** Multiple
 - **Position:** 0
-- **Accept Pipeline Input:** True ✔
+- **Accept Pipeline Input:** True ✔️
 - **Accept Pipeline Input By Property Name:** False ❌
 - **Alias:**
   - `Input`
@@ -41,7 +41,7 @@ Set state.
 - **Parameter Set:** Single
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Key`
@@ -53,7 +53,7 @@ Set state.
 - **Parameter Set:** Single
 - **Position:** 1
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 
 ## Output

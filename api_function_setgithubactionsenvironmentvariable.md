@@ -33,7 +33,7 @@ Set environment variable to the current step and/or all of the subsequent steps 
 
 - **Parameter Set:** Multiple
 - **Position:** 0
-- **Accept Pipeline Input:** True ✔
+- **Accept Pipeline Input:** True ✔️
 - **Accept Pipeline Input By Property Name:** False ❌
 - **Alias:**
   - `Input`
@@ -46,7 +46,7 @@ Set environment variable to the current step and/or all of the subsequent steps 
 - **Parameter Set:** Single
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Key`
@@ -56,7 +56,7 @@ Set environment variable to the current step and/or all of the subsequent steps 
 **\[Optional\]** `<Switch>` Whether to not format names of the environment variable to the upper case.
 
 - **Position:** Named
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Alias:**
   - `NoToUpperCase`
 
@@ -70,7 +70,7 @@ Set environment variable to the current step and/or all of the subsequent steps 
   ```
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Scopes`
@@ -82,7 +82,7 @@ Set environment variable to the current step and/or all of the subsequent steps 
 - **Parameter Set:** Single
 - **Position:** 1
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 
 ## Output

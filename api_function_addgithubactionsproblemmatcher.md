@@ -69,8 +69,8 @@ Problem matcher has specified schema:
 
 - **Parameter Set:** LiteralPath
 - **Position:** Named
-- **Accept Pipeline Input:** True ✔
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input:** True ✔️
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `LiteralFile`
@@ -86,9 +86,9 @@ Problem matcher has specified schema:
 
 - **Parameter Set:** Path
 - **Position:** 0
-- **Accept Pipeline Input:** True ✔
-- **Accept Pipeline Input By Property Name:** True ✔
-- **Accept Wildcard Characters:** True ✔
+- **Accept Pipeline Input:** True ✔️
+- **Accept Pipeline Input By Property Name:** True ✔️
+- **Accept Wildcard Characters:** True ✔️
 - **Alias:**
   - `File`
   - `Files`

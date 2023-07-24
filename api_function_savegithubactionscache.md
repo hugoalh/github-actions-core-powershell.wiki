@@ -38,7 +38,7 @@ Save cache to persist the data and/or share with the future jobs in the same wor
   - Path
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Name`
@@ -50,7 +50,7 @@ Save cache to persist the data and/or share with the future jobs in the same wor
 - **Parameter Set:** LiteralPath
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `LiteralFile`
@@ -60,7 +60,7 @@ Save cache to persist the data and/or share with the future jobs in the same wor
   - `PSPath`
   - `PSPaths`
 
-> **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
+> **⚠️ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
 
 ### `Path`
 
@@ -69,14 +69,14 @@ Save cache to persist the data and/or share with the future jobs in the same wor
 - **Parameter Set:** Path
 - **Position:** 1
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
-- **Accept Wildcard Characters:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
+- **Accept Wildcard Characters:** True ✔️
 - **Alias:**
   - `File`
   - `Files`
   - `Paths`
 
-> **⚠ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
+> **⚠️ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
 
 ### `UploadChunkSize`
 
@@ -87,7 +87,7 @@ Save cache to persist the data and/or share with the future jobs in the same wor
   - Path
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `ChunkSize`
@@ -103,7 +103,7 @@ Save cache to persist the data and/or share with the future jobs in the same wor
   - Path
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔
+- **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Concurrency`
