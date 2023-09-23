@@ -18,15 +18,18 @@ Clear file command.
 
 ### `FileCommand`
 
-`<String>` File command. (LEGACY: Literal path of the file command.)
+- **(>= v1.8.0)** `<String>` File command.
+- **(v1.7.X)** `<String>` File command. (LEGACY: Literal path of the file command.)
+
+•
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
-  - `LiteralPath` (LEGACY)
-  - `Path` (LEGACY)
+  - **(v1.7.X)** `LiteralPath` (LEGACY)
+  - **(v1.7.X)** `Path` (LEGACY)
 
 ## Output
 

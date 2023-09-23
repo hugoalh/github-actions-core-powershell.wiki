@@ -18,15 +18,18 @@ Write file command to communicate with the runner machine.
 
 ### `FileCommand`
 
-**(>= v1.4.0)** `<String>` File command. (LEGACY: Literal path of the file command.)
+- **(>= v1.8.0)** `<String>` File command.
+- **(v1.4.X \~ v1.7.X)** `<String>` File command. (LEGACY: Literal path of the file command.)
+
+•
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
-  - **(>= v1.2.0)** `LiteralPath` (LEGACY)
-  - **(>= v1.2.0)** `Path` (LEGACY)
+  - **(v1.2.X \~ v1.7.X)** `LiteralPath` (LEGACY)
+  - **(v1.2.X \~ v1.7.X)** `Path` (LEGACY)
 
 ### `Name`
 
