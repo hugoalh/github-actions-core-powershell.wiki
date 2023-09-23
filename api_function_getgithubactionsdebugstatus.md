@@ -5,13 +5,11 @@
 - **Alias:**
   - **(>= v0.3.0)** `Get-GitHubActionsIsDebug`
 
-## Description
-
-```ps1
-Get-GitHubActionsDebugStatus
-```
-
 Get the debug status of the runner.
+
+- ```ps1
+  Get-GitHubActionsDebugStatus
+  ```
 
 ## Parameter
 

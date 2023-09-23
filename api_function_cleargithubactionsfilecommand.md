@@ -5,16 +5,14 @@
 - **Alias:**
   - `Remove-GitHubActionsFileCommand`
 
-## Description
-
-```ps1
-Clear-GitHubActionsFileCommand
-  [-FileCommand] <String>
-```
-
 Clear file command.
 
 > **🅰️ Advanced:** This function is suitable for advanced users, useful when GitHub Actions has new file commands but this module has not include yet.
+
+- ```ps1
+  Clear-GitHubActionsFileCommand
+    [-FileCommand] <String>
+  ```
 
 ## Parameter
 

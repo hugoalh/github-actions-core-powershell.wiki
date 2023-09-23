@@ -5,17 +5,15 @@
 - **Type:** Function
 - **In Version:** >= v0.5.0
 
-## Description
-
-```ps1
-Invoke-ToolCacheToolDownloader
-  [-Uri] <Uri>
-  [-Destination <String>]
-  [-Authorization <String>]
-  [-Header <Hashtable>]
-```
-
 Download a tool from URI and stream it into a file.
+
+- ```ps1
+  Invoke-ToolCacheToolDownloader
+    [-Uri] <Uri>
+    [-Destination <String>]
+    [-Authorization <String>]
+    [-Header <Hashtable>]
+  ```
 
 ## Parameter
 

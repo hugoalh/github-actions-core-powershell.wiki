@@ -7,22 +7,21 @@
 - **Alias:**
   - `Restore-GitHubActionsArtifact`
 
-## Description
-
-```ps1
-# Parameter Set: All
-Import-GitHubActionsArtifact
-  -All
-  [-Destination <String>]
-
-# Parameter Set: Single (Default)
-Import-GitHubActionsArtifact
-  [-Name] <String>
-  [-CreateSubfolder]
-  [-Destination <String>]
-```
-
 Import artifact that shared the data from the past jobs in the same workflow.
+
+- ```ps1
+  # Parameter Set: Single (Default)
+  Import-GitHubActionsArtifact
+    [-Name] <String>
+    [-CreateSubfolder]
+    [-Destination <String>]
+  ```
+- ```ps1
+  # Parameter Set: All
+  Import-GitHubActionsArtifact
+    -All
+    [-Destination <String>]
+  ```
 
 ## Parameter
 

@@ -12,15 +12,13 @@
 - **Type:** Function
 - **In Version:** >= v0.5.0
 
-## Description
-
-```ps1
-Add-GitHubActionsStepSummaryHeader
-  [-Level] <Byte>
-  [-Header] <String>
-```
-
 Add header for the step to display on the summary page of a run.
+
+- ```ps1
+  Add-GitHubActionsStepSummaryHeader
+    [-Level] <Byte>
+    [-Header] <String>
+  ```
 
 ## Parameter
 

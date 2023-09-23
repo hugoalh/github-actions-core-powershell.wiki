@@ -5,20 +5,18 @@
 - **Alias:**
   - `Write-GHActionsError`
 
-## Description
-
-```ps1
-Write-GitHubActionsError
-  [-Message] <String>
-  [-File <String>]
-  [-Line <UInt32>]
-  [-Column <UInt32>]
-  [-EndLine <UInt32>]
-  [-EndColumn <UInt32>]
-  [-Title <String>]
-```
-
 Prints an error message to the log.
+
+- ```ps1
+  Write-GitHubActionsError
+    [-Message] <String>
+    [-File <String>]
+    [-Line <UInt32>]
+    [-Column <UInt32>]
+    [-EndLine <UInt32>]
+    [-EndColumn <UInt32>]
+    [-Title <String>]
+  ```
 
 ## Parameter
 

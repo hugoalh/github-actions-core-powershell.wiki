@@ -9,14 +9,12 @@
   - `Get-GitHubActionsWebhookEvent`
   - `Get-GitHubActionsWebhookPayload`
 
-## Description
-
-```ps1
-Get-GitHubActionsWebhookEventPayload
-  [-AsHashtable]
-```
-
 Get the complete webhook event payload.
+
+- ```ps1
+  Get-GitHubActionsWebhookEventPayload
+    [-AsHashtable]
+  ```
 
 ## Parameter
 

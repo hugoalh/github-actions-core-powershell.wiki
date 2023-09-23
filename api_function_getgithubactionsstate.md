@@ -5,35 +5,36 @@
 - **Alias:**
   - `Restore-GitHubActionsState`
 
-## Description
-
-```ps1
-# Parameter Set: All
-Get-GitHubActionsState
-  -All
-  [-EmptyStringAsNull]
-  [-Trim]
-
-# Parameter Set: One (Default)
-Get-GitHubActionsState
-  [-Name] <String>
-  [-EmptyStringAsNull]
-  [-Trim]
-
-# Parameter Set: Prefix
-Get-GitHubActionsState
-  -NamePrefix <String>
-  [-EmptyStringAsNull]
-  [-Trim]
-
-# Parameter Set: Suffix
-Get-GitHubActionsState
-  -NameSuffix <String>
-  [-EmptyStringAsNull]
-  [-Trim]
-```
-
 Get state.
+
+- ```ps1
+  # Parameter Set: One (Default)
+  Get-GitHubActionsState
+    [-Name] <String>
+    [-EmptyStringAsNull]
+    [-Trim]
+  ```
+- ```ps1
+  # Parameter Set: All
+  Get-GitHubActionsState
+    -All
+    [-EmptyStringAsNull]
+    [-Trim]
+  ```
+- ```ps1
+  # Parameter Set: Prefix
+  Get-GitHubActionsState
+    -NamePrefix <String>
+    [-EmptyStringAsNull]
+    [-Trim]
+  ```
+- ```ps1
+  # Parameter Set: Suffix
+  Get-GitHubActionsState
+    -NameSuffix <String>
+    [-EmptyStringAsNull]
+    [-Trim]
+  ```
 
 ## Parameter
 

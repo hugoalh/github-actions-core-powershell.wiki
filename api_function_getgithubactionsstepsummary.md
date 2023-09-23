@@ -3,19 +3,18 @@
 - **Type:** Function
 - **In Version:** >= v0.3.1
 
-## Description
-
-```ps1
-# Parameter Set: Content (Default)
-Get-GitHubActionsStepSummary
-  [-Raw]
-
-# Parameter Set: Size
-Get-GitHubActionsStepSummary
-  -Size
-```
-
 Get the step summary.
+
+- ```ps1
+  # Parameter Set: Content (Default)
+  Get-GitHubActionsStepSummary
+    [-Raw]
+  ```
+- ```ps1
+  # Parameter Set: Size
+  Get-GitHubActionsStepSummary
+    -Size
+  ```
 
 ## Parameter
 

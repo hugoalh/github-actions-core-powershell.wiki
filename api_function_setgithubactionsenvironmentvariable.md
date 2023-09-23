@@ -6,24 +6,23 @@
   - `Set-GitHubActionsEnv`
   - `Set-GitHubActionsEnvironment`
 
-## Description
-
-```ps1
-# Parameter Set: Multiple (Default)
-Set-GitHubActionsEnvironmentVariable
-  [-InputObject] <Hashtable>
-  [-NoToUpper]
-  [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
-
-# Parameter Set: Single
-Set-GitHubActionsEnvironmentVariable
-  [-Name] <String>
-  [-Value] <String>
-  [-NoToUpper]
-  [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
-```
-
 Set environment variable to the current step and/or all of the subsequent steps in the current job.
+
+- ```ps1
+  # Parameter Set: Single (Default)
+  Set-GitHubActionsEnvironmentVariable
+    [-Name] <String>
+    [-Value] <String>
+    [-NoToUpper]
+    [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
+  ```
+- ```ps1
+  # Parameter Set: Multiple
+  Set-GitHubActionsEnvironmentVariable
+    [-InputObject] <Hashtable>
+    [-NoToUpper]
+    [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
+  ```
 
 ## Parameter
 

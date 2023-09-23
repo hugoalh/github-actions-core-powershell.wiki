@@ -3,22 +3,20 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-## Description
-
-```ps1
-Write-GitHubActionsFail
-  [-Message] <String>
-  [-File <String>]
-  [-Line <UInt32>]
-  [-Column <UInt32>]
-  [-EndLine <UInt32>]
-  [-EndColumn <UInt32>]
-  [-Title <String>]
-  [-Finally <ScriptBlock>]
-  [-ExitCode <Byte>]
-```
-
 Prints an error message to the log and end the process.
+
+- ```ps1
+  Write-GitHubActionsFail
+    [-Message] <String>
+    [-File <String>]
+    [-Line <UInt32>]
+    [-Column <UInt32>]
+    [-EndLine <UInt32>]
+    [-EndColumn <UInt32>]
+    [-Title <String>]
+    [-Finally <ScriptBlock>]
+    [-ExitCode <Byte>]
+  ```
 
 ## Parameter
 

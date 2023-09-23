@@ -5,18 +5,16 @@
 - **Alias:**
   - **(>= v0.3.0)** `Write-GitHubActionsCommand`
 
-## Description
-
-```ps1
-Write-GitHubActionsStdOutCommand
-  [-StdOutCommand] <String>
-  [[-Value] <String>]
-  [[-Parameter] <Hashtable>]
-```
-
 Write stdout command to communicate with the runner machine.
 
 > **🅰️ Advanced:** This function is suitable for advanced users, useful when GitHub Actions has new stdout commands but this module has not include yet.
+
+- ```ps1
+  Write-GitHubActionsStdOutCommand
+    [-StdOutCommand] <String>
+    [[-Value] <String>]
+    [[-Parameter] <Hashtable>]
+  ```
 
 ## Parameter
 

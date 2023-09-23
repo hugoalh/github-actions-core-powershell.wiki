@@ -3,14 +3,12 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-## Description
-
-```ps1
-Remove-GitHubActionsProblemMatcher
-  [-Owner] <String[]>
-```
-
 Remove problem matcher.
+
+- ```ps1
+  Remove-GitHubActionsProblemMatcher
+    [-Owner] <String[]>
+  ```
 
 ## Parameter
 

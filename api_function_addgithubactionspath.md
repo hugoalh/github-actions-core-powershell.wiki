@@ -3,16 +3,14 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-## Description
-
-```ps1
-Add-GitHubActionsPATH
-  [-Path] <String[]>
-  [-NoValidator]
-  [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
-```
-
 Add PATH to the current step and/or all of the subsequent steps in the current job.
+
+- ```ps1
+  Add-GitHubActionsPATH
+    [-Path] <String[]>
+    [-NoValidator]
+    [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
+  ```
 
 ## Parameter
 

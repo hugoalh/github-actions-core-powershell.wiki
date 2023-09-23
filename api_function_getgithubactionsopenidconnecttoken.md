@@ -7,14 +7,12 @@
 - **Alias:**
   - `Get-GitHubActionsOidcToken`
 
-## Description
-
-```ps1
-Get-GitHubActionsOpenIdConnectToken
-  [[-Audience] <String>]
-```
-
 Interact with the GitHub OpenID Connect (OIDC) provider and get a JSON Web Token (JWT) ID token which would help to get access token from third party cloud providers.
+
+- ```ps1
+  Get-GitHubActionsOpenIdConnectToken
+    [[-Audience] <String>]
+  ```
 
 ## Parameter
 
@@ -29,7 +27,7 @@ Interact with the GitHub OpenID Connect (OIDC) provider and get a JSON Web Token
 
 ### `UseNodeJsWrapper`
 
-> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+> **❌ Removed:** This is officially removed, will throw error in the latest version.
 
 **(< v1.3.0, v1.3.2) \[Optional\]** `<Switch>` Whether to use NodeJS wrapper edition instead of PowerShell edition.
 

@@ -5,20 +5,19 @@
 - **Alias:**
   - `Save-GitHubActionsState`
 
-## Description
-
-```ps1
-# Parameter Set: Multiple
-Set-GitHubActionsState
-  [-InputObject] <Hashtable / OrderedDictionary / PSCustomObject[]>
-
-# Parameter Set: Single (Default)
-Set-GitHubActionsState
-  [-Name] <String>
-  [-Value] <String>
-```
-
 Set state.
+
+- ```ps1
+  # Parameter Set: Single (Default)
+  Set-GitHubActionsState
+    [-Name] <String>
+    [-Value] <String>
+  ```
+- ```ps1
+  # Parameter Set: Multiple
+  Set-GitHubActionsState
+    [-InputObject] <Hashtable / OrderedDictionary / PSCustomObject[]>
+  ```
 
 ## Parameter
 

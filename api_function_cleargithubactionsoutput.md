@@ -5,13 +5,11 @@
 - **Alias:**
   - `Remove-GitHubActionsOutput`
 
-## Description
-
-```ps1
-Clear-GitHubActionsOutput
-```
-
 Clear output.
+
+- ```ps1
+  Clear-GitHubActionsOutput
+  ```
 
 ## Parameter
 

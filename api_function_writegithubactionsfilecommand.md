@@ -3,18 +3,16 @@
 - **Type:** Function
 - **In Version:** >= v1.2.0
 
-## Description
-
-```ps1
-Write-GitHubActionsFileCommand
-  [-FileCommand] <String>
-  [-Name] <String>
-  [-Value] <String>
-```
-
 Write file command to communicate with the runner machine.
 
 > **🅰️ Advanced:** This function is suitable for advanced users, useful when GitHub Actions has new file commands but this module has not include yet.
+
+- ```ps1
+  Write-GitHubActionsFileCommand
+    [-FileCommand] <String>
+    [-Name] <String>
+    [-Value] <String>
+  ```
 
 ## Parameter
 

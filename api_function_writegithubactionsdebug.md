@@ -3,16 +3,14 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-## Description
-
-```ps1
-Write-GitHubActionsDebug
-  [-Message] <String>
-  [-SkipEmptyLine]
-  [-PassThru]
-```
-
 Prints a debug message to the log.
+
+- ```ps1
+  Write-GitHubActionsDebug
+    [-Message] <String>
+    [-SkipEmptyLine]
+    [-PassThru]
+  ```
 
 ## Parameter
 

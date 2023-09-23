@@ -6,21 +6,19 @@
 - **In Version:** >= v0.5.0
 - **Alias:**
   - `Expand-GitHubActionsToolCacheArchive`
-  - **(v0.5.0 \~ v1.5.X)** `Expand-GitHubActionsToolCacheCompressedArchive` 👎
-  - **(v0.5.0 \~ v1.5.X)** `Expand-GitHubActionsToolCacheFile` 👎
-
-## Description
-
-```ps1
-Expand-GitHubActionsToolCacheCompressedFile
-  [-File] <String>
-  [-Destination <String>]
-  [-Method <String>]
-  [-7zrPath <String>]
-  [-Flag <String[]>]
-```
+  - **(v0.5.0 \~ v1.5.X)** `Expand-GitHubActionsToolCacheCompressedArchive` ❌
+  - **(v0.5.0 \~ v1.5.X)** `Expand-GitHubActionsToolCacheFile` ❌
 
 Expand an archive or a compressed file.
+
+- ```ps1
+  Expand-GitHubActionsToolCacheCompressedFile
+    [-File] <String>
+    [-Destination <String>]
+    [-Method <String>]
+    [-7zrPath <String>]
+    [-Flag <String[]>]
+  ```
 
 ## Parameter
 

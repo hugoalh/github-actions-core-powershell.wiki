@@ -5,14 +5,12 @@
 - **Alias:**
   - `Enter-GitHubActionsGroup`
 
-## Description
-
-```ps1
-Enter-GitHubActionsLogGroup
-  [-Title] <String>
-```
-
 Create an expandable group in the log; Anything write to the log are inside this expandable group in the log.
+
+- ```ps1
+  Enter-GitHubActionsLogGroup
+    [-Title] <String>
+  ```
 
 ## Parameter
 

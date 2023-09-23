@@ -8,29 +8,27 @@
   - **(>= v1.6.0)** `Resume-GitHubActionsStdOutCommandProcess`
   - **(>= v0.3.0)** `Start-GitHubActionsCommandProcess`
   - **(>= v1.6.0)** `Start-GitHubActionsStdOutCommandProcess`
-  - **(v0.3.0 \~ v1.5.X)** `Enable-GitHubActionsCommandProcessing` 👎
-  - **(v0.3.0 \~ v1.5.X)** `Enable-GitHubActionsCommandsProcess` 👎
-  - **(v0.3.0 \~ v1.5.X)** `Enable-GitHubActionsCommandsProcessing` 👎
-  - **(v0.3.0 \~ v1.5.X)** `Enable-GitHubActionsProcessCommand` 👎
-  - **(v0.3.0 \~ v1.5.X)** `Enable-GitHubActionsProcessCommands` 👎
-  - **(v0.3.0 \~ v1.5.X)** `Enable-GitHubActionsProcessingCommand` 👎
-  - **(v0.3.0 \~ v1.5.X)** `Enable-GitHubActionsProcessingCommands` 👎
-  - **(v0.3.0 \~ v1.5.X)** `Start-GitHubActionsCommandProcessing` 👎
-  - **(v0.3.0 \~ v1.5.X)** `Start-GitHubActionsCommandsProcess` 👎
-  - **(v0.3.0 \~ v1.5.X)** `Start-GitHubActionsCommandsProcessing` 👎
-  - **(v0.3.0 \~ v1.5.X)** `Start-GitHubActionsProcessCommand` 👎
-  - **(v0.3.0 \~ v1.5.X)** `Start-GitHubActionsProcessCommands` 👎
-  - **(v0.3.0 \~ v1.5.X)** `Start-GitHubActionsProcessingCommand` 👎
-  - **(v0.3.0 \~ v1.5.X)** `Start-GitHubActionsProcessingCommands` 👎
-
-## Description
-
-```ps1
-Enable-GitHubActionsStdOutCommandProcess
-  [-EndToken] <String>
-```
+  - **(v0.3.0 \~ v1.5.X)** `Enable-GitHubActionsCommandProcessing` ❌
+  - **(v0.3.0 \~ v1.5.X)** `Enable-GitHubActionsCommandsProcess` ❌
+  - **(v0.3.0 \~ v1.5.X)** `Enable-GitHubActionsCommandsProcessing` ❌
+  - **(v0.3.0 \~ v1.5.X)** `Enable-GitHubActionsProcessCommand` ❌
+  - **(v0.3.0 \~ v1.5.X)** `Enable-GitHubActionsProcessCommands` ❌
+  - **(v0.3.0 \~ v1.5.X)** `Enable-GitHubActionsProcessingCommand` ❌
+  - **(v0.3.0 \~ v1.5.X)** `Enable-GitHubActionsProcessingCommands` ❌
+  - **(v0.3.0 \~ v1.5.X)** `Start-GitHubActionsCommandProcessing` ❌
+  - **(v0.3.0 \~ v1.5.X)** `Start-GitHubActionsCommandsProcess` ❌
+  - **(v0.3.0 \~ v1.5.X)** `Start-GitHubActionsCommandsProcessing` ❌
+  - **(v0.3.0 \~ v1.5.X)** `Start-GitHubActionsProcessCommand` ❌
+  - **(v0.3.0 \~ v1.5.X)** `Start-GitHubActionsProcessCommands` ❌
+  - **(v0.3.0 \~ v1.5.X)** `Start-GitHubActionsProcessingCommand` ❌
+  - **(v0.3.0 \~ v1.5.X)** `Start-GitHubActionsProcessingCommands` ❌
 
 Enable process all of the stdout commands, to allow execute any stdout command.
+
+- ```ps1
+  Enable-GitHubActionsStdOutCommandProcess
+    [-EndToken] <String>
+  ```
 
 ## Parameter
 

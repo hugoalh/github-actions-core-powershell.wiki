@@ -5,14 +5,12 @@
 - **Type:** Function
 - **In Version:** >= v0.5.0
 
-## Description
-
-```ps1
-Test-GitHubActionsNodeJsEnvironment
-  [-Retest]
-```
-
 Test the current machine whether has compatible NodeJS environment; Test result always cache for reuse.
+
+- ```ps1
+  Test-GitHubActionsNodeJsEnvironment
+    [-Retest]
+  ```
 
 ## Parameter
 
@@ -25,7 +23,7 @@ Test the current machine whether has compatible NodeJS environment; Test result 
 
 ### `ReinstallDependencies`
 
-> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+> **❌ Removed:** This is officially removed, will throw error in the latest version.
 
 **(< v1.2.0, v1.3.2) \[Optional\]** `<Switch>` Whether to force reinstall dependencies even though available.
 

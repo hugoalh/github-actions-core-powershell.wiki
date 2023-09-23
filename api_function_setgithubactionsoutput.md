@@ -3,20 +3,19 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-## Description
-
-```ps1
-# Parameter Set: Multiple
-Set-GitHubActionsOutput
-  [-InputObject] <Hashtable / OrderedDictionary / PSCustomObject[]>
-
-# Parameter Set: Single (Default)
-Set-GitHubActionsOutput
-  [-Name] <String>
-  [-Value] <String>
-```
-
 Set output.
+
+- ```ps1
+  # Parameter Set: Single (Default)
+  Set-GitHubActionsOutput
+    [-Name] <String>
+    [-Value] <String>
+  ```
+- ```ps1
+  # Parameter Set: Multiple
+  Set-GitHubActionsOutput
+    [-InputObject] <Hashtable / OrderedDictionary / PSCustomObject[]>
+  ```
 
 ## Parameter
 

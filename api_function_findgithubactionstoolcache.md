@@ -5,16 +5,14 @@
 - **Type:** Function
 - **In Version:** >= v0.5.0
 
-## Description
-
-```ps1
-Find-GitHubActionsToolCache
-  [-Name] <String>
-  [-Version <SemVer>]
-  [-Architecture <String>]
-```
-
 Find the path of a tool in the local installed tool cache.
+
+- ```ps1
+  Find-GitHubActionsToolCache
+    [-Name] <String>
+    [-Version <SemVer>]
+    [-Architecture <String>]
+  ```
 
 ## Parameter
 

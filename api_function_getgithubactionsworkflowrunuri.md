@@ -5,17 +5,15 @@
 - **Alias:**
   - `Get-GitHubActionsWorkflowRunUrl`
 
-## Description
-
-```ps1
-Get-GitHubActionsWorkflowRunUri
-```
-
 Get the URI of the workflow run; Which is a shortcut of:
 
 ```ps1
 "$Env:GITHUB_SERVER_URL/$Env:GITHUB_REPOSITORY/actions/runs/$Env:GITHUB_RUN_ID"
 ```
+
+- ```ps1
+  Get-GitHubActionsWorkflowRunUri
+  ```
 
 ## Parameter
 

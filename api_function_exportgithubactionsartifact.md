@@ -7,27 +7,26 @@
 - **Alias:**
   - `Save-GitHubActionsArtifact`
 
-## Description
-
-```ps1
-# Parameter Set: LiteralPath
-Export-GitHubActionsArtifact
-  [-Name] <String>
-  -LiteralPath <String[]>
-  [-RootDirectory <String>]
-  [-ContinueOnError]
-  [-RetentionDays <Int16>]
-
-# Parameter Set: Path (Default)
-Export-GitHubActionsArtifact
-  [-Name] <String>
-  [-Path] <String[]>
-  [-RootDirectory <String>]
-  [-ContinueOnError]
-  [-RetentionDays <Int16>]
-```
-
 Export artifact to persist the data and/or share with the future jobs in the same workflow.
+
+- ```ps1
+  # Parameter Set: Path (Default)
+  Export-GitHubActionsArtifact
+    [-Name] <String>
+    [-Path] <String[]>
+    [-RootDirectory <String>]
+    [-ContinueOnError]
+    [-RetentionDays <Int16>]
+  ```
+- ```ps1
+  # Parameter Set: LiteralPath
+  Export-GitHubActionsArtifact
+    [-Name] <String>
+    -LiteralPath <String[]>
+    [-RootDirectory <String>]
+    [-ContinueOnError]
+    [-RetentionDays <Int16>]
+  ```
 
 ## Parameter
 

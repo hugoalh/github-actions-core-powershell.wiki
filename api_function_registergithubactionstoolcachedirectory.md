@@ -5,17 +5,15 @@
 - **Type:** Function
 - **In Version:** >= v0.5.0
 
-## Description
-
-```ps1
-Register-GitHubActionsToolCacheDirectory
-  [-Source] <String>
-  [-Name] <String>
-  [-Version] <SemVer>
-  [-Architecture <String>]
-```
-
 Register a tool directory to cache and install in the tool cache.
+
+- ```ps1
+  Register-GitHubActionsToolCacheDirectory
+    [-Source] <String>
+    [-Name] <String>
+    [-Version] <SemVer>
+    [-Architecture <String>]
+  ```
 
 ## Parameter
 

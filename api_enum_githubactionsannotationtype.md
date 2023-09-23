@@ -3,8 +3,6 @@
 - **Type:** Enum
 - **In Version:** >= v0.3.0
 
-## Description
-
 GitHub Actions annotation type.
 
 | **Name** | **Hashcode** |

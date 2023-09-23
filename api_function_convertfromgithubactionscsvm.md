@@ -5,15 +5,13 @@
 - **Type:** Function
 - **In Version:** >= v1.6.0
 
-## Description
-
-```ps1
-ConvertFrom-GitHubActionsCsvM
-  [-InputObject] <String>
-  [-AsHashtable]
-```
-
 Convert a CSVM-formatted string to a collection of custom objects or a collection of hashtables.
+
+- ```ps1
+  ConvertFrom-GitHubActionsCsvM
+    [-InputObject] <String>
+    [-AsHashtable]
+  ```
 
 ## Parameter
 

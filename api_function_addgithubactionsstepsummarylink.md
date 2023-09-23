@@ -14,19 +14,17 @@
 - **Alias:**
   - `Add-GitHubActionsStepSummaryHyperlink`
 
-## Description
-
-```ps1
-Add-GitHubActionsStepSummaryLink
-  [-Text] <String>
-  [-Uri] <String>
-  [-Title <String>]
-  [-NoNewLine]
-```
-
 Add link for the step to display on the summary page of a run.
 
 > **⚠️ Important:** Not support reference link!
+
+- ```ps1
+  Add-GitHubActionsStepSummaryLink
+    [-Text] <String>
+    [-Uri] <String>
+    [-Title <String>]
+    [-NoNewLine]
+  ```
 
 ## Parameter
 

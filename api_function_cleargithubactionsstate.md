@@ -5,13 +5,11 @@
 - **Alias:**
   - `Remove-GitHubActionsState`
 
-## Description
-
-```ps1
-Clear-GitHubActionsState
-```
-
 Clear state.
+
+- ```ps1
+  Clear-GitHubActionsState
+  ```
 
 ## Parameter
 

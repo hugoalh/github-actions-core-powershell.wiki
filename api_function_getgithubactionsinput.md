@@ -3,37 +3,38 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-## Description
-
-```ps1
-# Parameter Set: All
-Get-GitHubActionsInput
-  -All
-  [-EmptyStringAsNull]
-  [-Trim]
-
-# Parameter Set: One (Default)
-Get-GitHubActionsInput
-  [-Name] <String>
-  [-Mandatory]
-  [-MandatoryMessage <String>]
-  [-EmptyStringAsNull]
-  [-Trim]
-
-# Parameter Set: Prefix
-Get-GitHubActionsInput
-  -NamePrefix <String>
-  [-EmptyStringAsNull]
-  [-Trim]
-
-# Parameter Set: Suffix
-Get-GitHubActionsInput
-  -NameSuffix <String>
-  [-EmptyStringAsNull]
-  [-Trim]
-```
-
 Get input.
+
+- ```ps1
+  # Parameter Set: One (Default)
+  Get-GitHubActionsInput
+    [-Name] <String>
+    [-Mandatory]
+    [-MandatoryMessage <String>]
+    [-EmptyStringAsNull]
+    [-Trim]
+  ```
+- ```ps1
+  # Parameter Set: All
+  Get-GitHubActionsInput
+    -All
+    [-EmptyStringAsNull]
+    [-Trim]
+  ```
+- ```ps1
+  # Parameter Set: Prefix
+  Get-GitHubActionsInput
+    -NamePrefix <String>
+    [-EmptyStringAsNull]
+    [-Trim]
+  ```
+- ```ps1
+  # Parameter Set: Suffix
+  Get-GitHubActionsInput
+    -NameSuffix <String>
+    [-EmptyStringAsNull]
+    [-Trim]
+  ```
 
 ## Parameter
 

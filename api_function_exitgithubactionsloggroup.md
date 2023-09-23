@@ -5,13 +5,11 @@
 - **Alias:**
   - `Exit-GitHubActionsGroup`
 
-## Description
-
-```ps1
-Exit-GitHubActionsLogGroup
-```
-
 End an expandable group in the log.
+
+- ```ps1
+  Exit-GitHubActionsLogGroup
+  ```
 
 ## Parameter
 

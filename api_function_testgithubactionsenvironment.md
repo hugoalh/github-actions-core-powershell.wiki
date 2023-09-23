@@ -5,19 +5,17 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-## Description
-
-```ps1
-Test-GitHubActionsEnvironment
-  [-Artifact]
-  [-Cache]
-  [-OpenIdConnect]
-  [-ToolCache]
-  [-Mandatory]
-  [-MandatoryMessage <String>]
-```
-
 Test the current process whether is executing inside the GitHub Actions environment.
+
+- ```ps1
+  Test-GitHubActionsEnvironment
+    [-Artifact]
+    [-Cache]
+    [-OpenIdConnect]
+    [-ToolCache]
+    [-Mandatory]
+    [-MandatoryMessage <String>]
+  ```
 
 ## Parameter
 
@@ -79,7 +77,7 @@ Test the current process whether is executing inside the GitHub Actions environm
 
 ### `StepSummary`
 
-> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+> **❌ Removed:** This is officially removed, will throw error in the latest version.
 
 **(< v1.4.0) \[Optional\]** `<Switch>` Also test whether have step summary resources.
 
