@@ -40,7 +40,7 @@ Find the path of a tool in the local installed tool cache.
 
 ### `Version`
 
-**\[Optional\]** `<SemVer>` Version of the tool, by Semantic Versioning (SemVer); Default to all of the versions.
+**\[Optional\]** `<SemVer>` Version of the tool, by [Semantic Versioning (SemVer) 2.0.0](https://semver.org/spec/v2.0.0.html); Default to all of the versions.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌

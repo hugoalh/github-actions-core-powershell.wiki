@@ -64,7 +64,7 @@ Register a tool file to cache and install in the tool cache.
 
 ### `Version`
 
-`<SemVer>` Version for the tool, by Semantic Versioning (SemVer).
+`<SemVer>` Version for the tool, by [Semantic Versioning (SemVer) 2.0.0](https://semver.org/spec/v2.0.0.html).
 
 - **Position:** 3
 - **Accept Pipeline Input:** False ❌
