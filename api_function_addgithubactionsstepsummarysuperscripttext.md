@@ -1,5 +1,7 @@
 # `Add-GitHubActionsStepSummarySuperscriptText`
 
+> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+
 > **⚠️ Important:** Do not confused with functions:
 >
 > - [`Add-GitHubActionsStepSummary`](./api_function_addgithubactionsstepsummary)
@@ -10,9 +12,10 @@
 > - [`Set-GitHubActionsStepSummary`](./api_function_setgithubactionsstepsummary)
 
 - **Type:** Function
-- **In Version:** >= v0.5.0
+- **In Version:** v0.5.0 \~ v1.7.X
 - **Alias:**
   - `Add-GitHubActionsStepSummarySuperscript`
+- **Replace By:** [`Add-GitHubActionsSummarySuperscriptText`](./api_function_addgithubactionssummarysuperscripttext)
 
 Add superscript text for the step to display on the summary page of a run.
 

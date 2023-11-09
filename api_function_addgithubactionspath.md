@@ -3,27 +3,15 @@
 - **Type:** Function
 - **In Version:** >= v0.3.0
 
-Add PATH to the current step and/or all of the subsequent steps in the current job.
+Add PATH for the current step and/or all of the subsequent steps in the current job.
 
 - ```ps1
   Add-GitHubActionsPATH
     [-Path] <String[]>
-    [-NoValidator]
     [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
   ```
 
 ## Parameter
-
-### `NoValidator`
-
-**\[Optional\]** `<Switch>` Whether to not check the paths are valid.
-
-- **Position:** Named
-- **Accept Pipeline Input By Property Name:** True ✔️
-- **Alias:**
-  - `NoValidate`
-  - `SkipValidate`
-  - `SkipValidator`
 
 ### `Path`
 
@@ -50,6 +38,19 @@ Add PATH to the current step and/or all of the subsequent steps in the current j
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Scopes`
+
+### `NoValidator`
+
+> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+
+**(< v2.0.0) \[Optional\]** `<Switch>` Whether to not check the paths are valid.
+
+- **Position:** Named
+- **Accept Pipeline Input By Property Name:** True ✔️
+- **Alias:**
+  - `NoValidate`
+  - `SkipValidate`
+  - `SkipValidator`
 
 ## Output
 
