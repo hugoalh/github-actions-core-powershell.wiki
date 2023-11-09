@@ -10,7 +10,7 @@
 > - [`Set-GitHubActionsSummary`](./api_function_setgithubactionssummary)
 
 - **Type:** Function
-- **In Version:** >= v0.3.0
+- **In Version:** >= v2.0.0
 - **Alias:**
   - `Add-GitHubActionsSummaryRaw`
 
@@ -21,7 +21,7 @@ Can use to display and group unique content, such as test result summaries, so t
 When a run's job finished, the summaries for all steps in a job are grouped together into a single job summary and are shown on the run summary page. If multiple jobs generate summaries, the job summaries are ordered by job completion time.
 
 - ```ps1
-  Add-GitHubActionsStepSummary
+  Add-GitHubActionsSummary
     [-Value] <Object[]>
     [-NoNewLine]
   ```

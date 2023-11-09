@@ -26,8 +26,10 @@
 - [`Add-GitHubActionsSummaryLink` 🧪](./api_function_addgithubactionssummarylink)
 - [`Add-GitHubActionsSummarySubscriptText` 🧪](./api_function_addgithubactionssummarysubscripttext)
 - [`Add-GitHubActionsSummarySuperscriptText` 🧪](./api_function_addgithubactionssummarysuperscripttext)
+- [`Clear-GitHubActionsEnvironmentVariable` 🧪](./api_function_cleargithubactionsenvironmentvariable)
 - [`Clear-GitHubActionsFileCommand`](./api_function_cleargithubactionsfilecommand)
 - [`Clear-GitHubActionsOutput`](./api_function_cleargithubactionsoutput)
+- [`Clear-GitHubActionsPATH` 🧪](./api_function_cleargithubactionspath)
 - [`Clear-GitHubActionsState`](./api_function_cleargithubactionsstate)
 - [`Clear-GitHubActionsSummary` 🧪](./api_function_cleargithubactionssummary)
 - [`ConvertFrom-GitHubActionsCsvM`](./api_function_convertfromgithubactionscsvm)
@@ -41,6 +43,7 @@
 - [`Expand-GitHubActionsToolCacheCompressedFile`](./api_function_expandgithubactionstoolcachecompressedfile)
 - [`Export-GitHubActionsArtifact`](./api_function_exportgithubactionsartifact)
 - [`Find-GitHubActionsToolCache`](./api_function_findgithubactionstoolcache)
+- [`Format-GitHubActionsMarkdown` 🧪](./api_function_formatgithubactionsmarkdown)
 - [`Get-GitHubActionsDebugStatus`](./api_function_getgithubactionsdebugstatus)
 - [`Get-GitHubActionsInput`](./api_function_getgithubactionsinput)
 - [`Get-GitHubActionsOpenIdConnectToken`](./api_function_getgithubactionsopenidconnecttoken)
@@ -65,7 +68,6 @@
 - [`Write-GitHubActionsFail`](./api_function_writegithubactionsfail)
 - [`Write-GitHubActionsFileCommand`](./api_function_writegithubactionsfilecommand)
 - [`Write-GitHubActionsNotice`](./api_function_writegithubactionsnotice)
-- [`Write-GitHubActionsRaw`](./api_function_writegithubactionsraw)
 - [`Write-GitHubActionsStdOutCommand`](./api_function_writegithubactionsstdoutcommand)
 - [`Write-GitHubActionsWarning`](./api_function_writegithubactionswarning)
 - [`Add-GitHubActionsStepSummary` 👎](./api_function_addgithubactionsstepsummary)
@@ -79,6 +81,7 @@
 - [`Set-GitHubActionsStepSummary` 👎](./api_function_setgithubactionsstepsummary)
 - [`Test-GitHubActionsNodeJsEnvironment` 👎](./api_function_testgithubactionsnodejsenvironment)
 - [`Write-GitHubActionsAnnotation` 👎](./api_function_writegithubactionsannotation)
+- [`Write-GitHubActionsRaw` 👎](./api_function_writegithubactionsraw)
 
 ### Function Alias
 
@@ -89,6 +92,7 @@
 - [`Add-GitHubActionsSummaryRaw` 🧪](./api_function_addgithubactionssummary)
 - [`Add-GitHubActionsSummarySubscript` 🧪](./api_function_addgithubactionssummarysubscripttext)
 - [`Add-GitHubActionsSummarySuperscript` 🧪](./api_function_addgithubactionssummarysuperscripttext)
+- [`Clear-GitHubActionsEnv`]
 - [`Disable-GitHubActionsCommandEcho`](./api_function_disablegithubactionsstdoutcommandecho)
 - [`Disable-GitHubActionsCommandProcess`](./api_function_disablegithubactionsstdoutcommandprocess)
 - [`Enable-GitHubActionsCommandEcho`](./api_function_enablegithubactionsstdoutcommandecho)
@@ -106,10 +110,13 @@
 - [`Get-GitHubActionsWebhookPayload`](./api_function_getgithubactionswebhookeventpayload)
 - [`Get-GitHubActionsWorkflowRunUrl`](./api_function_getgithubactionsworkflowrunuri)
 - [`Import-GitHubActionsCache`](./api_function_restoregithubactionscache)
+- Remove-GitHubActionsEnv
+- Remove-GitHubActionsEnvironmentVariable
 - [`Remove-GitHubActionsFileCommand`](./api_function_cleargithubactionsfilecommand)
 - [`Remove-GitHubActionsOutput`](./api_function_cleargithubactionsoutput)
+- Remove-GitHubActionsPATH
 - [`Remove-GitHubActionsState`](./api_function_cleargithubactionsstate)
-- [`Remove-GitHubActionsStepSummary`](./api_function_cleargithubactionsstepsummary)
+- [`Remove-GitHubActionsSummary` 🧪](./api_function_cleargithubactionssummary)
 - [`Restore-GitHubActionsArtifact`](./api_function_importgithubactionsartifact)
 - [`Restore-GitHubActionsState`](./api_function_getgithubactionsstate)
 - [`Resume-GitHubActionsCommandProcess`](./api_function_enablegithubactionsstdoutcommandprocess)
@@ -117,7 +124,6 @@
 - [`Save-GitHubActionsArtifact`](./api_function_exportgithubactionsartifact)
 - [`Save-GitHubActionsState`](./api_function_setgithubactionsstate)
 - [`Set-GitHubActionsEnv`](./api_function_setgithubactionsenvironmentvariable)
-- [`Set-GitHubActionsEnvironment`](./api_function_setgithubactionsenvironmentvariable)
 - [`Start-GitHubActionsCommandEcho`](./api_function_enablegithubactionsstdoutcommandecho)
 - [`Start-GitHubActionsCommandProcess`](./api_function_enablegithubactionsstdoutcommandprocess)
 - [`Start-GitHubActionsStdOutCommandEcho`](./api_function_enablegithubactionsstdoutcommandecho)
@@ -136,6 +142,8 @@
 - [`Add-GitHubActionsStepSummaryRaw` 👎](./api_function_addgithubactionsstepsummary)
 - [`Add-GitHubActionsStepSummarySubscript` 👎](./api_function_addgithubactionsstepsummarysubscripttext)
 - [`Add-GitHubActionsStepSummarySuperscript` 👎](./api_function_addgithubactionsstepsummarysuperscripttext)
+- [`Remove-GitHubActionsStepSummary` 👎](./api_function_cleargithubactionsstepsummary)
+- [`Set-GitHubActionsEnvironment` 👎](./api_function_setgithubactionsenvironmentvariable)
 - [`Disable-GitHubActionsCommandEchoing` ❌](./api_function_disablegithubactionsstdoutcommandecho)
 - [`Disable-GitHubActionsCommandProcessing` ❌](./api_function_disablegithubactionsstdoutcommandprocess)
 - [`Disable-GitHubActionsCommandsEcho` ❌](./api_function_disablegithubactionsstdoutcommandecho)

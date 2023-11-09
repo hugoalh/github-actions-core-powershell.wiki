@@ -1,4 +1,4 @@
-# `Add-GitHubActionsStepSummaryHeader`
+# `Add-GitHubActionsSummaryHeader`
 
 > **⚠️ Important:** Do not confused with functions:
 >
@@ -10,12 +10,12 @@
 > - [`Set-GitHubActionsSummary`](./api_function_setgithubactionssummary)
 
 - **Type:** Function
-- **In Version:** >= v0.5.0
+- **In Version:** >= v2.0.0
 
 Add header for the current step to display on the summary page of a run.
 
 - ```ps1
-  Add-GitHubActionsStepSummaryHeader
+  Add-GitHubActionsSummaryHeader
     [-Level] <Byte>
     [-Header] <String>
   ```

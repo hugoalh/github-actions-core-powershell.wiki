@@ -1,7 +1,9 @@
 # `Write-GitHubActionsAnnotation`
 
+> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+
 - **Type:** Function
-- **In Version:** >= v0.3.0
+- **In Version:** v0.3.0 \~ v1.7.X
 
 Prints an annotation message to the log.
 
