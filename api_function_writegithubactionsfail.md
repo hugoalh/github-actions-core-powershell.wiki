@@ -14,6 +14,7 @@ Prints an error message to the log and end the process.
     [-EndLine <UInt32>]
     [-EndColumn <UInt32>]
     [-Title <String>]
+    [-Summary <String>]
     [-Finally <ScriptBlock>]
     [-ExitCode <Byte>]
   ```
@@ -108,6 +109,15 @@ Prints an error message to the log and end the process.
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Content`
+
+### `Summary`
+
+**(>= v2.0.0) \[Optional\]** `<String>` Summary of the message when it is too large to display.
+
+- **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔️
+- **Accept Wildcard Characters:** False ❌
 
 ### `Title`
 

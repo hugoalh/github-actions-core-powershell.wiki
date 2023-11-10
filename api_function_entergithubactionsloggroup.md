@@ -5,9 +5,15 @@
 - **Alias:**
   - `Enter-GitHubActionsGroup`
 
-Create an expandable group in the log; Anything write to the log are inside this expandable group in the log.
+Create a foldable group in the log; Anything write to the log are inside this foldable group in the log.
 
 - ```ps1
+  # >= v2.0.0
+  Enter-GitHubActionsLogGroup
+    [[-Title] <String>]
+  ```
+- ```ps1
+  # < v2.0.0
   Enter-GitHubActionsLogGroup
     [-Title] <String>
   ```
@@ -16,7 +22,10 @@ Create an expandable group in the log; Anything write to the log are inside this
 
 ### `Title`
 
-`<String>` Title of the log group.
+- **(>= v2.0.0) \[Optional\]** `<String>` Title of the foldable group.
+- **(< v2.0.0)** `<String>` Title of the foldable group.
+
+•
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
@@ -24,6 +33,7 @@ Create an expandable group in the log; Anything write to the log are inside this
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Header`
+  - **(>= v2.0.0)** `Label`
   - `Summary`
 
 ## Output

@@ -16,6 +16,7 @@ Prints a notice message to the log.
     [-EndLine <UInt32>]
     [-EndColumn <UInt32>]
     [-Title <String>]
+    [-Summary <String>]
   ```
 
 ## Parameter
@@ -88,6 +89,15 @@ Prints a notice message to the log.
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Content`
+
+### `Summary`
+
+**(>= v2.0.0) \[Optional\]** `<String>` Summary of the message when it is too large to display.
+
+- **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔️
+- **Accept Wildcard Characters:** False ❌
 
 ### `Title`
 

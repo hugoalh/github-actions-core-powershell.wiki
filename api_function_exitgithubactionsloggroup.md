@@ -5,7 +5,7 @@
 - **Alias:**
   - `Exit-GitHubActionsGroup`
 
-End an expandable group in the log.
+End an foldable group in the log.
 
 - ```ps1
   Exit-GitHubActionsLogGroup
