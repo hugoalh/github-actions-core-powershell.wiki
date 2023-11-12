@@ -5,7 +5,7 @@
 - **Alias:**
   - `Remove-GitHubActionsState`
 
-Clear state.
+Clear the states that set in the current step.
 
 - ```ps1
   Clear-GitHubActionsState

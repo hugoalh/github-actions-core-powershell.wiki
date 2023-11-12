@@ -1,7 +1,9 @@
 # `Get-GitHubActionsStepSummary`
 
+> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+
 - **Type:** Function
-- **In Version:** >= v0.3.1
+- **In Version:** v0.3.1 \~ v1.7.X
 
 Get the step summary.
 

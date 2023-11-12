@@ -1,5 +1,7 @@
 # `Set-GitHubActionsStepSummary`
 
+> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+
 > **⚠️ Important:** Do not confused with functions:
 >
 > - [`Add-GitHubActionsStepSummary`](./api_function_addgithubactionsstepsummary)
@@ -10,7 +12,7 @@
 > - [`Add-GitHubActionsStepSummarySuperscriptText`](./api_function_addgithubactionsstepsummarysuperscripttext)
 
 - **Type:** Function
-- **In Version:** >= v0.3.0
+- **In Version:** v0.3.0 \~ v1.7.X
 
 Set some GitHub flavored Markdown for the step to display on the summary page of a run.
 

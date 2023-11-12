@@ -5,7 +5,7 @@
 - **Alias:**
   - `Remove-GitHubActionsFileCommand`
 
-Clear file command that set in the current step.
+Clear the file command that set in the current step.
 
 > **🅰️ Advanced:** This function is suitable for advanced users, useful when GitHub Actions has new file commands but this module has not include yet.
 

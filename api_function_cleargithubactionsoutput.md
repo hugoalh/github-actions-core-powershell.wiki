@@ -5,7 +5,7 @@
 - **Alias:**
   - `Remove-GitHubActionsOutput`
 
-Clear output.
+Clear the outputs that set in the current step.
 
 - ```ps1
   Clear-GitHubActionsOutput

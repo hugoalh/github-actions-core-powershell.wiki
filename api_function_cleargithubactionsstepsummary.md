@@ -1,7 +1,9 @@
 # `Clear-GitHubActionsStepSummary`
 
+> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+
 - **Type:** Function
-- **In Version:** >= v1.7.0
+- **In Version:** v1.7.X
 - **Alias:**
   - `Remove-GitHubActionsStepSummary`
 
