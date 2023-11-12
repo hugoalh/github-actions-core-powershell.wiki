@@ -7,10 +7,17 @@
 - **Alias:**
   - `Restore-GitHubActionsArtifact`
 
-Import artifact that shared the data from the past jobs in the same workflow.
+Import artifact that shared from the previous jobs in the current workflow run.
 
 - ```ps1
-  # Parameter Set: Single (Default)
+  # >= v2.0.0; Parameter Set: Single (Default)
+  Import-GitHubActionsArtifact
+    [-Name] <String>
+    [-Destination <String>]
+    [-CreateSubDirectory]
+  ```
+- ```ps1
+  # < v2.0.0; Parameter Set: Single (Default)
   Import-GitHubActionsArtifact
     [-Name] <String>
     [-CreateSubfolder]
@@ -19,8 +26,8 @@ Import artifact that shared the data from the past jobs in the same workflow.
 - ```ps1
   # Parameter Set: All
   Import-GitHubActionsArtifact
-    -All
     [-Destination <String>]
+    -All
   ```
 
 ## Parameter
@@ -33,9 +40,9 @@ Import artifact that shared the data from the past jobs in the same workflow.
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-### `CreateSubfolder`
+### `CreateSubDirectory`
 
-**\[Optional\]** `<Switch>` Whether to create a subfolder with artifact name and put the data into there.
+**(>= v2.0.0) \[Optional\]** `<Switch>` Whether to create a sub-directory with artifact name and put the data into there.
 
 - **Parameter Set:** Single
 - **Position:** Named
@@ -70,6 +77,16 @@ Import artifact that shared the data from the past jobs in the same workflow.
 - **Accept Pipeline Input:** True ✔️
 - **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
+
+### `CreateSubfolder`
+
+> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+
+**(< v2.0.0) \[Optional\]** `<Switch>` Whether to create a subfolder with artifact name and put the data into there.
+
+- **Parameter Set:** Single
+- **Position:** Named
+- **Accept Pipeline Input By Property Name:** True ✔️
 
 ## Output
 
