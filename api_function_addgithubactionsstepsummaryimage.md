@@ -42,7 +42,7 @@ Add image for the step to display on the summary page of a run.
 - **Accept Pipeline Input By Property Name:** False ❌
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
-  - **(>= v1.6.0)** `Alt`
+  - `Alt`
   - `AltText`
 
 ### `Height`

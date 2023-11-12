@@ -3,7 +3,7 @@
 - **Type:** Function
 - **In Version:** >= v1.4.0
 - **Alias:**
-  - **(>= v0.3.0)** `Write-GitHubActionsCommand`
+  - `Write-GitHubActionsCommand`
 
 Write stdout command to communicate with the runner machine.
 
@@ -12,26 +12,40 @@ Write stdout command to communicate with the runner machine.
 - ```ps1
   Write-GitHubActionsStdOutCommand
     [-StdOutCommand] <String>
-    [[-Value] <String>]
     [[-Parameter] <Hashtable>]
+    [[-Value] <String>]
+  ```
+- ```ps1
+  # >= v2.0.0
+  Write-GitHubActionsStdOutCommand
+    [-StdOutCommand] <String>
+    [[-Parameter] <PSCustomObject>]
+    [[-Value] <String>]
+  ```
+- ```ps1
+  # >= v2.0.0
+  Write-GitHubActionsStdOutCommand
+    [-StdOutCommand] <String>
+    [[-Parameter] <OrderedDictionary>]
+    [[-Value] <String>]
   ```
 
 ## Parameter
 
 ### `StdOutCommand`
 
-**(>= v1.4.0)** `<String>` Stdout command.
+`<String>` Stdout command.
 
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
-  - **(>= v0.3.0)** `Command`
+  - `Command`
 
 ### `Parameter`
 
-**\[Optional\]** `<Hashtable>` Parameters of the stdout command.
+**\[Optional\]** `<Hashtable | PSCustomObject | OrderedDictionary>` Parameters of the stdout command.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌

@@ -6,8 +6,6 @@
 - **In Version:** >= v0.5.0
 - **Alias:**
   - `Expand-GitHubActionsToolCacheArchive`
-  - **(v0.5.0 \~ v1.5.X)** `Expand-GitHubActionsToolCacheCompressedArchive` ❌
-  - **(v0.5.0 \~ v1.5.X)** `Expand-GitHubActionsToolCacheFile` ❌
 
 Expand an archive or a compressed file.
 
@@ -57,10 +55,7 @@ Most of the `.7z` archives do not have this problem, if `.7z` archive contains v
 
 ### `Flag`
 
-- **(>= v1.7.0) \[Optional\]** `<String[]>` Flags to use for expand (only when parameter `Method` is `Tar` or `Xar`).
-- **(< v1.7.0) \[Optional\]** `<String>` Flag to use for expand (only when parameter `Method` is `Tar` or `Xar`).
-
-•
+**\[Optional\]** `<String[]>` Flags to use for expand (only when parameter `Method` is `Tar` or `Xar`).
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌

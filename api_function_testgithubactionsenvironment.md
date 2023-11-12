@@ -75,15 +75,6 @@ Test the current process whether is executing inside the GitHub Actions environm
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-### `StepSummary`
-
-> **❌ Removed:** This is officially removed, will throw error in the latest version.
-
-**(< v1.4.0) \[Optional\]** `<Switch>` Also test whether have step summary resources.
-
-- **Position:** Named
-- **Accept Pipeline Input By Property Name:** False ❌
-
 ## Output
 
 - `<Boolean>` Test result when the requirement is not mandatory.

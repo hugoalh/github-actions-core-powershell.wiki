@@ -25,19 +25,6 @@ Interact with the GitHub OpenID Connect (OIDC) provider and get a JSON Web Token
 - **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 
-### `UseNodeJsWrapper`
-
-> **❌ Removed:** This is officially removed, will throw error in the latest version.
-
-**(< v1.3.0, v1.3.2) \[Optional\]** `<Switch>` Whether to use NodeJS wrapper edition instead of PowerShell edition.
-
-- **Position:** Named
-- **Accept Pipeline Input By Property Name:** True ✔️
-- **Alias:**
-  - `NodeJs`
-  - `NodeJsWrapper`
-  - `UseNodeJs`
-
 ## Output
 
 `<String>` A JSON Web Token (JWT) ID token.

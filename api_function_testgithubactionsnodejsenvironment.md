@@ -23,20 +23,6 @@ Test the current machine whether has compatible NodeJS environment; Test result 
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-### `ReinstallDependencies`
-
-> **❌ Removed:** This is officially removed, will throw error in the latest version.
-
-**(< v1.2.0, v1.3.2) \[Optional\]** `<Switch>` Whether to force reinstall dependencies even though available.
-
-- **Position:** Named
-- **Accept Pipeline Input By Property Name:** False ❌
-- **Alias:**
-  - `Reinstall`
-  - `ReinstallDependency`
-  - `ReinstallPackage`
-  - `ReinstallPackages`
-
 ## Output
 
 `<Boolean>` Test result.

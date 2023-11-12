@@ -59,7 +59,7 @@ Prints an error message to the log and end the process.
 
 ### `ExitCode`
 
-**(>= v1.5.0) \[Optional\]** `<Byte>` Exit code of the process.
+**\[Optional\]** `<Byte>` Exit code of the process.
 
 - **Default Value:**
   ```ps1

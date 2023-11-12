@@ -3,7 +3,7 @@
 - **Type:** Function
 - **In Version:** >= v1.6.0
 - **Alias:**
-  - **(>= v0.3.0)** `Get-GitHubActionsIsDebug`
+  - `Get-GitHubActionsIsDebug`
 
 Get the debug status of the runner.
 
