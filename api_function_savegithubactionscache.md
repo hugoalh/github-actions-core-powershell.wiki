@@ -7,10 +7,18 @@
 - **Alias:**
   - `Export-GitHubActionsCache`
 
-Save cache to persist the data and/or share with the future jobs in the same workflow.
+Save cache to share with the future jobs and/or workflows.
 
 - ```ps1
-  # Parameter Set: Path (Default)
+  # >= v2.0.0
+  Save-GitHubActionsCache
+    [-Path] <String[]>
+    [-Key] <String>
+    [-UploadChunkSize <UInt32>]
+    [-UploadConcurrency <Byte>]
+  ```
+- ```ps1
+  # < v2.0.0; Parameter Set: Path (Default)
   Save-GitHubActionsCache
     [-Key] <String>
     [-Path] <String[]>
@@ -18,7 +26,7 @@ Save cache to persist the data and/or share with the future jobs in the same wor
     [-UploadConcurrency <Byte>]
   ```
 - ```ps1
-  # Parameter Set: LiteralPath
+  # < v2.0.0; Parameter Set: LiteralPath
   Save-GitHubActionsCache
     [-Key] <String>
     -LiteralPath <String[]>
@@ -32,56 +40,45 @@ Save cache to persist the data and/or share with the future jobs in the same wor
 
 `<String>` Key of the cache.
 
-- **Parameter Set:**
+- **Parameter Set: (< v2.0.0)**
   - LiteralPath
   - Path
-- **Position:** 0
+- **Position:**
+  - **(>= v2.0.0)** 1
+  - **(< v2.0.0)** 0
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Name`
 
-### `LiteralPath`
-
-`<String[]>` Literal paths of the cache.
-
-- **Parameter Set:** LiteralPath
-- **Position:** Named
-- **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔️
-- **Accept Wildcard Characters:** False ❌
-- **Alias:**
-  - `LiteralFile`
-  - `LiteralFiles`
-  - `LiteralPaths`
-  - `LP`
-  - `PSPath`
-  - `PSPaths`
-
-> **⚠️ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
-
 ### `Path`
 
-`<String[]>` Paths of the cache.
+- **(>= v2.0.0)** `<String[]>` Paths of the cache, support Glob.
+- **(< v2.0.0)** `<String[]>` Paths of the cache.
 
-- **Parameter Set:** Path
-- **Position:** 1
-- **Accept Pipeline Input:** False ❌
+•
+
+- **Parameter Set: (< v2.0.0)** Path
+- **Position:**
+  - **(>= v2.0.0)** 0
+  - **(< v2.0.0)** 1
+- **Accept Pipeline Input:**
+  - **(>= v2.0.0)** True ✔️
+  - **(< v2.0.0)** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** True ✔️
 - **Alias:**
-  - `File`
-  - `Files`
+  - **(< v2.0.0)** `File`
+  - **(< v2.0.0)** `Files`
   - `Paths`
-
-> **⚠️ Important:** Previously, this parameter did accept pipeline input, but often cause issues, avoid if possible.
 
 ### `UploadChunkSize`
 
-**\[Optional\]** `<UInt32>` Maximum chunk size of the cache, by KB in range 1KB\~1GB (i.e.: 1\~1048576).
+- **(>= v2.0.0) \[Optional\]** `<UInt32>` Maximum chunk size for upload the cache, by byte.
+- **(< v2.0.0) \[Optional\]** `<UInt32>` Maximum chunk size of the cache, by KB in range 1KB\~1GB (i.e.: 1\~1048576).
 
-- **Parameter Set:**
+- **Parameter Set: (< v2.0.0)**
   - LiteralPath
   - Path
 - **Position:** Named
@@ -95,9 +92,9 @@ Save cache to persist the data and/or share with the future jobs in the same wor
 
 ### `UploadConcurrency`
 
-**\[Optional\]** `<Byte>` Number of parallel uploads of the cache, in range 1\~16.
+**\[Optional\]** `<Byte>` Number of parallel uploads of the cache.
 
-- **Parameter Set:**
+- **Parameter Set: (< v2.0.0)**
   - LiteralPath
   - Path
 - **Position:** Named
@@ -106,6 +103,25 @@ Save cache to persist the data and/or share with the future jobs in the same wor
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Concurrency`
+
+### `LiteralPath`
+
+> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+
+**(< v2.0.0)** `<String[]>` Literal paths of the cache.
+
+- **Parameter Set:** LiteralPath
+- **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔️
+- **Accept Wildcard Characters:** False ❌
+- **Alias:**
+  - `LiteralFile`
+  - `LiteralFiles`
+  - `LiteralPaths`
+  - `LP`
+  - `PSPath`
+  - `PSPaths`
 
 ## Output
 

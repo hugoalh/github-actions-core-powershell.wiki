@@ -131,12 +131,14 @@ Restore cache that shared from the past jobs and/or workflows.
 - **Position:**
   - **(>= v2.0.0)** 0
   - **(< v2.0.0)** 1
-- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input:**
+  - **(>= v2.0.0)** True ✔️
+  - **(< v2.0.0)** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** True ✔️
 - **Alias:**
-  - `File`
-  - `Files`
+  - **(< v2.0.0)** `File`
+  - **(< v2.0.0)** `Files`
   - `Paths`
 
 ### `SegmentTimeout`
