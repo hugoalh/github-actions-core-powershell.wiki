@@ -1,16 +1,18 @@
 # `Export-GitHubActionsArtifact`
 
+> **👀 Looking For Something Else:** [Looking for legacy `Export-GitHubActionsArtifact`? That is moved to here!](./legacy_api_function_exportgithubactionsartifact)
+
 > **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
 
 - **Type:** Function
-- **In Version:** >= v0.5.0
+- **In Version:** >= v2.0.0
 - **Alias:**
   - `Save-GitHubActionsArtifact`
 
 Export artifact to share with all of the subsequent jobs in the current workflow run, and/or store it.
 
 - ```ps1
-  # >= v2.0.0; Parameter Set: Path (Default)
+  # Parameter Set: Path (Default)
   Export-GitHubActionsArtifact
     [-Name] <String>
     [-Path] <String[]>
@@ -19,38 +21,20 @@ Export artifact to share with all of the subsequent jobs in the current workflow
     [-FailFast]
   ```
 - ```ps1
-  # >= v2.0.0; Parameter Set: LiteralPath
+  # Parameter Set: LiteralPath
   Export-GitHubActionsArtifact
     [-Name] <String>
     -LiteralPath <String[]>
     [-RootDirectory <String>]
     [-RetentionDays <Byte>]
     [-FailFast]
-  ```
-- ```ps1
-  # < v2.0.0; Parameter Set: Path (Default)
-  Export-GitHubActionsArtifact
-    [-Name] <String>
-    [-Path] <String[]>
-    [-RootDirectory <String>]
-    [-ContinueOnError]
-    [-RetentionDays <Int16>]
-  ```
-- ```ps1
-  # < v2.0.0; Parameter Set: LiteralPath
-  Export-GitHubActionsArtifact
-    [-Name] <String>
-    -LiteralPath <String[]>
-    [-RootDirectory <String>]
-    [-ContinueOnError]
-    [-RetentionDays <Int16>]
   ```
 
 ## Parameter
 
 ### `FailFast`
 
-**(>= v2.0.0) \[Optional\]** `<Switch>` Whether to stop export artifact if any of file fail to export due to any of error.
+**\[Optional\]** `<Switch>` Whether to stop export artifact if any of file fail to export due to any of error.
 
 By default, the failed files will skip and ignore, and all of the queued files will still export; The partial artifact will have all of the files except the failed files.
 
@@ -99,9 +83,7 @@ A partial artifact will always associate and available at the end, and the size 
 
 - **Parameter Set:** Path
 - **Position:** 1
-- **Accept Pipeline Input:**
-  - **(>= v2.0.0)** True ✔️
-  - **(< v2.0.0)** False ❌
+- **Accept Pipeline Input:** True ✔️
 - **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** True ✔️
 - **Alias:**
@@ -111,10 +93,7 @@ A partial artifact will always associate and available at the end, and the size 
 
 ### `RetentionDays`
 
-- **(>= v2.0.0) \[Optional\]** `<Byte>` Retention days of the artifact, override the default value.
-- **(v1.7.X) \[Optional\]** `<Int16>` Retention days of the artifact, in range 1\~364.
-
-•
+**\[Optional\]** `<Byte>` Retention days of the artifact, override the default value.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
@@ -141,20 +120,6 @@ A partial artifact will always associate and available at the end, and the size 
 - **Alias:**
   - `BaseRoot`
   - `Root`
-
-### `ContinueOnError`
-
-> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
-
-**(< v2.0.0) \[Optional\]** `<Switch>` Whether the export should continue in the event of files fail to export; If not set and issue is encountered, export will stop and queued files will not export, the partial artifact availables which include files up until the issue; If set and issue is encountered, the issue file will ignore and skip, and queued files will still export, the partial artifact availables which include everything but exclude issue files.
-
-- **Parameter Set:**
-  - LiteralPath
-  - Path
-- **Position:** Named
-- **Accept Pipeline Input By Property Name:** True ✔️
-- **Alias:**
-  - `ContinueOnIssue`
 
 ## Output
 

@@ -1,27 +1,22 @@
 # `Import-GitHubActionsArtifact`
 
+> **👀 Looking For Something Else:** [Looking for legacy `Import-GitHubActionsArtifact`? That is moved to here!](./legacy_api_function_importgithubactionsartifact)
+
 > **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
 
 - **Type:** Function
-- **In Version:** >= v0.5.0
+- **In Version:** >= v2.0.0
 - **Alias:**
   - `Restore-GitHubActionsArtifact`
 
 Import artifact that shared from the previous jobs in the current workflow run.
 
 - ```ps1
-  # >= v2.0.0; Parameter Set: Single (Default)
+  # Parameter Set: Single (Default)
   Import-GitHubActionsArtifact
     [-Name] <String>
     [-Destination <String>]
     [-CreateSubDirectory]
-  ```
-- ```ps1
-  # < v2.0.0; Parameter Set: Single (Default)
-  Import-GitHubActionsArtifact
-    [-Name] <String>
-    [-CreateSubfolder]
-    [-Destination <String>]
   ```
 - ```ps1
   # Parameter Set: All
@@ -42,7 +37,7 @@ Import artifact that shared from the previous jobs in the current workflow run.
 
 ### `CreateSubDirectory`
 
-**(>= v2.0.0) \[Optional\]** `<Switch>` Whether to create a sub-directory with artifact name and put the data into there.
+**\[Optional\]** `<Switch>` Whether to create a sub-directory with artifact name and put the data into there.
 
 - **Parameter Set:** Single
 - **Position:** Named
@@ -55,10 +50,6 @@ Import artifact that shared from the previous jobs in the current workflow run.
 - **Parameter Set:**
   - All
   - Single
-- **Default Value:**
-  ```ps1
-  $Env:GITHUB_WORKSPACE
-  ```
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔️
@@ -77,16 +68,6 @@ Import artifact that shared from the previous jobs in the current workflow run.
 - **Accept Pipeline Input:** True ✔️
 - **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
-
-### `CreateSubfolder`
-
-> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
-
-**(< v2.0.0) \[Optional\]** `<Switch>` Whether to create a subfolder with artifact name and put the data into there.
-
-- **Parameter Set:** Single
-- **Position:** Named
-- **Accept Pipeline Input By Property Name:** True ✔️
 
 ## Output
 

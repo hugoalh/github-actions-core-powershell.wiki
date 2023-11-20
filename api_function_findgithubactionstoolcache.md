@@ -47,8 +47,8 @@ Find the path of a tool in the local installed tool cache.
 - **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
-  - `V`
-  - `Ver`
+  - **(< v2.0.0)** `V`
+  - **(< v2.0.0)** `Ver`
 
 ## Output
 

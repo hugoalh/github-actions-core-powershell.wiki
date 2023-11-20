@@ -11,28 +11,24 @@ Get state.
   # Parameter Set: One (Default)
   Get-GitHubActionsState
     [-Name] <String>
-    [-EmptyStringAsNull]
     [-Trim]
   ```
 - ```ps1
   # Parameter Set: All
   Get-GitHubActionsState
     -All
-    [-EmptyStringAsNull]
     [-Trim]
   ```
 - ```ps1
   # Parameter Set: Prefix
   Get-GitHubActionsState
     -NamePrefix <String>
-    [-EmptyStringAsNull]
     [-Trim]
   ```
 - ```ps1
   # Parameter Set: Suffix
   Get-GitHubActionsState
     -NameSuffix <String>
-    [-EmptyStringAsNull]
     [-Trim]
   ```
 
@@ -43,18 +39,6 @@ Get state.
 `<Switch>` Whether to get all of the states.
 
 - **Parameter Set:** All
-- **Position:** Named
-- **Accept Pipeline Input By Property Name:** False ❌
-
-### `EmptyStringAsNull`
-
-**\[Optional\]** `<Switch>` Whether to assume empty string value of the state(s) as `$Null`.
-
-- **Parameter Set:**
-  - All
-  - One
-  - Prefix
-  - Suffix
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
@@ -113,6 +97,20 @@ Get state.
 ### `Trim`
 
 **\[Optional\]** `<Switch>` Whether to trim the value of the state(s).
+
+- **Parameter Set:**
+  - All
+  - One
+  - Prefix
+  - Suffix
+- **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
+
+### `EmptyStringAsNull`
+
+> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+
+**(< v2.0.0) \[Optional\]** `<Switch>` Whether to assume empty string value of the state(s) as `$Null`.
 
 - **Parameter Set:**
   - All

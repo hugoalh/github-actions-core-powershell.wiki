@@ -11,28 +11,24 @@ Get input.
     [-Name] <String>
     [-Mandatory]
     [-MandatoryMessage <String>]
-    [-EmptyStringAsNull]
     [-Trim]
   ```
 - ```ps1
   # Parameter Set: All
   Get-GitHubActionsInput
     -All
-    [-EmptyStringAsNull]
     [-Trim]
   ```
 - ```ps1
   # Parameter Set: Prefix
   Get-GitHubActionsInput
     -NamePrefix <String>
-    [-EmptyStringAsNull]
     [-Trim]
   ```
 - ```ps1
   # Parameter Set: Suffix
   Get-GitHubActionsInput
     -NameSuffix <String>
-    [-EmptyStringAsNull]
     [-Trim]
   ```
 
@@ -45,20 +41,6 @@ Get input.
 - **Parameter Set:** All
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
-
-### `EmptyStringAsNull`
-
-**\[Optional\]** `<Switch>` Whether to assume empty string value of the input(s) as `$Null`.
-
-- **Parameter Set:**
-  - All
-  - One
-  - Prefix
-  - Suffix
-- **Position:** Named
-- **Accept Pipeline Input By Property Name:** False ❌
-- **Alias:**
-  - `AssumeEmptyStringAsNull`
 
 ### `Mandatory`
 
@@ -152,6 +134,22 @@ Get input.
   - Suffix
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
+
+### `EmptyStringAsNull`
+
+> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+
+**(< v2.0.0) \[Optional\]** `<Switch>` Whether to assume empty string value of the input(s) as `$Null`.
+
+- **Parameter Set:**
+  - All
+  - One
+  - Prefix
+  - Suffix
+- **Position:** Named
+- **Accept Pipeline Input By Property Name:** False ❌
+- **Alias:**
+  - `AssumeEmptyStringAsNull`
 
 ## Output
 

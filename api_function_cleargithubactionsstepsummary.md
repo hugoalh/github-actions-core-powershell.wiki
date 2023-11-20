@@ -5,7 +5,7 @@
 - **Type:** Function
 - **In Version:** v1.7.X
 - **Alias:**
-  - `Remove-GitHubActionsStepSummary`
+  - **(>= v0.3.0)** `Remove-GitHubActionsStepSummary`
 
 Clear the step summary.
 
