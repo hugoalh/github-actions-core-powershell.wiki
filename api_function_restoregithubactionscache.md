@@ -1,16 +1,18 @@
 # `Restore-GitHubActionsCache`
 
+> **👀 Looking For Something Else:** [Looking for legacy `Restore-GitHubActionsCache`? That is moved to here!](./legacy_api_function_restoregithubactionscache)
+
 > **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
 
 - **Type:** Function
-- **In Version:** >= v0.5.0
+- **In Version:** >= v2.0.0
 - **Alias:**
   - `Import-GitHubActionsCache`
 
 Restore cache that shared from the past jobs and/or workflows.
 
 - ```ps1
-  # >= v2.0.0; Parameter Set: AzureSdk (Default)
+  # Parameter Set: AzureSdk (Default)
   Restore-GitHubActionsCache
     [-Path] <String[]>
     [-Key] <String[]>
@@ -21,7 +23,7 @@ Restore cache that shared from the past jobs and/or workflows.
     [-Timeout <UInt16>]
   ```
 - ```ps1
-  # >= v2.0.0; Parameter Set: NoAzureSdk
+  # Parameter Set: NoAzureSdk
   Restore-GitHubActionsCache
     [-Path] <String[]>
     [-Key] <String[]>
@@ -30,34 +32,12 @@ Restore cache that shared from the past jobs and/or workflows.
     [-SegmentTimeout <UInt32>]
     -NoAzureSdk
   ```
-- ```ps1
-  # < v2.0.0; Parameter Set: Path (Default)
-  Restore-GitHubActionsCache
-    [-Key] <String[]>
-    [-Path] <String[]>
-    [-NotUseAzureSdk]
-    [-DownloadConcurrency <Byte>]
-    [-Timeout <UInt16>]
-    [-SegmentTimeout <UInt16>]
-    [-LookUp]
-  ```
-- ```ps1
-  # < v2.0.0; Parameter Set: LiteralPath
-  Restore-GitHubActionsCache
-    [-Key] <String[]>
-    -LiteralPath <String[]>
-    [-NotUseAzureSdk]
-    [-DownloadConcurrency <Byte>]
-    [-Timeout <UInt16>]
-    [-SegmentTimeout <UInt16>]
-    [-LookUp]
-  ```
 
 ## Parameter
 
 ### `ConcurrencyBlobDownload`
 
-**(>= v2.0.0) \[Optional\]** `<Switch>` Whether to use GitHub Actions NodeJS toolkit HttpClient with concurrency for Azure Blob Storage.
+**\[Optional\]** `<Switch>` Whether to use GitHub Actions NodeJS toolkit HttpClient with concurrency for Azure Blob Storage.
 
 - **Parameter Set:**
   - AzureSdk
@@ -69,10 +49,7 @@ Restore cache that shared from the past jobs and/or workflows.
 
 **\[Optional\]** `<Byte>` Number of parallel downloads of the cache (only for Azure SDK).
 
-- **Parameter Set:**
-  - **(>= v2.0.0)** AzureSdk
-  - **(< v2.0.0)** LiteralPath
-  - **(< v2.0.0)** Path
+- **Parameter Set:** AzureSdk
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔️
@@ -85,13 +62,9 @@ Restore cache that shared from the past jobs and/or workflows.
 `<String[]>` Keys of the cache.
 
 - **Parameter Set:**
-  - **(>= v2.0.0)** AzureSdk
-  - **(< v2.0.0)** LiteralPath
-  - **(>= v2.0.0)** NoAzureSdk
-  - **(< v2.0.0)** Path
-- **Position:**
-  - **(>= v2.0.0)** 1
-  - **(< v2.0.0)** 0
+  - AzureSdk
+  - NoAzureSdk
+- **Position:** 1
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
@@ -105,16 +78,14 @@ Restore cache that shared from the past jobs and/or workflows.
 **\[Optional\]** `<Switch>` Weather to not restore the cache, and only check if a matching cache entry exists and return the cache key if it does.
 
 - **Parameter Set:**
-  - **(>= v2.0.0)** AzureSdk
-  - **(< v2.0.0)** LiteralPath
-  - **(>= v2.0.0)** NoAzureSdk
-  - **(< v2.0.0)** Path
+  - AzureSdk
+  - NoAzureSdk
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** True ✔️
 
 ### `NoAzureSdk`
 
-**(>= v2.0.0)** `<Switch>` Whether to not use Azure Blob SDK to download the cache that stored on the Azure Blob Storage, this maybe affect the reliability and performance.
+`<Switch>` Whether to not use Azure Blob SDK to download the cache that stored on the Azure Blob Storage, this maybe affect the reliability and performance.
 
 - **Parameter Set:** NoAzureSdk
 - **Position:** Named
@@ -122,83 +93,33 @@ Restore cache that shared from the past jobs and/or workflows.
 
 ### `Path`
 
-- **(>= v2.0.0)** `<String[]>` Paths of the cache, support Glob.
-- **(< v2.0.0)** `<String[]>` Paths of the cache.
-
-•
+`<String[]>` Paths of the cache, support Glob.
 
 - **Parameter Set:** Path
-- **Position:**
-  - **(>= v2.0.0)** 0
-  - **(< v2.0.0)** 1
-- **Accept Pipeline Input:**
-  - **(>= v2.0.0)** True ✔️
-  - **(< v2.0.0)** False ❌
+- **Position:** 0
+- **Accept Pipeline Input:** True ✔️
 - **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** True ✔️
 - **Alias:**
-  - **(< v2.0.0)** `File`
-  - **(< v2.0.0)** `Files`
   - `Paths`
 
 ### `SegmentTimeout`
 
-- **(>= v2.0.0) \[Optional\]** `<UInt32>` Maximum time for each segment download request of the cache, by milliseconds; This allows the segment download to get aborted and hence allow the job to proceed with a cache miss.
-- **(< v2.0.0) \[Optional\]** `<UInt16>` Maximum time for each segment download request of the cache, by seconds in range 5\~7200; This allows the segment download to get aborted and hence allow the job to proceed with a cache miss.
+**\[Optional\]** `<UInt32>` Maximum time for each segment download request of the cache, by milliseconds; This allows the segment download to get aborted and hence allow the job to proceed with a cache miss.
 
 - **Parameter Set:**
-  - **(>= v2.0.0)** AzureSdk
-  - **(< v2.0.0)** LiteralPath
-  - **(>= v2.0.0)** NoAzureSdk
-  - **(< v2.0.0)** Path
+  - AzureSdk
+  - NoAzureSdk
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** True ✔️
 
 ### `Timeout`
 
-- **(>= v2.0.0) \[Optional\]** `<UInt32>` Maximum time for each download request of the cache, by milliseconds (only for Azure SDK).
-- **(< v2.0.0) \[Optional\]** `<UInt16>` Maximum time for each download request of the cache (only for Azure SDK), by seconds in range 5\~7200.
+**\[Optional\]** `<UInt32>` Maximum time for each download request of the cache, by milliseconds (only for Azure SDK).
 
-- **Parameter Set:**
-  - **(>= v2.0.0)** AzureSdk
-  - **(< v2.0.0)** LiteralPath
-  - **(>= v2.0.0)** NoAzureSdk
-  - **(< v2.0.0)** Path
+- **Parameter Set:** AzureSdk
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** True ✔️
-
-### `LiteralPath`
-
-> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
-
-**(< v2.0.0)** `<String[]>` Literal paths of the cache.
-
-- **Parameter Set:** LiteralPath
-- **Position:** Named
-- **Accept Pipeline Input:** False ❌
-- **Accept Pipeline Input By Property Name:** True ✔️
-- **Accept Wildcard Characters:** False ❌
-- **Alias:**
-  - `LiteralFile`
-  - `LiteralFiles`
-  - `LiteralPaths`
-  - `LP`
-  - `PSPath`
-  - `PSPaths`
-
-### `NotUseAzureSdk`
-
-> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
-
-**(< v2.0.0) \[Optional\]** `<Switch>` Whether to not use Azure Blob SDK to download the cache that stored on the Azure Blob Storage, this maybe affect the reliability and performance.
-
-- **Parameter Set:**
-  - LiteralPath
-  - Path
-- **Position:** Named
-- **Accept Pipeline Input By Property Name:** True ✔️
-- **Alias:**
-  - `NoAzureSdk`
 
 ## Output
 
