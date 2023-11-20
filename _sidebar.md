@@ -1,7 +1,5 @@
 # [GitHub Actions Toolkit (PowerShell) Documentation](./)
 
-> **Progress of update to v2.0.0:** <progress max="100" value="90">90%</progress> 90%
-
 ## Guide
 
 - [Begin](./guide_begin)
