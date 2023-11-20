@@ -111,5 +111,5 @@ Test the current process whether is executing inside the GitHub Actions environm
 
 ## Output
 
-- `<Boolean>` Test result when the requirement is not mandatory.
-- `<Void>` Nothing when the requirement is mandatory.
+- **Mandatory:** `<Void>`
+- **Optional:** `<Boolean>` Test result.

@@ -45,7 +45,10 @@ Write stdout command to communicate with the runner machine.
 
 ### `Parameter`
 
-**\[Optional\]** `<Hashtable | PSCustomObject | OrderedDictionary>` Parameters of the stdout command.
+- **(>= v2.0.0) \[Optional\]** `<Hashtable | PSCustomObject | OrderedDictionary>` Parameters of the stdout command.
+- **(< v2.0.0) \[Optional\]** `<Hashtable>` Parameters of the stdout command.
+
+•
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌

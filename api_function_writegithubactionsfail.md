@@ -82,7 +82,7 @@ Prints an error message to the log and end the process.
 
 ### `Finally`
 
-**\[Optional\]** `<ScriptBlock>` A script that execute before end the process, use to free any resources that are no longer needed.
+**\[Optional\]** `<ScriptBlock>` A script block to invoke before end the process, use to free any resources that are no longer needed.
 
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
