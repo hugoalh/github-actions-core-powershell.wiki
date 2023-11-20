@@ -4,12 +4,21 @@
 - **In Version:** >= v0.5.0
 - **Alias:**
   - `Set-GitHubActionsEnv`
-  - `Set-GitHubActionsEnvironment`
+  - **(< v2.0.0)** `Set-GitHubActionsEnvironment`
 
-Set environment variable to the current step and/or all of the subsequent steps in the current job.
+Set environment variable for the current step and/or all of the subsequent steps in the current job.
 
 - ```ps1
-  # Parameter Set: Single (Default)
+  # >= v2.0.0
+  Set-GitHubActionsEnvironmentVariable
+    [-Name] <String>
+    [-Value] <String>
+    [-NoToUpper]
+    [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
+    [-Optimize]
+  ```
+- ```ps1
+  # < v2.0.0; Parameter Set: Single (Default)
   Set-GitHubActionsEnvironmentVariable
     [-Name] <String>
     [-Value] <String>
@@ -17,7 +26,7 @@ Set environment variable to the current step and/or all of the subsequent steps 
     [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
   ```
 - ```ps1
-  # Parameter Set: Multiple
+  # < v2.0.0; Parameter Set: Multiple
   Set-GitHubActionsEnvironmentVariable
     [-InputObject] <Hashtable>
     [-NoToUpper]
@@ -26,23 +35,11 @@ Set environment variable to the current step and/or all of the subsequent steps 
 
 ## Parameter
 
-### `InputObject`
-
-`<Hashtable>` Environment variables.
-
-- **Parameter Set:** Multiple
-- **Position:** 0
-- **Accept Pipeline Input:** True ✔️
-- **Accept Pipeline Input By Property Name:** False ❌
-- **Alias:**
-  - `Input`
-  - `Object`
-
 ### `Name`
 
 `<String>` Name of the environment variable.
 
-- **Parameter Set:** Single
+- **Parameter Set: (< v2.0.0)** Single
 - **Position:** 0
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔️
@@ -58,6 +55,13 @@ Set environment variable to the current step and/or all of the subsequent steps 
 - **Accept Pipeline Input By Property Name:** True ✔️
 - **Alias:**
   - `NoToUpperCase`
+
+### `Optimize`
+
+**(>= v2.0.0) \[Optional\]** Whether to have an optimize operation by replace exist command instead of add command directly.
+
+- **Position:** Named
+- **Accept Pipeline Input By Property Name:** True ✔️
 
 ### `Scope`
 
@@ -78,11 +82,25 @@ Set environment variable to the current step and/or all of the subsequent steps 
 
 `<String>` Value of the environment variable.
 
-- **Parameter Set:** Single
+- **Parameter Set: (< v2.0.0)** Single
 - **Position:** 1
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
+
+### `InputObject`
+
+> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+
+`<Hashtable>` Environment variables.
+
+- **Parameter Set: (< v2.0.0)** Multiple
+- **Position:** 0
+- **Accept Pipeline Input:** True ✔️
+- **Accept Pipeline Input By Property Name:** False ❌
+- **Alias:**
+  - `Input`
+  - `Object`
 
 ## Output
 
