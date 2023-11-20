@@ -1,37 +1,22 @@
 # `Set-GitHubActionsState`
 
+> **👀 Looking For Something Else:** [Looking for legacy `Set-GitHubActionsState`? That is moved to here!](./legacy_api_function_setgithubactionsstate)
+
 - **Type:** Function
-- **In Version:** >= v0.3.0
+- **In Version:** >= v2.0.0
 - **Alias:**
   - `Save-GitHubActionsState`
 
 Set state.
 
 - ```ps1
-  # Parameter Set: Single (Default)
   Set-GitHubActionsState
     [-Name] <String>
     [-Value] <String>
-  ```
-- ```ps1
-  # Parameter Set: Multiple
-  Set-GitHubActionsState
-    [-InputObject] <Hashtable / OrderedDictionary / PSCustomObject[]>
+    [-Optimize]
   ```
 
 ## Parameter
-
-### `InputObject`
-
-`<Hashtable / OrderedDictionary / PSCustomObject[]>` States.
-
-- **Parameter Set:** Multiple
-- **Position:** 0
-- **Accept Pipeline Input:** True ✔️
-- **Accept Pipeline Input By Property Name:** False ❌
-- **Alias:**
-  - `Input`
-  - `Object`
 
 ### `Name`
 
@@ -44,6 +29,13 @@ Set state.
 - **Accept Wildcard Characters:** False ❌
 - **Alias:**
   - `Key`
+
+### `Optimize`
+
+**\[Optional\]** Whether to have an optimize operation by replace exist command instead of add command directly.
+
+- **Position:** Named
+- **Accept Pipeline Input By Property Name:** True ✔️
 
 ### `Value`
 
