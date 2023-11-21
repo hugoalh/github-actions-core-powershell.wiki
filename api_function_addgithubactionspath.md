@@ -9,9 +9,17 @@ Add PATH for the current step and/or all of the subsequent steps in the current 
   Add-GitHubActionsPATH
     [-Path] <String[]>
     [-Scope <EnumFlag:GitHubActionsEnvironmentVariableScopes>]
+    [-Optimize]
   ```
 
 ## Parameter
+
+### `Optimize`
+
+**(>= v2.0.0) \[Optional\]** Whether to have an optimize operation by replace exist command instead of add command directly.
+
+- **Position:** Named
+- **Accept Pipeline Input By Property Name:** True ✔️
 
 ### `Path`
 
