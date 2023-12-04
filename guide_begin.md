@@ -4,7 +4,7 @@
 
 - **Target Version:**
   - **(>= v2.X.X)** >= v7.2.0, &:
-    - GitHub Actions Runner >= v2.310.0
+    - GitHub Actions Runner >= v2.311.0
     - NodeJS >= v16.13.0 *\[Optional, for NodeJS based wrapper API\]*
   - **(v1.4.X \~ v1.7.X)** >= v7.2.0, &:
     - GitHub Actions Runner >= v2.303.0
