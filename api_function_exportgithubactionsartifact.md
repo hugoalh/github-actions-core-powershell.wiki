@@ -47,6 +47,8 @@ Higher levels will result in better compression, but will take longer to complet
   - LiteralPath
   - Path
 - **Position:** Named
+- **Accept Pipeline Input:** False ❌
+- **Accept Pipeline Input By Property Name:** True ✔️
 
 ### `LiteralPath`
 
