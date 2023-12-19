@@ -20,6 +20,7 @@
 | **`Expand-ToolCacheCompressedFile`** | `toolCache.extract7z` / `toolCache.extractTar` / `toolCache.extractXar` / `toolCache.extractZip` |  |  |
 | **`Export-Artifact`** | `artifact.artifactClient.uploadArtifact` |  |  |
 | **`Find-ToolCache`** | `toolCache.find` / `toolCache.findAllVersions` |  |  |
+| **`Get-Artifact`** | `artifact.artifactClient.getArtifact` |  |  |
 | **`Get-Input`** | `core.getInput` |  | `INPUT_{NAME}` |
 | **`Get-DebugStatus`** | `core.isDebug` |  | `RUNNER_DEBUG` |
 | **`Get-OpenIdConnectToken`** | `core.getIDToken` |  |  |

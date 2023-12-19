@@ -44,6 +44,7 @@
 - [`Export-GitHubActionsArtifact`](./api_function_exportgithubactionsartifact)
 - [`Find-GitHubActionsToolCache`](./api_function_findgithubactionstoolcache)
 - [`Format-GitHubActionsMarkdown`](./api_function_formatgithubactionsmarkdown)
+- [`Get-GitHubActionsArtifact`](./api_function_getgithubactionsartifact)
 - [`Get-GitHubActionsDebugStatus`](./api_function_getgithubactionsdebugstatus)
 - [`Get-GitHubActionsInput`](./api_function_getgithubactionsinput)
 - [`Get-GitHubActionsOpenIdConnectToken`](./api_function_getgithubactionsopenidconnecttoken)

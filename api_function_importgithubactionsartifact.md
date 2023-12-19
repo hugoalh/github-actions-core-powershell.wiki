@@ -4,6 +4,8 @@
 
 > **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
 
+> **🔬 Partial Implementation:** This implementation is partial, for more information, please visit https://github.com/hugoalh-studio/ghactions-toolkit-powershell/issues/177.
+
 - **Type:** Function
 - **In Version:** >= v2.0.0
 - **Alias:**
@@ -12,11 +14,16 @@
 Import artifact that shared from the previous jobs in the current workflow run.
 
 - ```ps1
-  # Parameter Set: Single (Default)
+  # Parameter Set: SingleId (Default, >= v2.1.0)
+  Import-GitHubActionsArtifact
+    [-Id] <UInt64>
+    [-Destination <String>]
+  ```
+- ```ps1
+  # Parameter Set: SingleName (Default, < v2.1.0)
   Import-GitHubActionsArtifact
     [-Name] <String>
     [-Destination <String>]
-    [-CreateSubDirectory]
   ```
 - ```ps1
   # Parameter Set: All
@@ -35,21 +42,14 @@ Import artifact that shared from the previous jobs in the current workflow run.
 - **Position:** Named
 - **Accept Pipeline Input By Property Name:** False ❌
 
-### `CreateSubDirectory`
-
-**\[Optional\]** `<Switch>` Whether to create a sub-directory with artifact name and put the data into there.
-
-- **Parameter Set:** Single
-- **Position:** Named
-- **Accept Pipeline Input By Property Name:** True ✔️
-
 ### `Destination`
 
 **\[Optional\]** `<String>` Absolute literal path of the destination of the artifact(s).
 
 - **Parameter Set:**
   - All
-  - Single
+  - SingleId
+  - SingleName
 - **Position:** Named
 - **Accept Pipeline Input:** False ❌
 - **Accept Pipeline Input By Property Name:** True ✔️
@@ -59,21 +59,43 @@ Import artifact that shared from the previous jobs in the current workflow run.
   - `Path`
   - `Target`
 
-### `Name`
+### `Id`
 
-`<String>` Name of the artifact.
+**(>= v2.1.0)** `<UInt64>` ID of the artifact.
 
-- **Parameter Set:** Single
+- **Parameter Set:** SingleId
 - **Position:** 0
 - **Accept Pipeline Input:** True ✔️
 - **Accept Pipeline Input By Property Name:** True ✔️
 - **Accept Wildcard Characters:** False ❌
 
+### `Name`
+
+`<String>` Name of the artifact.
+
+- **Parameter Set:** SingleName
+- **Position:** 0
+- **Accept Pipeline Input:** True ✔️
+- **Accept Pipeline Input By Property Name:** True ✔️
+- **Accept Wildcard Characters:** False ❌
+
+### `CreateSubDirectory`
+
+> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+
+**(< v2.1.0) \[Optional\]** `<Switch>` Whether to create a sub-directory with artifact name and put the data into there.
+
+- **Parameter Set:** SingleName
+- **Position:** Named
+- **Accept Pipeline Input By Property Name:** True ✔️
+
 ## Output
 
 - **All:** `<PSCustomObject[]>` Metadata of the imported artifacts.
-  - **`[*].Name`:** Name of the artifact.
-  - **`[*].Path`:** Absolute path of the destination of the artifact.
-- **Single:** `<PSCustomObject>` Metadata of the imported artifact.
-  - **`Name`:** Name of the artifact.
-  - **`Path`:** Absolute path of the destination of the artifact.
+  - **(< v2.1.0) `[*].Name`:** `<String>` Name of the artifact.
+  - **`[*].Path`:** `<String>` Absolute path of the destination of the artifact.
+- **SingleId:** `<PSCustomObject>` Metadata of the imported artifact.
+  - **`Path`:** `<String>` Absolute path of the destination of the artifact.
+- **SingleName:** `<PSCustomObject>` Metadata of the imported artifact.
+  - **(< v2.1.0) `Name`:** `<String>` Name of the artifact.
+  - **`Path`:** `<String>` Absolute path of the destination of the artifact.
