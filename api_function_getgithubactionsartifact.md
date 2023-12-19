@@ -33,7 +33,7 @@ Get artifact that shared from the previous jobs in the current workflow run.
 
 ### `Latest`
 
-`<Switch>` Whether to filter the workflow run's artifacts to the latest by name. In the case of reruns, this can be useful to avoid duplicates.
+**\[Optional\]** `<Switch>` Whether to filter the workflow run's artifacts to the latest by name. In the case of reruns, this can be useful to avoid duplicates.
 
 - **Parameter Set:** All
 - **Position:** Named
