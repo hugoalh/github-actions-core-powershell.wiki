@@ -1,8 +1,11 @@
 # `Add-GitHubActionsStepSummaryLink`
 
-> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+> **👎 Deprecated**
+>
+> This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
 
-> **⚠️ Important:** Do not confused with functions:
+> [!IMPORTANT]
+> Do not confused with functions:
 >
 > - [`Add-GitHubActionsStepSummary`](./api_function_addgithubactionsstepsummary)
 > - [`Add-GitHubActionsStepSummaryHeader`](./api_function_addgithubactionsstepsummaryheader)
@@ -19,7 +22,8 @@
 
 Add link for the step to display on the summary page of a run.
 
-> **⚠️ Important:** Not support reference link!
+> [!IMPORTANT]
+> Not support reference link!
 
 - ```ps1
   Add-GitHubActionsStepSummaryLink

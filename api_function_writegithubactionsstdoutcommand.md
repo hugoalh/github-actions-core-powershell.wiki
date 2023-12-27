@@ -7,7 +7,9 @@
 
 Write stdout command to communicate with the runner machine.
 
-> **🅰️ Advanced:** This function is suitable for advanced users, useful when GitHub Actions has new stdout commands but this module has not include yet.
+> **🅰️ Advanced**
+>
+> This function is suitable for advanced users, useful when GitHub Actions has new stdout commands but this module has not include yet.
 
 - ```ps1
   Write-GitHubActionsStdOutCommand

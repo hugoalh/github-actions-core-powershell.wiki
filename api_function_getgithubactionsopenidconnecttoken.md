@@ -1,6 +1,8 @@
 # `Get-GitHubActionsOpenIdConnectToken`
 
-> **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
+> **🔘 NodeJS Wrapper**
+>
+> This dependents and requires NodeJS to invoke.
 
 - **Type:** Function
 - **In Version:** >= v0.4.0

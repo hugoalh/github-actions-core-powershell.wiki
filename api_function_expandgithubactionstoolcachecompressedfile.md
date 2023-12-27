@@ -1,6 +1,8 @@
 # `Expand-GitHubActionsToolCacheCompressedFile`
 
-> **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
+> **🔘 NodeJS Wrapper**
+>
+> This dependents and requires NodeJS to invoke.
 
 - **Type:** Function
 - **In Version:** >= v0.5.0

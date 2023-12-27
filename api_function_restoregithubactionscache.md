@@ -1,8 +1,12 @@
 # `Restore-GitHubActionsCache`
 
-> **👀 Looking For Something Else:** [Looking for legacy `Restore-GitHubActionsCache`? That is moved to here!](./legacy_api_function_restoregithubactionscache)
+> **👀 Looking For Something Else**
+>
+> [Looking for legacy `Restore-GitHubActionsCache`? That is moved to here!](./legacy_api_function_restoregithubactionscache)
 
-> **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
+> **🔘 NodeJS Wrapper**
+>
+> This dependents and requires NodeJS to invoke.
 
 - **Type:** Function
 - **In Version:** >= v2.0.0

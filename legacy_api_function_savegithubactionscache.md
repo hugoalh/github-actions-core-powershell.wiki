@@ -1,8 +1,12 @@
 # `Save-GitHubActionsCache`
 
-> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+> **👎 Deprecated**
+>
+> This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
 
-> **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
+> **🔘 NodeJS Wrapper**
+>
+> This dependents and requires NodeJS to invoke.
 
 - **Type:** Function
 - **In Version:** v0.5.0 \~ v1.7.X

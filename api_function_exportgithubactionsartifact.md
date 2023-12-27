@@ -1,8 +1,12 @@
 # `Export-GitHubActionsArtifact`
 
-> **👀 Looking For Something Else:** [Looking for legacy `Export-GitHubActionsArtifact`? That is moved to here!](./legacy_api_function_exportgithubactionsartifact)
+> **👀 Looking For Something Else**
+>
+> [Looking for legacy `Export-GitHubActionsArtifact`? That is moved to here!](./legacy_api_function_exportgithubactionsartifact)
 
-> **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
+> **🔘 NodeJS Wrapper**
+>
+> This dependents and requires NodeJS to invoke.
 
 - **Type:** Function
 - **In Version:** >= v2.0.0
@@ -125,7 +129,9 @@ Higher levels will result in better compression, but will take longer to complet
 
 ### `FailFast`
 
-> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+> **👎 Deprecated**
+>
+> This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
 
 **(< v2.1.0) \[Optional\]** `<Switch>` Whether to stop export artifact if any of file fail to export due to any of error.
 

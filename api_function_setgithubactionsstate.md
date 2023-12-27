@@ -1,6 +1,8 @@
 # `Set-GitHubActionsState`
 
-> **👀 Looking For Something Else:** [Looking for legacy `Set-GitHubActionsState`? That is moved to here!](./legacy_api_function_setgithubactionsstate)
+> **👀 Looking For Something Else**
+>
+> [Looking for legacy `Set-GitHubActionsState`? That is moved to here!](./legacy_api_function_setgithubactionsstate)
 
 - **Type:** Function
 - **In Version:** >= v2.0.0

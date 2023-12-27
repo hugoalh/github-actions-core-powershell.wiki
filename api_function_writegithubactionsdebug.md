@@ -66,7 +66,9 @@ Prints a debug message to the log.
 
 ### `SkipEmptyLine`
 
-> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+> **👎 Deprecated**
+>
+> This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
 
 **(< v2.0.0) \[Optional\]** `<Switch>` Whether to skip empty line.
 

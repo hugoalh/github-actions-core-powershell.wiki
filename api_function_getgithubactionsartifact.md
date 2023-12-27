@@ -1,8 +1,12 @@
 # `Get-GitHubActionsArtifact`
 
-> **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
+> **🔘 NodeJS Wrapper**
+>
+> This dependents and requires NodeJS to invoke.
 
-> **🔬 Partial Implementation:** This implementation is partial, for more information, please visit https://github.com/hugoalh-studio/ghactions-toolkit-powershell/issues/177.
+> **🔬 Partial Implementation**
+>
+> This implementation is partial, for more information, please visit https://github.com/hugoalh-studio/ghactions-toolkit-powershell/issues/177.
 
 - **Type:** Function
 - **In Version:** >= v2.1.0

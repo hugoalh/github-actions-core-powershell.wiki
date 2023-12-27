@@ -1,6 +1,8 @@
 # `GitHubActionsAnnotationType`
 
-> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+> **👎 Deprecated**
+>
+> This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
 
 - **Type:** Enum
 - **In Version:** v0.3.0 \~ v1.7.X

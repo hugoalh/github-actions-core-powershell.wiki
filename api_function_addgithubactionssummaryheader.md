@@ -1,6 +1,7 @@
 # `Add-GitHubActionsSummaryHeader`
 
-> **⚠️ Important:** Do not confused with functions:
+> [!IMPORTANT]
+> Do not confused with functions:
 >
 > - [`Add-GitHubActionsSummary`](./api_function_addgithubactionssummary)
 > - [`Add-GitHubActionsSummaryImage`](./api_function_addgithubactionssummaryimage)

@@ -1,6 +1,7 @@
 # `Add-GitHubActionsSummaryLink`
 
-> **⚠️ Important:** Do not confused with functions:
+> [!IMPORTANT]
+> Do not confused with functions:
 >
 > - [`Add-GitHubActionsSummary`](./api_function_addgithubactionssummary)
 > - [`Add-GitHubActionsSummaryHeader`](./api_function_addgithubactionssummaryheader)
@@ -16,7 +17,8 @@
 
 Add link for the current step to display on the summary page of a run.
 
-> **⚠️ Important:** Not support reference link!
+> [!IMPORTANT]
+> Not support reference link!
 
 - ```ps1
   Add-GitHubActionsSummaryLink

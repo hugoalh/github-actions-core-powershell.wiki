@@ -1,8 +1,11 @@
 # `Add-GitHubActionsStepSummary`
 
-> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+> **👎 Deprecated**
+>
+> This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
 
-> **⚠️ Important:** Do not confused with functions:
+> [!IMPORTANT]
+> Do not confused with functions:
 >
 > - [`Add-GitHubActionsStepSummaryHeader`](./api_function_addgithubactionsstepsummaryheader)
 > - [`Add-GitHubActionsStepSummaryImage`](./api_function_addgithubactionsstepsummaryimage)

@@ -7,7 +7,9 @@
 
 Clear the file command that set in the current step.
 
-> **🅰️ Advanced:** This function is suitable for advanced users, useful when GitHub Actions has new file commands but this module has not include yet.
+> **🅰️ Advanced**
+>
+> This function is suitable for advanced users, useful when GitHub Actions has new file commands but this module has not include yet.
 
 - ```ps1
   # >= v2.0.0

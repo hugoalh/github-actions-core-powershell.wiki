@@ -1,6 +1,8 @@
 # `Set-GitHubActionsEnvironmentVariable`
 
-> **👀 Looking For Something Else:** [Looking for legacy `Set-GitHubActionsEnvironmentVariable`? That is moved to here!](./legacy_api_function_setgithubactionsenvironmentvariable)
+> **👀 Looking For Something Else**
+>
+> [Looking for legacy `Set-GitHubActionsEnvironmentVariable`? That is moved to here!](./legacy_api_function_setgithubactionsenvironmentvariable)
 
 - **Type:** Function
 - **In Version:** >= v2.0.0

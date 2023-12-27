@@ -1,10 +1,16 @@
 # `Import-GitHubActionsArtifact`
 
-> **👀 Looking For Something Else:** [Looking for legacy `Import-GitHubActionsArtifact`? That is moved to here!](./legacy_api_function_importgithubactionsartifact)
+> **👀 Looking For Something Else**
+>
+> [Looking for legacy `Import-GitHubActionsArtifact`? That is moved to here!](./legacy_api_function_importgithubactionsartifact)
 
-> **🔘 NodeJS Wrapper:** This dependents and requires NodeJS to invoke.
+> **🔘 NodeJS Wrapper**
+>
+> This dependents and requires NodeJS to invoke.
 
-> **🔬 Partial Implementation:** This implementation is partial, for more information, please visit https://github.com/hugoalh-studio/ghactions-toolkit-powershell/issues/177.
+> **🔬 Partial Implementation**
+>
+> This implementation is partial, for more information, please visit https://github.com/hugoalh-studio/ghactions-toolkit-powershell/issues/177.
 
 - **Type:** Function
 - **In Version:** >= v2.0.0
@@ -81,7 +87,9 @@ Import artifact that shared from the previous jobs in the current workflow run.
 
 ### `CreateSubDirectory`
 
-> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+> **👎 Deprecated**
+>
+> This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
 
 **(< v2.1.0) \[Optional\]** `<Switch>` Whether to create a sub-directory with artifact name and put the data into there.
 

@@ -1,6 +1,8 @@
 # `Test-GitHubActionsNodeJsEnvironment`
 
-> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+> **👎 Deprecated**
+>
+> This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
 
 - **Type:** Function
 - **In Version:** v0.5.0 \~ v1.7.X

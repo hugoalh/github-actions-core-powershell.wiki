@@ -1,6 +1,8 @@
 # `Set-GitHubActionsOutput`
 
-> **👀 Looking For Something Else:** [Looking for legacy `Set-GitHubActionsOutput`? That is moved to here!](./legacy_api_function_setgithubactionsoutput)
+> **👀 Looking For Something Else**
+>
+> [Looking for legacy `Set-GitHubActionsOutput`? That is moved to here!](./legacy_api_function_setgithubactionsoutput)
 
 - **Type:** Function
 - **In Version:** >= v2.0.0

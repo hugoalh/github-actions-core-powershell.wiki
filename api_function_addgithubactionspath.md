@@ -49,7 +49,9 @@ Add PATH for the current step and/or all of the subsequent steps in the current 
 
 ### `NoValidator`
 
-> **👎 Deprecated:** This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
+> **👎 Deprecated**
+>
+> This is officially deprecated, maybe throw warning in the latest version, and maybe remove in the future version.
 
 **(< v2.0.0) \[Optional\]** `<Switch>` Whether to not check the paths are valid.
 
